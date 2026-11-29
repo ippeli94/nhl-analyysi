@@ -425,3 +425,4 @@
 {"game_id":2026020425,"date":"2026-11-28","home":"COL","away":"SJS","home_goals":6,"away_goals":3,"reg_home_goals":6,"reg_away_goals":3,"decided":"REG","home_won":true}
 {"game_id":2026020426,"date":"2026-11-28","home":"LAK","away":"ANA","home_goals":5,"away_goals":4,"reg_home_goals":5,"reg_away_goals":4,"decided":"REG","home_won":true}
 {"game_id":2026020427,"date":"2026-11-28","home":"SEA","away":"EDM","home_goals":2,"away_goals":3,"reg_home_goals":2,"reg_away_goals":2,"decided":"OT","home_won":false}
+{"game_id":2026020428,"date":"2026-11-29","home":"CHI","away":"MIN","home_goals":3,"away_goals":2,"reg_home_goals":3,"reg_away_goals":2,"decided":"REG","home_won":true}

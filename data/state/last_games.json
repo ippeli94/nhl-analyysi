@@ -1,1485 +1,9 @@
 [
   {
-    "id": 2026020428,
-    "start_utc": "2026-11-29T19:00:00Z",
-    "nhl_date": "2026-11-29",
-    "state": "upcoming",
-    "home": {
-      "id": 16,
-      "abbr": "CHI",
-      "name": "Chicago Blackhawks",
-      "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-      "logo_dark": "https://assets.nhle.com/logos/nhl/svg/CHI_dark.svg"
-    },
-    "away": {
-      "id": 30,
-      "abbr": "MIN",
-      "name": "Minnesota Wild",
-      "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-      "logo_dark": "https://assets.nhle.com/logos/nhl/svg/MIN_dark.svg"
-    },
-    "prob": {
-      "home_win": 0.3597,
-      "away_win": 0.6403,
-      "reg_home": 0.244,
-      "reg_draw": 0.2459,
-      "reg_away": 0.5101,
-      "confidence": "normal"
-    },
-    "xg": {
-      "home": 2.26,
-      "away": 3.18
-    },
-    "score": {
-      "most_likely": {
-        "home": 1,
-        "away": 4,
-        "p": 0.0776
-      },
-      "top": [
-        {
-          "home": 1,
-          "away": 4,
-          "p": 0.0776
-        },
-        {
-          "home": 2,
-          "away": 3,
-          "p": 0.0749
-        },
-        {
-          "home": 3,
-          "away": 2,
-          "p": 0.0654
-        },
-        {
-          "home": 2,
-          "away": 5,
-          "p": 0.0567
-        },
-        {
-          "home": 3,
-          "away": 4,
-          "p": 0.0519
-        }
-      ],
-      "matrix": [
-        [
-          0.0,
-          0.0086,
-          0.0127,
-          0.0338,
-          0.0161,
-          0.0094,
-          0.0051,
-          0.0038
-        ],
-        [
-          0.0081,
-          0.0,
-          0.0507,
-          0.0306,
-          0.0776,
-          0.0246,
-          0.0118,
-          0.0097
-        ],
-        [
-          0.0077,
-          0.0367,
-          0.0,
-          0.0749,
-          0.0362,
-          0.0567,
-          0.016,
-          0.0084
-        ],
-        [
-          0.0135,
-          0.0223,
-          0.0654,
-          0.0,
-          0.0519,
-          0.0185,
-          0.0258,
-          0.0082
-        ],
-        [
-          0.0045,
-          0.0348,
-          0.0221,
-          0.0459,
-          0.0,
-          0.0229,
-          0.0075,
-          0.0077
-        ],
-        [
-          0.0016,
-          0.0063,
-          0.0223,
-          0.0145,
-          0.0181,
-          0.0,
-          0.0056,
-          0.0034
-        ],
-        [
-          0.0007,
-          0.0016,
-          0.004,
-          0.0106,
-          0.0038,
-          0.0036,
-          0.0,
-          0.0017
-        ],
-        [
-          0.0004,
-          0.0006,
-          0.0014,
-          0.0019,
-          0.0037,
-          0.0021,
-          0.001,
-          0.0006
-        ]
-      ],
-      "total": {
-        "mean": 5.87,
-        "over": {
-          "5.5": 0.4908,
-          "6.5": 0.3958
-        }
-      },
-      "spread": {
-        "home_-1.5": 0.1809,
-        "away_+1.5": 0.8191,
-        "away_-1.5": 0.4243,
-        "home_+1.5": 0.5757
-      }
-    },
-    "periods": [
-      {
-        "n": 1,
-        "xg_home": 0.74,
-        "xg_away": 1.18,
-        "p_home_wins_period": 0.2296,
-        "p_away_wins_period": 0.4554,
-        "p_draw": 0.315
-      },
-      {
-        "n": 2,
-        "xg_home": 0.73,
-        "xg_away": 1.14,
-        "p_home_wins_period": 0.2349,
-        "p_away_wins_period": 0.441,
-        "p_draw": 0.3241
-      },
-      {
-        "n": 3,
-        "xg_home": 0.79,
-        "xg_away": 0.85,
-        "p_home_wins_period": 0.32,
-        "p_away_wins_period": 0.3287,
-        "p_draw": 0.3512
-      }
-    ],
-    "factors": [
-      {
-        "key": "base",
-        "label": "Joukkuevahvuus",
-        "home": 2.1138885975486286,
-        "away": 3.194063264605791,
-        "unit": "goals"
-      },
-      {
-        "key": "home_ice",
-        "label": "Kotietu",
-        "home": 1.0590956917713117,
-        "away": 1.0,
-        "unit": "mult"
-      },
-      {
-        "key": "rest",
-        "label": "Lepo / back-to-back",
-        "home": 1.0,
-        "away": 1.0,
-        "unit": "mult"
-      },
-      {
-        "key": "goalie",
-        "label": "Maalivahti",
-        "home": 1.0077220060293048,
-        "away": 0.9945606961856577,
-        "unit": "mult"
-      }
-    ],
-    "goalies": {
-      "home": {
-        "id": 8481519,
-        "name": "S. Knight",
-        "status": "projected",
-        "gsax_per60": 0.13,
-        "p_start": 0.7,
-        "mult": 0.9945606961856577
-      },
-      "away": {
-        "id": 8482661,
-        "name": "J. Wallstedt",
-        "status": "projected",
-        "gsax_per60": 0.62,
-        "p_start": 0.7,
-        "mult": 1.0077220060293048
-      }
-    },
-    "odds": {
-      "fetched_at": "2026-11-29T02:35:52Z",
-      "markets": [
-        {
-          "key": "h2h",
-          "line": null,
-          "ref": "pinnacle",
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": 0.3597,
-              "p_market": 0.3135,
-              "best": {
-                "book": "pinnacle",
-                "price": 3.11
-              },
-              "veikkaus": {
-                "price": 3.07,
-                "ev": 0.1043,
-                "value": true,
-                "stake": 0.004
-              },
-              "edge": 0.0462,
-              "ev": 0.1187,
-              "value": true,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": 0.6403,
-              "p_market": 0.6865,
-              "best": {
-                "book": "pinnacle",
-                "price": 1.42
-              },
-              "veikkaus": {
-                "price": 1.37,
-                "ev": -0.1228,
-                "value": false,
-                "stake": null
-              },
-              "edge": -0.0462,
-              "ev": -0.0908,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "veikkaus_fi",
-              "prices": [
-                3.07,
-                1.37
-              ],
-              "vig": 0.0557,
-              "valid": true
-            },
-            {
-              "book": "pinnacle",
-              "prices": [
-                3.11,
-                1.42
-              ],
-              "vig": 0.0258,
-              "valid": true
-            },
-            {
-              "book": "betsson",
-              "prices": [
-                2.96,
-                1.4
-              ],
-              "vig": 0.0521,
-              "valid": true
-            },
-            {
-              "book": "nordicbet",
-              "prices": [
-                2.96,
-                1.4
-              ],
-              "vig": 0.0521,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "1x2",
-          "line": null,
-          "ref": "median",
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": 0.244,
-              "p_market": 0.2049,
-              "best": {
-                "book": "leovegas_fi",
-                "price": 4.75
-              },
-              "veikkaus": null,
-              "edge": 0.0391,
-              "ev": 0.159,
-              "value": true,
-              "flag": null
-            },
-            {
-              "key": "draw",
-              "p_model": 0.2459,
-              "p_market": 0.1938,
-              "best": {
-                "book": "unibet_fi",
-                "price": 5.0
-              },
-              "veikkaus": null,
-              "edge": 0.0521,
-              "ev": 0.2295,
-              "value": true,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": 0.5101,
-              "p_market": 0.6013,
-              "best": {
-                "book": "marathonbet",
-                "price": 1.72
-              },
-              "veikkaus": null,
-              "edge": -0.0912,
-              "ev": -0.1226,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "unibet_fi",
-              "prices": [
-                4.7,
-                5.0,
-                1.61
-              ],
-              "vig": 0.0339,
-              "valid": true
-            },
-            {
-              "book": "leovegas_fi",
-              "prices": [
-                4.75,
-                5.0,
-                1.61
-              ],
-              "vig": 0.0316,
-              "valid": true
-            },
-            {
-              "book": "unibet_se",
-              "prices": [
-                4.75,
-                5.0,
-                1.61
-              ],
-              "vig": 0.0316,
-              "valid": true
-            },
-            {
-              "book": "marathonbet",
-              "prices": [
-                4.1,
-                4.5,
-                1.72
-              ],
-              "vig": 0.0475,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "totals",
-          "line": 5.5,
-          "ref": "median",
-          "outcomes": [
-            {
-              "key": "over",
-              "p_model": 0.4909,
-              "p_market": 0.5514,
-              "best": {
-                "book": "leovegas_fi",
-                "price": 1.73
-              },
-              "veikkaus": null,
-              "edge": -0.0605,
-              "ev": -0.1508,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "under",
-              "p_model": 0.5091,
-              "p_market": 0.4486,
-              "best": {
-                "book": "leovegas_fi",
-                "price": 2.12
-              },
-              "veikkaus": null,
-              "edge": 0.0605,
-              "ev": 0.0794,
-              "value": true,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "leovegas_fi",
-              "prices": [
-                1.73,
-                2.12
-              ],
-              "vig": 0.0497,
-              "valid": true
-            },
-            {
-              "book": "marathonbet",
-              "prices": [
-                1.72,
-                2.12
-              ],
-              "vig": 0.0531,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "totals",
-          "line": 6.0,
-          "ref": "pinnacle",
-          "outcomes": [
-            {
-              "key": "over",
-              "p_model": 0.4374,
-              "p_market": 0.5064,
-              "best": {
-                "book": "pinnacle",
-                "price": 1.92
-              },
-              "veikkaus": null,
-              "edge": -0.069,
-              "ev": -0.145,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "under",
-              "p_model": 0.5626,
-              "p_market": 0.4936,
-              "best": {
-                "book": "pinnacle",
-                "price": 1.97
-              },
-              "veikkaus": null,
-              "edge": 0.069,
-              "ev": 0.0981,
-              "value": true,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "pinnacle",
-              "prices": [
-                1.92,
-                1.97
-              ],
-              "vig": 0.0284,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "spreads",
-          "line": 1.5,
-          "ref": "pinnacle",
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": 0.5757,
-              "p_market": 0.5436,
-              "best": {
-                "book": "leovegas_fi",
-                "price": 1.88
-              },
-              "veikkaus": null,
-              "edge": 0.0321,
-              "ev": 0.0823,
-              "value": true,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": 0.4243,
-              "p_market": 0.4564,
-              "best": {
-                "book": "pinnacle",
-                "price": 2.12
-              },
-              "veikkaus": null,
-              "edge": -0.0321,
-              "ev": -0.1005,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "leovegas_fi",
-              "prices": [
-                1.88,
-                1.93
-              ],
-              "vig": 0.05,
-              "valid": true
-            },
-            {
-              "book": "pinnacle",
-              "prices": [
-                1.78,
-                2.12
-              ],
-              "vig": 0.0335,
-              "valid": true
-            },
-            {
-              "book": "betsson",
-              "prices": [
-                1.85,
-                1.95
-              ],
-              "vig": 0.0534,
-              "valid": true
-            },
-            {
-              "book": "nordicbet",
-              "prices": [
-                1.85,
-                1.95
-              ],
-              "vig": 0.0534,
-              "valid": true
-            },
-            {
-              "book": "unibet_se",
-              "prices": [
-                1.88,
-                1.93
-              ],
-              "vig": 0.05,
-              "valid": true
-            },
-            {
-              "book": "marathonbet",
-              "prices": [
-                1.79,
-                2.04
-              ],
-              "vig": 0.0489,
-              "valid": true
-            }
-          ]
-        }
-      ],
-      "picks": [
-        {
-          "market": "1x2",
-          "line": null,
-          "outcome": "draw",
-          "book": "unibet_fi",
-          "price": 5.0,
-          "p_model": 0.2459,
-          "p_market": 0.1938,
-          "edge": 0.0521,
-          "ev": 0.2295,
-          "flag": null,
-          "stake": 0.0062,
-          "veikkaus": null
-        },
-        {
-          "market": "1x2",
-          "line": null,
-          "outcome": "home",
-          "book": "leovegas_fi",
-          "price": 4.75,
-          "p_model": 0.244,
-          "p_market": 0.2049,
-          "edge": 0.0391,
-          "ev": 0.159,
-          "flag": null,
-          "stake": 0.0044,
-          "veikkaus": null
-        },
-        {
-          "market": "h2h",
-          "line": null,
-          "outcome": "home",
-          "book": "pinnacle",
-          "price": 3.11,
-          "p_model": 0.3597,
-          "p_market": 0.3135,
-          "edge": 0.0462,
-          "ev": 0.1187,
-          "flag": null,
-          "stake": 0.0055,
-          "veikkaus": {
-            "price": 3.07,
-            "ev": 0.1043,
-            "value": true,
-            "stake": 0.004
-          }
-        },
-        {
-          "market": "totals",
-          "line": 6.0,
-          "outcome": "under",
-          "book": "pinnacle",
-          "price": 1.97,
-          "p_model": 0.5626,
-          "p_market": 0.4936,
-          "edge": 0.069,
-          "ev": 0.0981,
-          "flag": null,
-          "stake": 0.0104,
-          "veikkaus": null
-        },
-        {
-          "market": "spreads",
-          "line": 1.5,
-          "outcome": "home",
-          "book": "leovegas_fi",
-          "price": 1.88,
-          "p_model": 0.5757,
-          "p_market": 0.5436,
-          "edge": 0.0321,
-          "ev": 0.0823,
-          "flag": null,
-          "stake": 0.0148,
-          "veikkaus": null
-        },
-        {
-          "market": "totals",
-          "line": 5.5,
-          "outcome": "under",
-          "book": "leovegas_fi",
-          "price": 2.12,
-          "p_model": 0.5091,
-          "p_market": 0.4486,
-          "edge": 0.0605,
-          "ev": 0.0794,
-          "flag": null,
-          "stake": 0.0034,
-          "veikkaus": null
-        }
-      ]
-    },
-    "lineup_changes": [
-      {
-        "team": "CHI",
-        "player": "Patrick Kane",
-        "player_id": 8474141,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-27",
-        "impact_attack": -0.067,
-        "impact_defense": 0.012
-      },
-      {
-        "team": "CHI",
-        "player": "Connor Bedard",
-        "player_id": 8484144,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-24",
-        "impact_attack": -0.062,
-        "impact_defense": 0.01
-      },
-      {
-        "team": "CHI",
-        "player": "Tyler Bertuzzi",
-        "player_id": 8477479,
-        "kind": "doubtful",
-        "source": "espn",
-        "detail": "Päivittäin arvioitava",
-        "since": "2026-11-28",
-        "impact_attack": -0.024,
-        "impact_defense": 0.006
-      },
-      {
-        "team": "CHI",
-        "player": "K. Korchinski",
-        "player_id": 8483466,
-        "kind": "returning",
-        "source": "nhl",
-        "detail": "Palaa kokoonpanoon",
-        "since": "2026-11-27",
-        "impact_attack": 0.006,
-        "impact_defense": -0.011
-      },
-      {
-        "team": "CHI",
-        "player": "L. Glendening",
-        "player_id": 8476822,
-        "kind": "acquired",
-        "source": "nhl",
-        "detail": "Siirtynyt joukkueesta NYR",
-        "since": "2026-11-25",
-        "impact_attack": 0.01,
-        "impact_defense": -0.007
-      },
-      {
-        "team": "CHI",
-        "player": "D. Boucher",
-        "player_id": 8485554,
-        "kind": "returning",
-        "source": "nhl",
-        "detail": "Palaa kokoonpanoon",
-        "since": "2026-11-27",
-        "impact_attack": 0.009,
-        "impact_defense": -0.005
-      },
-      {
-        "team": "CHI",
-        "player": "Bowen Byram",
-        "player_id": 8481524,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-21",
-        "impact_attack": -0.004,
-        "impact_defense": 0.007
-      },
-      {
-        "team": "CHI",
-        "player": "Jordan Greenway",
-        "player_id": 8478413,
-        "kind": "doubtful",
-        "source": "espn",
-        "detail": "Päivittäin arvioitava",
-        "since": "2026-11-28",
-        "impact_attack": -0.004,
-        "impact_defense": 0.002
-      },
-      {
-        "team": "MIN",
-        "player": "Quinn Hughes",
-        "player_id": 8480800,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-26",
-        "impact_attack": -0.054,
-        "impact_defense": 0.038
-      },
-      {
-        "team": "MIN",
-        "player": "Olli Maatta",
-        "player_id": 8476874,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-28",
-        "impact_attack": -0.011,
-        "impact_defense": 0.019
-      },
-      {
-        "team": "MIN",
-        "player": "D. Hunt",
-        "player_id": 8482094,
-        "kind": "traded_away",
-        "source": "nhl",
-        "detail": "Siirtynyt joukkueeseen NSH",
-        "since": "2026-10-25",
-        "impact_attack": -0.002,
-        "impact_defense": 0.007
-      }
-    ],
-    "insights": [
-      {
-        "id": "key_absence",
-        "team": "CHI",
-        "severity": 3,
-        "text": "Chicagon Patrick Kane poissa: maaliodotus −7 %."
-      },
-      {
-        "id": "key_absence",
-        "team": "MIN",
-        "severity": 3,
-        "text": "Minnesotan Quinn Hughes poissa: maaliodotus −5 %."
-      },
-      {
-        "id": "streak",
-        "team": "CHI",
-        "severity": 2,
-        "text": "Chicago on voittanut 4 peräkkäin."
-      },
-      {
-        "id": "period_weakness",
-        "team": "CHI",
-        "severity": 1,
-        "text": "2. erässä vastustajat luovat Chicagon vastaan enemmän (xG-osuus 39 %)."
-      },
-      {
-        "id": "form_vs_season",
-        "team": "MIN",
-        "severity": 1,
-        "text": "Minnesotan peli on heikentynyt: xG-osuus viime 10 ottelussa 46 % (kausi 51 %)."
-      },
-      {
-        "id": "luck",
-        "team": "MIN",
-        "severity": 1,
-        "text": "Minnesota on tehnyt selvästi enemmän maaleja kuin paikat edellyttävät (+1,2 maalia ottelua kohden viime 10 ottelussa) — tulokset voivat tasaantua."
-      }
-    ],
-    "players": {
-      "lineup": "projected",
-      "home": {
-        "team": "CHI",
-        "dressed": 18,
-        "goals_mean": 2.444,
-        "exp_goals": 2.359,
-        "exp_points": 6.358,
-        "unassigned": 0.035,
-        "top": [
-          {
-            "id": 8483506,
-            "name": "S. Rinzel",
-            "team": "CHI",
-            "pos": "D",
-            "toi_proj": 23.6,
-            "p_points": [
-              0.516,
-              0.167,
-              0.0384
-            ],
-            "p_goals": [
-              0.105,
-              0.0058,
-              0.0002
-            ],
-            "exp_goals": 0.111,
-            "exp_points": 0.729,
-            "odds": null
-          },
-          {
-            "id": 8483493,
-            "name": "F. Nazar",
-            "team": "CHI",
-            "pos": "C",
-            "toi_proj": 21.2,
-            "p_points": [
-              0.4835,
-              0.1441,
-              0.0303
-            ],
-            "p_goals": [
-              0.313,
-              0.0557,
-              0.0068
-            ],
-            "exp_goals": 0.376,
-            "exp_points": 0.663,
-            "odds": null
-          },
-          {
-            "id": 8484390,
-            "name": "R. Kantserov",
-            "team": "CHI",
-            "pos": "R",
-            "toi_proj": 17.1,
-            "p_points": [
-              0.4358,
-              0.1143,
-              0.0209
-            ],
-            "p_goals": [
-              0.2837,
-              0.0452,
-              0.0049
-            ],
-            "exp_goals": 0.334,
-            "exp_points": 0.574,
-            "odds": null
-          },
-          {
-            "id": 8485391,
-            "name": "A. Frondell",
-            "team": "CHI",
-            "pos": "C",
-            "toi_proj": 15.1,
-            "p_points": [
-              0.3476,
-              0.0697,
-              0.0096
-            ],
-            "p_goals": [
-              0.1531,
-              0.0125,
-              0.0007
-            ],
-            "exp_goals": 0.166,
-            "exp_points": 0.428,
-            "odds": null
-          },
-          {
-            "id": 8477987,
-            "name": "R. Donato",
-            "team": "CHI",
-            "pos": "C",
-            "toi_proj": 14.4,
-            "p_points": [
-              0.3419,
-              0.0673,
-              0.0091
-            ],
-            "p_goals": [
-              0.1691,
-              0.0153,
-              0.0009
-            ],
-            "exp_goals": 0.185,
-            "exp_points": 0.419,
-            "odds": null
-          },
-          {
-            "id": 8484197,
-            "name": "O. Moore",
-            "team": "CHI",
-            "pos": "C",
-            "toi_proj": 14.1,
-            "p_points": [
-              0.3323,
-              0.0633,
-              0.0083
-            ],
-            "p_goals": [
-              0.1337,
-              0.0094,
-              0.0004
-            ],
-            "exp_goals": 0.144,
-            "exp_points": 0.405,
-            "odds": null
-          },
-          {
-            "id": 8476882,
-            "name": "T. Teravainen",
-            "team": "CHI",
-            "pos": "C",
-            "toi_proj": 14.6,
-            "p_points": [
-              0.3061,
-              0.0531,
-              0.0063
-            ],
-            "p_goals": [
-              0.11,
-              0.0063,
-              0.0002
-            ],
-            "exp_goals": 0.117,
-            "exp_points": 0.366,
-            "odds": null
-          },
-          {
-            "id": 8482062,
-            "name": "C. Smith",
-            "team": "CHI",
-            "pos": "R",
-            "toi_proj": 14.6,
-            "p_points": [
-              0.2902,
-              0.0474,
-              0.0053
-            ],
-            "p_goals": [
-              0.1424,
-              0.0107,
-              0.0005
-            ],
-            "exp_goals": 0.154,
-            "exp_points": 0.343,
-            "odds": null
-          },
-          {
-            "id": 8478233,
-            "name": "A. Mangiapane",
-            "team": "CHI",
-            "pos": "L",
-            "toi_proj": 11.5,
-            "p_points": [
-              0.2802,
-              0.044,
-              0.0047
-            ],
-            "p_goals": [
-              0.1422,
-              0.0107,
-              0.0005
-            ],
-            "exp_goals": 0.153,
-            "exp_points": 0.329,
-            "odds": null
-          },
-          {
-            "id": 8481568,
-            "name": "A. Vlasic",
-            "team": "CHI",
-            "pos": "D",
-            "toi_proj": 26.3,
-            "p_points": [
-              0.278,
-              0.0433,
-              0.0046
-            ],
-            "p_goals": [
-              0.0377,
-              0.0007,
-              0.0
-            ],
-            "exp_goals": 0.038,
-            "exp_points": 0.326,
-            "odds": null
-          },
-          {
-            "id": 8482172,
-            "name": "L. Slaggert",
-            "team": "CHI",
-            "pos": "L",
-            "toi_proj": 10.5,
-            "p_points": [
-              0.2463,
-              0.0335,
-              0.0031
-            ],
-            "p_goals": [
-              0.1116,
-              0.0065,
-              0.0003
-            ],
-            "exp_goals": 0.118,
-            "exp_points": 0.283,
-            "odds": null
-          },
-          {
-            "id": 8483450,
-            "name": "R. Greene",
-            "team": "CHI",
-            "pos": "C",
-            "toi_proj": 15.1,
-            "p_points": [
-              0.2417,
-              0.0322,
-              0.0029
-            ],
-            "p_goals": [
-              0.1221,
-              0.0078,
-              0.0003
-            ],
-            "exp_goals": 0.13,
-            "exp_points": 0.277,
-            "odds": null
-          }
-        ]
-      },
-      "away": {
-        "team": "MIN",
-        "dressed": 18,
-        "goals_mean": 3.337,
-        "exp_goals": 3.22,
-        "exp_points": 8.681,
-        "unassigned": 0.035,
-        "top": [
-          {
-            "id": 8478864,
-            "name": "K. Kaprizov",
-            "team": "MIN",
-            "pos": "L",
-            "toi_proj": 23.2,
-            "p_points": [
-              0.761,
-              0.4213,
-              0.1738
-            ],
-            "p_goals": [
-              0.392,
-              0.0888,
-              0.0135
-            ],
-            "exp_goals": 0.496,
-            "exp_points": 1.427,
-            "odds": null
-          },
-          {
-            "id": 8481557,
-            "name": "M. Boldy",
-            "team": "MIN",
-            "pos": "L",
-            "toi_proj": 22.7,
-            "p_points": [
-              0.667,
-              0.3014,
-              0.0978
-            ],
-            "p_goals": [
-              0.3494,
-              0.0691,
-              0.0091
-            ],
-            "exp_goals": 0.429,
-            "exp_points": 1.095,
-            "odds": null
-          },
-          {
-            "id": 8478493,
-            "name": "J. Eriksson Ek",
-            "team": "MIN",
-            "pos": "C",
-            "toi_proj": 20.9,
-            "p_points": [
-              0.6242,
-              0.2565,
-              0.0747
-            ],
-            "p_goals": [
-              0.3452,
-              0.0673,
-              0.0088
-            ],
-            "exp_goals": 0.422,
-            "exp_points": 0.975,
-            "odds": null
-          },
-          {
-            "id": 8476399,
-            "name": "B. Coleman",
-            "team": "MIN",
-            "pos": "L",
-            "toi_proj": 16.3,
-            "p_points": [
-              0.4417,
-              0.1156,
-              0.0205
-            ],
-            "p_goals": [
-              0.2619,
-              0.0373,
-              0.0035
-            ],
-            "exp_goals": 0.303,
-            "exp_points": 0.581,
-            "odds": null
-          },
-          {
-            "id": 8482122,
-            "name": "B. Faber",
-            "team": "MIN",
-            "pos": "D",
-            "toi_proj": 27.4,
-            "p_points": [
-              0.4133,
-              0.0998,
-              0.0163
-            ],
-            "p_goals": [
-              0.135,
-              0.0094,
-              0.0004
-            ],
-            "exp_goals": 0.145,
-            "exp_points": 0.531,
-            "odds": null
-          },
-          {
-            "id": 8483525,
-            "name": "D. Yurov",
-            "team": "MIN",
-            "pos": "R",
-            "toi_proj": 16.2,
-            "p_points": [
-              0.3601,
-              0.0738,
-              0.0101
-            ],
-            "p_goals": [
-              0.2293,
-              0.0282,
-              0.0023
-            ],
-            "exp_goals": 0.26,
-            "exp_points": 0.445,
-            "odds": null
-          },
-          {
-            "id": 8485702,
-            "name": "M. Shabanov",
-            "team": "MIN",
-            "pos": "R",
-            "toi_proj": 15.1,
-            "p_points": [
-              0.3558,
-              0.0719,
-              0.0097
-            ],
-            "p_goals": [
-              0.2012,
-              0.0215,
-              0.0015
-            ],
-            "exp_goals": 0.224,
-            "exp_points": 0.438,
-            "odds": null
-          },
-          {
-            "id": 8474716,
-            "name": "J. Spurgeon",
-            "team": "MIN",
-            "pos": "D",
-            "toi_proj": 20.7,
-            "p_points": [
-              0.3448,
-              0.0672,
-              0.0087
-            ],
-            "p_goals": [
-              0.0753,
-              0.0029,
-              0.0001
-            ],
-            "exp_goals": 0.078,
-            "exp_points": 0.422,
-            "odds": null
-          },
-          {
-            "id": 8476463,
-            "name": "J. Brodin",
-            "team": "MIN",
-            "pos": "D",
-            "toi_proj": 23.4,
-            "p_points": [
-              0.3174,
-              0.0562,
-              0.0066
-            ],
-            "p_goals": [
-              0.0366,
-              0.0007,
-              0.0
-            ],
-            "exp_goals": 0.037,
-            "exp_points": 0.381,
-            "odds": null
-          },
-          {
-            "id": 8481553,
-            "name": "B. Brink",
-            "team": "MIN",
-            "pos": "R",
-            "toi_proj": 11.9,
-            "p_points": [
-              0.3107,
-              0.0537,
-              0.0062
-            ],
-            "p_goals": [
-              0.1248,
-              0.008,
-              0.0003
-            ],
-            "exp_goals": 0.133,
-            "exp_points": 0.371,
-            "odds": null
-          },
-          {
-            "id": 8477446,
-            "name": "M. McCarron",
-            "team": "MIN",
-            "pos": "C",
-            "toi_proj": 13.6,
-            "p_points": [
-              0.2928,
-              0.0473,
-              0.0051
-            ],
-            "p_goals": [
-              0.1361,
-              0.0096,
-              0.0004
-            ],
-            "exp_goals": 0.146,
-            "exp_points": 0.346,
-            "odds": null
-          },
-          {
-            "id": 8477451,
-            "name": "R. Hartman",
-            "team": "MIN",
-            "pos": "R",
-            "toi_proj": 11.9,
-            "p_points": [
-              0.285,
-              0.0447,
-              0.0046
-            ],
-            "p_goals": [
-              0.133,
-              0.0091,
-              0.0004
-            ],
-            "exp_goals": 0.143,
-            "exp_points": 0.335,
-            "odds": null
-          }
-        ]
-      }
-    },
-    "form": {
-      "home": {
-        "seq": [
-          "V",
-          "V",
-          "V",
-          "V",
-          "H",
-          "V",
-          "J",
-          "V",
-          "H",
-          "H"
-        ],
-        "last10": "6-3-1",
-        "streak": "V4",
-        "gf": 33,
-        "ga": 34,
-        "xgf_pct": 0.435
-      },
-      "away": {
-        "seq": [
-          "J",
-          "H",
-          "V",
-          "J",
-          "V",
-          "V",
-          "V",
-          "V",
-          "V",
-          "J"
-        ],
-        "last10": "6-1-3",
-        "streak": "J1",
-        "gf": 41,
-        "ga": 25,
-        "xgf_pct": 0.461
-      }
-    },
-    "season_compare": {
-      "home": {
-        "now": {
-          "gp": 26,
-          "pts_pct": 0.423,
-          "gf_pg": 2.65,
-          "ga_pg": 3.73,
-          "xgf_pct": 0.416,
-          "pp": 0.225,
-          "pk": 0.786
-        },
-        "last": {
-          "gp": 82,
-          "pts_pct": 0.439,
-          "gf_pg": 2.56,
-          "ga_pg": 3.29,
-          "xgf_pct": 0.441,
-          "pp": 0.144,
-          "pk": 0.842
-        }
-      },
-      "away": {
-        "now": {
-          "gp": 28,
-          "pts_pct": 0.75,
-          "gf_pg": 3.61,
-          "ga_pg": 2.29,
-          "xgf_pct": 0.514,
-          "pp": 0.2,
-          "pk": 0.764
-        },
-        "last": {
-          "gp": 82,
-          "pts_pct": 0.634,
-          "gf_pg": 3.27,
-          "ga_pg": 2.87,
-          "xgf_pct": 0.511,
-          "pp": 0.221,
-          "pk": 0.82
-        }
-      }
-    },
-    "h2h": {
-      "summary": "MIN 3–1 viimeisissä 4 kohtaamisessa",
-      "games": [
-        {
-          "date": "2026-03-19",
-          "home": "MIN",
-          "away": "CHI",
-          "score": "1-2",
-          "xg": "2.5-2.5"
-        },
-        {
-          "date": "2026-03-17",
-          "home": "CHI",
-          "away": "MIN",
-          "score": "3-4",
-          "xg": "2.9-2.9"
-        },
-        {
-          "date": "2026-01-27",
-          "home": "MIN",
-          "away": "CHI",
-          "score": "4-3",
-          "xg": "2.5-3.5"
-        },
-        {
-          "date": "2025-11-26",
-          "home": "CHI",
-          "away": "MIN",
-          "score": "3-4",
-          "xg": "3.7-2.6"
-        }
-      ]
-    }
-  },
-  {
     "id": 2026020429,
     "start_utc": "2026-11-29T22:00:00Z",
     "nhl_date": "2026-11-29",
-    "state": "upcoming",
+    "state": "started",
     "home": {
       "id": 6,
       "abbr": "BOS",
@@ -2848,13 +1372,13 @@
       "most_likely": {
         "home": 2,
         "away": 3,
-        "p": 0.0703
+        "p": 0.0704
       },
       "top": [
         {
           "home": 2,
           "away": 3,
-          "p": 0.0703
+          "p": 0.0704
         },
         {
           "home": 3,
@@ -2902,8 +1426,8 @@
           0.0074,
           0.0449,
           0.0,
-          0.0703,
-          0.0363,
+          0.0704,
+          0.0362,
           0.0514,
           0.0107,
           0.0058
@@ -2962,15 +1486,15 @@
       "total": {
         "mean": 5.96,
         "over": {
-          "5.5": 0.5145,
+          "5.5": 0.5144,
           "6.5": 0.4189
         }
       },
       "spread": {
         "home_-1.5": 0.2415,
         "away_+1.5": 0.7585,
-        "away_-1.5": 0.3574,
-        "home_+1.5": 0.6426
+        "away_-1.5": 0.3573,
+        "home_+1.5": 0.6427
       }
     },
     "periods": [
@@ -3003,7 +1527,7 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.437980835980703,
+        "home": 2.4379808359807034,
         "away": 2.938539221774629,
         "unit": "goals"
       },
@@ -3047,7 +1571,486 @@
         "mult": 0.984095831641998
       }
     },
-    "odds": null,
+    "odds": {
+      "fetched_at": "2026-11-29T22:09:38Z",
+      "markets": [
+        {
+          "key": "h2h",
+          "line": null,
+          "ref": "pinnacle",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.4368,
+              "p_market": 0.4332,
+              "best": {
+                "book": "pinnacle",
+                "price": 2.25
+              },
+              "veikkaus": {
+                "price": 2.18,
+                "ev": -0.0478,
+                "value": false,
+                "stake": null
+              },
+              "edge": 0.0036,
+              "ev": -0.0172,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.5632,
+              "p_market": 0.5668,
+              "best": {
+                "book": "pinnacle",
+                "price": 1.72
+              },
+              "veikkaus": {
+                "price": 1.68,
+                "ev": -0.0538,
+                "value": false,
+                "stake": null
+              },
+              "edge": -0.0036,
+              "ev": -0.0313,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "veikkaus_fi",
+              "prices": [
+                2.18,
+                1.68
+              ],
+              "vig": 0.054,
+              "valid": true
+            },
+            {
+              "book": "pinnacle",
+              "prices": [
+                2.25,
+                1.72
+              ],
+              "vig": 0.0258,
+              "valid": true
+            },
+            {
+              "book": "betsson",
+              "prices": [
+                2.12,
+                1.72
+              ],
+              "vig": 0.0531,
+              "valid": true
+            },
+            {
+              "book": "nordicbet",
+              "prices": [
+                2.12,
+                1.72
+              ],
+              "vig": 0.0531,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "1x2",
+          "line": null,
+          "ref": "median",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.3102,
+              "p_market": 0.344,
+              "best": {
+                "book": "marathonbet",
+                "price": 2.89
+              },
+              "veikkaus": null,
+              "edge": -0.0338,
+              "ev": -0.1035,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "draw",
+              "p_model": 0.25,
+              "p_market": 0.2279,
+              "best": {
+                "book": "unibet_fi",
+                "price": 4.25
+              },
+              "veikkaus": null,
+              "edge": 0.0221,
+              "ev": 0.0625,
+              "value": true,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.4399,
+              "p_market": 0.4281,
+              "best": {
+                "book": "leovegas_fi",
+                "price": 2.28
+              },
+              "veikkaus": null,
+              "edge": 0.0118,
+              "ev": 0.003,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "unibet_fi",
+              "prices": [
+                2.8,
+                4.25,
+                2.25
+              ],
+              "vig": 0.0369,
+              "valid": true
+            },
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                2.8,
+                4.25,
+                2.28
+              ],
+              "vig": 0.031,
+              "valid": true
+            },
+            {
+              "book": "coolbet",
+              "prices": [
+                2.85,
+                4.05,
+                2.2
+              ],
+              "vig": 0.0523,
+              "valid": true
+            },
+            {
+              "book": "unibet_se",
+              "prices": [
+                2.8,
+                4.25,
+                2.28
+              ],
+              "vig": 0.031,
+              "valid": true
+            },
+            {
+              "book": "marathonbet",
+              "prices": [
+                2.89,
+                4.2,
+                2.16
+              ],
+              "vig": 0.0471,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "totals",
+          "line": 5.5,
+          "ref": "median",
+          "outcomes": [
+            {
+              "key": "over",
+              "p_model": 0.5144,
+              "p_market": 0.5506,
+              "best": {
+                "book": "marathonbet",
+                "price": 1.75
+              },
+              "veikkaus": null,
+              "edge": -0.0362,
+              "ev": -0.0997,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "under",
+              "p_model": 0.4856,
+              "p_market": 0.4494,
+              "best": {
+                "book": "leovegas_fi",
+                "price": 2.14
+              },
+              "veikkaus": null,
+              "edge": 0.0362,
+              "ev": 0.0391,
+              "value": true,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                1.71,
+                2.14
+              ],
+              "vig": 0.0521,
+              "valid": true
+            },
+            {
+              "book": "coolbet",
+              "prices": [
+                1.73,
+                2.12
+              ],
+              "vig": 0.0497,
+              "valid": true
+            },
+            {
+              "book": "marathonbet",
+              "prices": [
+                1.75,
+                2.08
+              ],
+              "vig": 0.0522,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "totals",
+          "line": 6.0,
+          "ref": "pinnacle",
+          "outcomes": [
+            {
+              "key": "over",
+              "p_model": 0.4632,
+              "p_market": 0.4974,
+              "best": {
+                "book": "pinnacle",
+                "price": 1.95
+              },
+              "veikkaus": null,
+              "edge": -0.0343,
+              "ev": -0.0876,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "under",
+              "p_model": 0.5368,
+              "p_market": 0.5026,
+              "best": {
+                "book": "pinnacle",
+                "price": 1.93
+              },
+              "veikkaus": null,
+              "edge": 0.0343,
+              "ev": 0.0327,
+              "value": true,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "pinnacle",
+              "prices": [
+                1.95,
+                1.93
+              ],
+              "vig": 0.031,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "spreads",
+          "line": 0.0,
+          "ref": null,
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": null,
+              "p_market": null,
+              "best": {
+                "book": "marathonbet",
+                "price": 2.2
+              },
+              "veikkaus": null,
+              "edge": null,
+              "ev": null,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": null,
+              "p_market": null,
+              "best": {
+                "book": "marathonbet",
+                "price": 1.68
+              },
+              "veikkaus": null,
+              "edge": null,
+              "ev": null,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "marathonbet",
+              "prices": [
+                2.2,
+                1.68
+              ],
+              "vig": 0.0498,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "spreads",
+          "line": 1.5,
+          "ref": "pinnacle",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.6427,
+              "p_market": 0.6613,
+              "best": {
+                "book": "pinnacle",
+                "price": 1.46
+              },
+              "veikkaus": null,
+              "edge": -0.0186,
+              "ev": -0.0617,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.3573,
+              "p_market": 0.3387,
+              "best": {
+                "book": "leovegas_fi",
+                "price": 2.9
+              },
+              "veikkaus": null,
+              "edge": 0.0186,
+              "ev": 0.0362,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                1.41,
+                2.9
+              ],
+              "vig": 0.054,
+              "valid": true
+            },
+            {
+              "book": "pinnacle",
+              "prices": [
+                1.46,
+                2.85
+              ],
+              "vig": 0.0358,
+              "valid": true
+            },
+            {
+              "book": "betsson",
+              "prices": [
+                1.44,
+                2.8
+              ],
+              "vig": 0.0516,
+              "valid": true
+            },
+            {
+              "book": "coolbet",
+              "prices": [
+                1.44,
+                2.8
+              ],
+              "vig": 0.0516,
+              "valid": true
+            },
+            {
+              "book": "nordicbet",
+              "prices": [
+                1.44,
+                2.8
+              ],
+              "vig": 0.0516,
+              "valid": true
+            },
+            {
+              "book": "unibet_se",
+              "prices": [
+                1.41,
+                2.9
+              ],
+              "vig": 0.054,
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "picks": [
+        {
+          "market": "1x2",
+          "line": null,
+          "outcome": "draw",
+          "book": "unibet_fi",
+          "price": 4.25,
+          "p_model": 0.25,
+          "p_market": 0.2279,
+          "edge": 0.0221,
+          "ev": 0.0625,
+          "flag": null,
+          "stake": 0.0012,
+          "veikkaus": null
+        },
+        {
+          "market": "totals",
+          "line": 5.5,
+          "outcome": "under",
+          "book": "leovegas_fi",
+          "price": 2.14,
+          "p_model": 0.4856,
+          "p_market": 0.4494,
+          "edge": 0.0362,
+          "ev": 0.0391,
+          "flag": null,
+          "stake": 0.0001,
+          "veikkaus": null
+        },
+        {
+          "market": "totals",
+          "line": 6.0,
+          "outcome": "under",
+          "book": "pinnacle",
+          "price": 1.93,
+          "p_model": 0.5368,
+          "p_market": 0.5026,
+          "edge": 0.0343,
+          "ev": 0.0327,
+          "flag": null,
+          "stake": 0.0008,
+          "veikkaus": null
+        }
+      ]
+    },
     "lineup_changes": [
       {
         "team": "NSH",
@@ -3438,7 +2441,7 @@
             "pos": "C",
             "toi_proj": 21.3,
             "p_points": [
-              0.4947,
+              0.4946,
               0.1492,
               0.0309
             ],
@@ -3458,7 +2461,7 @@
             "pos": "C",
             "toi_proj": 17.4,
             "p_points": [
-              0.4776,
+              0.4775,
               0.1378,
               0.0272
             ],
@@ -3794,7 +2797,7 @@
         {
           "home": 3,
           "away": 2,
-          "p": 0.0584
+          "p": 0.0585
         },
         {
           "home": 2,
@@ -3841,7 +2844,7 @@
         [
           0.0135,
           0.0204,
-          0.0584,
+          0.0585,
           0.0,
           0.0533,
           0.0211,
@@ -3851,7 +2854,7 @@
         [
           0.0038,
           0.0301,
-          0.0231,
+          0.023,
           0.0441,
           0.0,
           0.0222,
@@ -3892,13 +2895,13 @@
       "total": {
         "mean": 6.0,
         "over": {
-          "5.5": 0.52,
+          "5.5": 0.5199,
           "6.5": 0.4253
         }
       },
       "spread": {
-        "home_-1.5": 0.1822,
-        "away_+1.5": 0.8178,
+        "home_-1.5": 0.1821,
+        "away_+1.5": 0.8179,
         "away_-1.5": 0.4427,
         "home_+1.5": 0.5573
       }
@@ -3933,7 +2936,7 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.1907787987477048,
+        "home": 2.190778798747705,
         "away": 3.273641883763707,
         "unit": "goals"
       },
@@ -3977,7 +2980,477 @@
         "mult": 0.9949945098835353
       }
     },
-    "odds": null,
+    "odds": {
+      "fetched_at": "2026-11-29T22:09:38Z",
+      "markets": [
+        {
+          "key": "h2h",
+          "line": null,
+          "ref": "pinnacle",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.3507,
+              "p_market": 0.3602,
+              "best": {
+                "book": "veikkaus_fi",
+                "price": 2.7
+              },
+              "veikkaus": {
+                "price": 2.7,
+                "ev": -0.0531,
+                "value": false,
+                "stake": null
+              },
+              "edge": -0.0095,
+              "ev": -0.0531,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.6493,
+              "p_market": 0.6398,
+              "best": {
+                "book": "pinnacle",
+                "price": 1.52
+              },
+              "veikkaus": {
+                "price": 1.46,
+                "ev": -0.052,
+                "value": false,
+                "stake": null
+              },
+              "edge": 0.0095,
+              "ev": -0.0131,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "veikkaus_fi",
+              "prices": [
+                2.7,
+                1.46
+              ],
+              "vig": 0.0553,
+              "valid": true
+            },
+            {
+              "book": "pinnacle",
+              "prices": [
+                2.7,
+                1.52
+              ],
+              "vig": 0.0283,
+              "valid": true
+            },
+            {
+              "book": "betsson",
+              "prices": [
+                2.63,
+                1.49
+              ],
+              "vig": 0.0514,
+              "valid": true
+            },
+            {
+              "book": "nordicbet",
+              "prices": [
+                2.63,
+                1.49
+              ],
+              "vig": 0.0514,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "1x2",
+          "line": null,
+          "ref": "median",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.2453,
+              "p_market": 0.2486,
+              "best": {
+                "book": "unibet_fi",
+                "price": 3.9
+              },
+              "veikkaus": null,
+              "edge": -0.0033,
+              "ev": -0.0433,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "draw",
+              "p_model": 0.2261,
+              "p_market": 0.2138,
+              "best": {
+                "book": "leovegas_fi",
+                "price": 4.6
+              },
+              "veikkaus": null,
+              "edge": 0.0123,
+              "ev": 0.0401,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.5286,
+              "p_market": 0.5376,
+              "best": {
+                "book": "marathonbet",
+                "price": 1.88
+              },
+              "veikkaus": null,
+              "edge": -0.009,
+              "ev": -0.0062,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "unibet_fi",
+              "prices": [
+                3.9,
+                4.5,
+                1.79
+              ],
+              "vig": 0.0373,
+              "valid": true
+            },
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                3.9,
+                4.6,
+                1.8
+              ],
+              "vig": 0.0294,
+              "valid": true
+            },
+            {
+              "book": "coolbet",
+              "prices": [
+                3.65,
+                4.4,
+                1.82
+              ],
+              "vig": 0.0507,
+              "valid": true
+            },
+            {
+              "book": "unibet_se",
+              "prices": [
+                3.9,
+                4.6,
+                1.8
+              ],
+              "vig": 0.0294,
+              "valid": true
+            },
+            {
+              "book": "marathonbet",
+              "prices": [
+                3.5,
+                4.35,
+                1.88
+              ],
+              "vig": 0.0475,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "totals",
+          "line": 5.5,
+          "ref": "median",
+          "outcomes": [
+            {
+              "key": "over",
+              "p_model": 0.5199,
+              "p_market": 0.5685,
+              "best": {
+                "book": "marathonbet",
+                "price": 1.69
+              },
+              "veikkaus": null,
+              "edge": -0.0485,
+              "ev": -0.1213,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "under",
+              "p_model": 0.4801,
+              "p_market": 0.4315,
+              "best": {
+                "book": "leovegas_fi",
+                "price": 2.23
+              },
+              "veikkaus": null,
+              "edge": 0.0485,
+              "ev": 0.0706,
+              "value": true,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                1.65,
+                2.23
+              ],
+              "vig": 0.0545,
+              "valid": true
+            },
+            {
+              "book": "marathonbet",
+              "prices": [
+                1.69,
+                2.17
+              ],
+              "vig": 0.0525,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "totals",
+          "line": 6.0,
+          "ref": "pinnacle",
+          "outcomes": [
+            {
+              "key": "over",
+              "p_model": 0.4697,
+              "p_market": 0.5155,
+              "best": {
+                "book": "pinnacle",
+                "price": 1.88
+              },
+              "veikkaus": null,
+              "edge": -0.0457,
+              "ev": -0.1058,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "under",
+              "p_model": 0.5302,
+              "p_market": 0.4845,
+              "best": {
+                "book": "pinnacle",
+                "price": 2.0
+              },
+              "veikkaus": null,
+              "edge": 0.0457,
+              "ev": 0.0548,
+              "value": true,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "pinnacle",
+              "prices": [
+                1.88,
+                2.0
+              ],
+              "vig": 0.0319,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "spreads",
+          "line": 1.0,
+          "ref": null,
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": null,
+              "p_market": null,
+              "best": {
+                "book": "marathonbet",
+                "price": 1.78
+              },
+              "veikkaus": null,
+              "edge": null,
+              "ev": null,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": null,
+              "p_market": null,
+              "best": {
+                "book": "marathonbet",
+                "price": 2.05
+              },
+              "veikkaus": null,
+              "edge": null,
+              "ev": null,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "marathonbet",
+              "prices": [
+                1.78,
+                2.05
+              ],
+              "vig": 0.0496,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "spreads",
+          "line": 1.5,
+          "ref": "pinnacle",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.5573,
+              "p_market": 0.5865,
+              "best": {
+                "book": "leovegas_fi",
+                "price": 1.68
+              },
+              "veikkaus": null,
+              "edge": -0.0292,
+              "ev": -0.0637,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.4427,
+              "p_market": 0.4135,
+              "best": {
+                "book": "pinnacle",
+                "price": 2.34
+              },
+              "veikkaus": null,
+              "edge": 0.0292,
+              "ev": 0.0359,
+              "value": true,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                1.68,
+                2.2
+              ],
+              "vig": 0.0498,
+              "valid": true
+            },
+            {
+              "book": "pinnacle",
+              "prices": [
+                1.65,
+                2.34
+              ],
+              "vig": 0.0334,
+              "valid": true
+            },
+            {
+              "book": "betsson",
+              "prices": [
+                1.62,
+                2.3
+              ],
+              "vig": 0.0521,
+              "valid": true
+            },
+            {
+              "book": "coolbet",
+              "prices": [
+                1.64,
+                2.27
+              ],
+              "vig": 0.0503,
+              "valid": true
+            },
+            {
+              "book": "nordicbet",
+              "prices": [
+                1.62,
+                2.3
+              ],
+              "vig": 0.0521,
+              "valid": true
+            },
+            {
+              "book": "unibet_se",
+              "prices": [
+                1.68,
+                2.2
+              ],
+              "vig": 0.0498,
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "picks": [
+        {
+          "market": "totals",
+          "line": 5.5,
+          "outcome": "under",
+          "book": "leovegas_fi",
+          "price": 2.23,
+          "p_model": 0.4801,
+          "p_market": 0.4315,
+          "edge": 0.0485,
+          "ev": 0.0706,
+          "flag": null,
+          "stake": 0.0033,
+          "veikkaus": null
+        },
+        {
+          "market": "totals",
+          "line": 6.0,
+          "outcome": "under",
+          "book": "pinnacle",
+          "price": 2.0,
+          "p_model": 0.5302,
+          "p_market": 0.4845,
+          "edge": 0.0457,
+          "ev": 0.0548,
+          "flag": null,
+          "stake": 0.0037,
+          "veikkaus": null
+        },
+        {
+          "market": "spreads",
+          "line": 1.5,
+          "outcome": "away",
+          "book": "pinnacle",
+          "price": 2.34,
+          "p_model": 0.4427,
+          "p_market": 0.4135,
+          "edge": 0.0292,
+          "ev": 0.0359,
+          "flag": null,
+          "stake": 0.0003,
+          "veikkaus": null
+        }
+      ]
+    },
     "lineup_changes": [
       {
         "team": "NYR",
@@ -4876,8 +4349,8 @@
           0.0342,
           0.0558,
           0.0,
-          0.0205,
-          0.0061,
+          0.0206,
+          0.006,
           0.0067
         ],
         [
@@ -4955,7 +4428,7 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.7928325840262165,
+        "home": 2.7928325840262174,
         "away": 2.5425893352389792,
         "unit": "goals"
       },
@@ -4999,7 +4472,491 @@
         "mult": 0.9947203769818085
       }
     },
-    "odds": null,
+    "odds": {
+      "fetched_at": "2026-11-29T22:09:38Z",
+      "markets": [
+        {
+          "key": "h2h",
+          "line": null,
+          "ref": "pinnacle",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.5627,
+              "p_market": 0.5344,
+              "best": {
+                "book": "pinnacle",
+                "price": 1.83
+              },
+              "veikkaus": {
+                "price": 1.82,
+                "ev": 0.0241,
+                "value": false,
+                "stake": null
+              },
+              "edge": 0.0283,
+              "ev": 0.0297,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.4373,
+              "p_market": 0.4656,
+              "best": {
+                "book": "pinnacle",
+                "price": 2.1
+              },
+              "veikkaus": {
+                "price": 1.98,
+                "ev": -0.1341,
+                "value": false,
+                "stake": null
+              },
+              "edge": -0.0283,
+              "ev": -0.0817,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "veikkaus_fi",
+              "prices": [
+                1.82,
+                1.98
+              ],
+              "vig": 0.0545,
+              "valid": true
+            },
+            {
+              "book": "pinnacle",
+              "prices": [
+                1.83,
+                2.1
+              ],
+              "vig": 0.0226,
+              "valid": true
+            },
+            {
+              "book": "betsson",
+              "prices": [
+                1.82,
+                1.99
+              ],
+              "vig": 0.052,
+              "valid": true
+            },
+            {
+              "book": "nordicbet",
+              "prices": [
+                1.82,
+                1.99
+              ],
+              "vig": 0.052,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "1x2",
+          "line": null,
+          "ref": "median",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.4308,
+              "p_market": 0.399,
+              "best": {
+                "book": "unibet_fi",
+                "price": 2.43
+              },
+              "veikkaus": null,
+              "edge": 0.0318,
+              "ev": 0.0468,
+              "value": true,
+              "flag": null
+            },
+            {
+              "key": "draw",
+              "p_model": 0.2535,
+              "p_market": 0.2281,
+              "best": {
+                "book": "unibet_fi",
+                "price": 4.25
+              },
+              "veikkaus": null,
+              "edge": 0.0254,
+              "ev": 0.0774,
+              "value": true,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.3157,
+              "p_market": 0.3729,
+              "best": {
+                "book": "marathonbet",
+                "price": 2.66
+              },
+              "veikkaus": null,
+              "edge": -0.0572,
+              "ev": -0.1602,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "unibet_fi",
+              "prices": [
+                2.43,
+                4.25,
+                2.6
+              ],
+              "vig": 0.0314,
+              "valid": true
+            },
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                2.43,
+                4.25,
+                2.6
+              ],
+              "vig": 0.0314,
+              "valid": true
+            },
+            {
+              "book": "coolbet",
+              "prices": [
+                2.35,
+                4.2,
+                2.6
+              ],
+              "vig": 0.0482,
+              "valid": true
+            },
+            {
+              "book": "unibet_se",
+              "prices": [
+                2.43,
+                4.25,
+                2.6
+              ],
+              "vig": 0.0314,
+              "valid": true
+            },
+            {
+              "book": "marathonbet",
+              "prices": [
+                2.3,
+                4.25,
+                2.66
+              ],
+              "vig": 0.046,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "totals",
+          "line": 6.5,
+          "ref": "pinnacle",
+          "outcomes": [
+            {
+              "key": "over",
+              "p_model": 0.4132,
+              "p_market": 0.4884,
+              "best": {
+                "book": "marathonbet",
+                "price": 2.21
+              },
+              "veikkaus": null,
+              "edge": -0.0752,
+              "ev": -0.0868,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "under",
+              "p_model": 0.5868,
+              "p_market": 0.5116,
+              "best": {
+                "book": "pinnacle",
+                "price": 1.9
+              },
+              "veikkaus": null,
+              "edge": 0.0752,
+              "ev": 0.1149,
+              "value": true,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                2.2,
+                1.67
+              ],
+              "vig": 0.0533,
+              "valid": true
+            },
+            {
+              "book": "pinnacle",
+              "prices": [
+                1.99,
+                1.9
+              ],
+              "vig": 0.0288,
+              "valid": true
+            },
+            {
+              "book": "marathonbet",
+              "prices": [
+                2.21,
+                1.67
+              ],
+              "vig": 0.0513,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "spreads",
+          "line": -1.5,
+          "ref": "pinnacle",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.3498,
+              "p_market": 0.3205,
+              "best": {
+                "book": "betsson",
+                "price": 3.05
+              },
+              "veikkaus": null,
+              "edge": 0.0293,
+              "ev": 0.0669,
+              "value": true,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.6502,
+              "p_market": 0.6795,
+              "best": {
+                "book": "pinnacle",
+                "price": 1.42
+              },
+              "veikkaus": null,
+              "edge": -0.0293,
+              "ev": -0.0767,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "pinnacle",
+              "prices": [
+                3.01,
+                1.42
+              ],
+              "vig": 0.0365,
+              "valid": true
+            },
+            {
+              "book": "betsson",
+              "prices": [
+                3.05,
+                1.38
+              ],
+              "vig": 0.0525,
+              "valid": true
+            },
+            {
+              "book": "coolbet",
+              "prices": [
+                3.03,
+                1.39
+              ],
+              "vig": 0.0495,
+              "valid": true
+            },
+            {
+              "book": "nordicbet",
+              "prices": [
+                3.05,
+                1.38
+              ],
+              "vig": 0.0525,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "spreads",
+          "line": 0.0,
+          "ref": null,
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": null,
+              "p_market": null,
+              "best": {
+                "book": "marathonbet",
+                "price": 1.78
+              },
+              "veikkaus": null,
+              "edge": null,
+              "ev": null,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": null,
+              "p_market": null,
+              "best": {
+                "book": "marathonbet",
+                "price": 2.05
+              },
+              "veikkaus": null,
+              "edge": null,
+              "ev": null,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "marathonbet",
+              "prices": [
+                1.78,
+                2.05
+              ],
+              "vig": 0.0496,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "spreads",
+          "line": 1.5,
+          "ref": "median",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.7549,
+              "p_market": 0.7158,
+              "best": {
+                "book": "leovegas_fi",
+                "price": 1.33
+              },
+              "veikkaus": null,
+              "edge": 0.0391,
+              "ev": 0.004,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.2451,
+              "p_market": 0.2842,
+              "best": {
+                "book": "leovegas_fi",
+                "price": 3.35
+              },
+              "veikkaus": null,
+              "edge": -0.0391,
+              "ev": -0.1789,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                1.33,
+                3.35
+              ],
+              "vig": 0.0504,
+              "valid": true
+            },
+            {
+              "book": "unibet_se",
+              "prices": [
+                1.33,
+                3.35
+              ],
+              "vig": 0.0504,
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "picks": [
+        {
+          "market": "totals",
+          "line": 6.5,
+          "outcome": "under",
+          "book": "pinnacle",
+          "price": 1.9,
+          "p_model": 0.5868,
+          "p_market": 0.5116,
+          "edge": 0.0752,
+          "ev": 0.1149,
+          "flag": null,
+          "stake": 0.0121,
+          "veikkaus": null
+        },
+        {
+          "market": "1x2",
+          "line": null,
+          "outcome": "draw",
+          "book": "unibet_fi",
+          "price": 4.25,
+          "p_model": 0.2535,
+          "p_market": 0.2281,
+          "edge": 0.0254,
+          "ev": 0.0774,
+          "flag": null,
+          "stake": 0.0018,
+          "veikkaus": null
+        },
+        {
+          "market": "spreads",
+          "line": -1.5,
+          "outcome": "home",
+          "book": "betsson",
+          "price": 3.05,
+          "p_model": 0.3498,
+          "p_market": 0.3205,
+          "edge": 0.0293,
+          "ev": 0.0669,
+          "flag": null,
+          "stake": 0.0027,
+          "veikkaus": null
+        },
+        {
+          "market": "1x2",
+          "line": null,
+          "outcome": "home",
+          "book": "unibet_fi",
+          "price": 2.43,
+          "p_model": 0.4308,
+          "p_market": 0.399,
+          "edge": 0.0318,
+          "ev": 0.0468,
+          "flag": null,
+          "stake": 0.0014,
+          "veikkaus": null
+        }
+      ]
+    },
     "lineup_changes": [
       {
         "team": "PIT",
@@ -5510,7 +5467,7 @@
             "p_points": [
               0.4737,
               0.1381,
-              0.0281
+              0.028
             ],
             "p_goals": [
               0.2366,
@@ -5822,13 +5779,13 @@
       "most_likely": {
         "home": 2,
         "away": 3,
-        "p": 0.0657
+        "p": 0.0658
       },
       "top": [
         {
           "home": 2,
           "away": 3,
-          "p": 0.0657
+          "p": 0.0658
         },
         {
           "home": 3,
@@ -5876,8 +5833,8 @@
           0.0094,
           0.0455,
           0.0,
-          0.0657,
-          0.0329,
+          0.0658,
+          0.0328,
           0.0391,
           0.0067,
           0.0036
@@ -5936,15 +5893,15 @@
       "total": {
         "mean": 5.92,
         "over": {
-          "5.5": 0.5059,
+          "5.5": 0.5058,
           "6.5": 0.4104
         }
       },
       "spread": {
         "home_-1.5": 0.3218,
         "away_+1.5": 0.6782,
-        "away_-1.5": 0.2809,
-        "home_+1.5": 0.7191
+        "away_-1.5": 0.2808,
+        "home_+1.5": 0.7192
       }
     },
     "periods": [
@@ -6021,7 +5978,496 @@
         "mult": 0.999301827784234
       }
     },
-    "odds": null,
+    "odds": {
+      "fetched_at": "2026-11-29T22:09:38Z",
+      "markets": [
+        {
+          "key": "h2h",
+          "line": null,
+          "ref": "pinnacle",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.5231,
+              "p_market": 0.5482,
+              "best": {
+                "book": "pinnacle",
+                "price": 1.78
+              },
+              "veikkaus": {
+                "price": 1.72,
+                "ev": -0.1003,
+                "value": false,
+                "stake": null
+              },
+              "edge": -0.0251,
+              "ev": -0.0689,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.4769,
+              "p_market": 0.4518,
+              "best": {
+                "book": "pinnacle",
+                "price": 2.16
+              },
+              "veikkaus": {
+                "price": 2.12,
+                "ev": 0.011,
+                "value": false,
+                "stake": null
+              },
+              "edge": 0.0251,
+              "ev": 0.0301,
+              "value": true,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "veikkaus_fi",
+              "prices": [
+                1.72,
+                2.12
+              ],
+              "vig": 0.0531,
+              "valid": true
+            },
+            {
+              "book": "pinnacle",
+              "prices": [
+                1.78,
+                2.16
+              ],
+              "vig": 0.0248,
+              "valid": true
+            },
+            {
+              "book": "betsson",
+              "prices": [
+                1.73,
+                2.11
+              ],
+              "vig": 0.052,
+              "valid": true
+            },
+            {
+              "book": "nordicbet",
+              "prices": [
+                1.73,
+                2.11
+              ],
+              "vig": 0.052,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "1x2",
+          "line": null,
+          "ref": "median",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.3974,
+              "p_market": 0.4351,
+              "best": {
+                "book": "leovegas_fi",
+                "price": 2.23
+              },
+              "veikkaus": null,
+              "edge": -0.0377,
+              "ev": -0.1138,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "draw",
+              "p_model": 0.2472,
+              "p_market": 0.2205,
+              "best": {
+                "book": "unibet_fi",
+                "price": 4.4
+              },
+              "veikkaus": null,
+              "edge": 0.0267,
+              "ev": 0.0877,
+              "value": true,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.3554,
+              "p_market": 0.3445,
+              "best": {
+                "book": "unibet_fi",
+                "price": 2.8
+              },
+              "veikkaus": null,
+              "edge": 0.0109,
+              "ev": -0.0049,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "unibet_fi",
+              "prices": [
+                2.2,
+                4.4,
+                2.8
+              ],
+              "vig": 0.039,
+              "valid": true
+            },
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                2.23,
+                4.4,
+                2.8
+              ],
+              "vig": 0.0328,
+              "valid": true
+            },
+            {
+              "book": "coolbet",
+              "prices": [
+                2.2,
+                4.2,
+                2.8
+              ],
+              "vig": 0.0498,
+              "valid": true
+            },
+            {
+              "book": "unibet_se",
+              "prices": [
+                2.23,
+                4.4,
+                2.8
+              ],
+              "vig": 0.0328,
+              "valid": true
+            },
+            {
+              "book": "marathonbet",
+              "prices": [
+                2.22,
+                4.2,
+                2.8
+              ],
+              "vig": 0.0457,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "totals",
+          "line": 5.5,
+          "ref": "median",
+          "outcomes": [
+            {
+              "key": "over",
+              "p_model": 0.5058,
+              "p_market": 0.5513,
+              "best": {
+                "book": "marathonbet",
+                "price": 1.74
+              },
+              "veikkaus": null,
+              "edge": -0.0456,
+              "ev": -0.1199,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "under",
+              "p_model": 0.4942,
+              "p_market": 0.4487,
+              "best": {
+                "book": "leovegas_fi",
+                "price": 2.15
+              },
+              "veikkaus": null,
+              "edge": 0.0456,
+              "ev": 0.0626,
+              "value": true,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                1.71,
+                2.15
+              ],
+              "vig": 0.0499,
+              "valid": true
+            },
+            {
+              "book": "marathonbet",
+              "prices": [
+                1.74,
+                2.09
+              ],
+              "vig": 0.0532,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "totals",
+          "line": 6.0,
+          "ref": "pinnacle",
+          "outcomes": [
+            {
+              "key": "over",
+              "p_model": 0.4536,
+              "p_market": 0.4974,
+              "best": {
+                "book": "pinnacle",
+                "price": 1.95
+              },
+              "veikkaus": null,
+              "edge": -0.0438,
+              "ev": -0.1044,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "under",
+              "p_model": 0.5464,
+              "p_market": 0.5026,
+              "best": {
+                "book": "pinnacle",
+                "price": 1.93
+              },
+              "veikkaus": null,
+              "edge": 0.0438,
+              "ev": 0.0493,
+              "value": true,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "pinnacle",
+              "prices": [
+                1.95,
+                1.93
+              ],
+              "vig": 0.031,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "spreads",
+          "line": -1.5,
+          "ref": "pinnacle",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.3218,
+              "p_market": 0.3272,
+              "best": {
+                "book": "pinnacle",
+                "price": 2.94
+              },
+              "veikkaus": null,
+              "edge": -0.0054,
+              "ev": -0.0539,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.6782,
+              "p_market": 0.6728,
+              "best": {
+                "book": "betsson",
+                "price": 1.44
+              },
+              "veikkaus": null,
+              "edge": 0.0054,
+              "ev": -0.0234,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                2.85,
+                1.43
+              ],
+              "vig": 0.0502,
+              "valid": true
+            },
+            {
+              "book": "pinnacle",
+              "prices": [
+                2.94,
+                1.43
+              ],
+              "vig": 0.0394,
+              "valid": true
+            },
+            {
+              "book": "betsson",
+              "prices": [
+                2.8,
+                1.44
+              ],
+              "vig": 0.0516,
+              "valid": true
+            },
+            {
+              "book": "coolbet",
+              "prices": [
+                2.85,
+                1.43
+              ],
+              "vig": 0.0502,
+              "valid": true
+            },
+            {
+              "book": "nordicbet",
+              "prices": [
+                2.8,
+                1.44
+              ],
+              "vig": 0.0516,
+              "valid": true
+            },
+            {
+              "book": "unibet_se",
+              "prices": [
+                2.85,
+                1.43
+              ],
+              "vig": 0.0502,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "spreads",
+          "line": 0.0,
+          "ref": null,
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": null,
+              "p_market": null,
+              "best": {
+                "book": "marathonbet",
+                "price": 1.72
+              },
+              "veikkaus": null,
+              "edge": null,
+              "ev": null,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": null,
+              "p_market": null,
+              "best": {
+                "book": "marathonbet",
+                "price": 2.13
+              },
+              "veikkaus": null,
+              "edge": null,
+              "ev": null,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "marathonbet",
+              "prices": [
+                1.72,
+                2.13
+              ],
+              "vig": 0.0509,
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "picks": [
+        {
+          "market": "1x2",
+          "line": null,
+          "outcome": "draw",
+          "book": "unibet_fi",
+          "price": 4.4,
+          "p_model": 0.2472,
+          "p_market": 0.2205,
+          "edge": 0.0267,
+          "ev": 0.0877,
+          "flag": null,
+          "stake": 0.0021,
+          "veikkaus": null
+        },
+        {
+          "market": "totals",
+          "line": 5.5,
+          "outcome": "under",
+          "book": "leovegas_fi",
+          "price": 2.15,
+          "p_model": 0.4942,
+          "p_market": 0.4487,
+          "edge": 0.0456,
+          "ev": 0.0626,
+          "flag": null,
+          "stake": 0.003,
+          "veikkaus": null
+        },
+        {
+          "market": "totals",
+          "line": 6.0,
+          "outcome": "under",
+          "book": "pinnacle",
+          "price": 1.93,
+          "p_model": 0.5464,
+          "p_market": 0.5026,
+          "edge": 0.0438,
+          "ev": 0.0493,
+          "flag": null,
+          "stake": 0.0033,
+          "veikkaus": null
+        },
+        {
+          "market": "h2h",
+          "line": null,
+          "outcome": "away",
+          "book": "pinnacle",
+          "price": 2.16,
+          "p_model": 0.4769,
+          "p_market": 0.4518,
+          "edge": 0.0251,
+          "ev": 0.0301,
+          "flag": null,
+          "stake": 0.0006,
+          "veikkaus": {
+            "price": 2.12,
+            "ev": 0.011,
+            "value": false,
+            "stake": null
+          }
+        }
+      ]
+    },
     "lineup_changes": [
       {
         "team": "TOR",
@@ -6462,7 +6908,7 @@
         "dressed": 18,
         "goals_mean": 2.838,
         "exp_goals": 2.739,
-        "exp_points": 7.384,
+        "exp_points": 7.383,
         "unassigned": 0.035,
         "top": [
           {
@@ -6513,7 +6959,7 @@
             "toi_proj": 18.8,
             "p_points": [
               0.445,
-              0.1195,
+              0.1194,
               0.0221
             ],
             "p_goals": [
@@ -6552,7 +6998,7 @@
             "pos": "C",
             "toi_proj": 17.3,
             "p_points": [
-              0.4299,
+              0.4298,
               0.1106,
               0.0195
             ],
@@ -6837,170 +7283,170 @@
       "logo_dark": "https://assets.nhle.com/logos/nhl/svg/CHI_dark.svg"
     },
     "prob": {
-      "home_win": 0.6444,
-      "away_win": 0.3556,
-      "reg_home": 0.5191,
-      "reg_draw": 0.2364,
-      "reg_away": 0.2444,
+      "home_win": 0.6749,
+      "away_win": 0.3251,
+      "reg_home": 0.5569,
+      "reg_draw": 0.2218,
+      "reg_away": 0.2213,
       "confidence": "normal"
     },
     "xg": {
-      "home": 3.35,
-      "away": 2.43
+      "home": 3.44,
+      "away": 2.3
     },
     "score": {
       "most_likely": {
         "home": 4,
         "away": 1,
-        "p": 0.0663
+        "p": 0.0766
       },
       "top": [
         {
           "home": 4,
           "away": 1,
-          "p": 0.0663
+          "p": 0.0766
         },
         {
           "home": 3,
           "away": 2,
-          "p": 0.0634
-        },
-        {
-          "home": 4,
-          "away": 3,
-          "p": 0.0589
+          "p": 0.0648
         },
         {
           "home": 5,
           "away": 2,
-          "p": 0.0587
+          "p": 0.0646
+        },
+        {
+          "home": 4,
+          "away": 3,
+          "p": 0.0503
         },
         {
           "home": 2,
           "away": 3,
-          "p": 0.0515
+          "p": 0.0501
         }
       ],
       "matrix": [
         [
           0.0,
-          0.0059,
-          0.0058,
-          0.0112,
-          0.0043,
-          0.0017,
-          0.0007,
-          0.0004
-        ],
-        [
-          0.0067,
-          0.0,
-          0.0336,
-          0.019,
-          0.029,
-          0.0072,
-          0.0022,
-          0.0015
-        ],
-        [
-          0.0105,
-          0.0431,
-          0.0,
-          0.0515,
-          0.0219,
-          0.0264,
           0.0053,
-          0.0018
+          0.0049,
+          0.0105,
+          0.0038,
+          0.0019,
+          0.0007,
+          0.0002
         ],
         [
-          0.0274,
-          0.0311,
-          0.0634,
+          0.0088,
           0.0,
-          0.048,
-          0.0147,
-          0.0145,
-          0.003
+          0.0294,
+          0.0202,
+          0.0262,
+          0.0043,
+          0.0024,
+          0.0011
         ],
         [
-          0.0158,
-          0.0663,
-          0.0361,
-          0.0589,
+          0.0096,
+          0.0388,
           0.0,
-          0.0215,
-          0.0074,
-          0.0058
+          0.0501,
+          0.0207,
+          0.0223,
+          0.004,
+          0.0017
         ],
         [
+          0.0355,
+          0.0318,
+          0.0648,
+          0.0,
+          0.0447,
+          0.0138,
           0.0123,
-          0.0244,
-          0.0587,
-          0.0219,
-          0.026,
-          0.0,
-          0.006,
           0.0025
         ],
         [
-          0.0049,
-          0.0141,
-          0.0155,
-          0.0307,
-          0.0097,
-          0.0082,
+          0.0169,
+          0.0766,
+          0.0409,
+          0.0503,
           0.0,
-          0.0022
+          0.0224,
+          0.0057,
+          0.0038
         ],
         [
-          0.0046,
-          0.0121,
-          0.0109,
-          0.0108,
-          0.0111,
-          0.0051,
-          0.0037,
-          0.0009
+          0.011,
+          0.0295,
+          0.0646,
+          0.0245,
+          0.0234,
+          0.0,
+          0.0069,
+          0.0016
+        ],
+        [
+          0.0059,
+          0.0142,
+          0.0157,
+          0.0302,
+          0.0093,
+          0.0073,
+          0.0,
+          0.0013
+        ],
+        [
+          0.0057,
+          0.0149,
+          0.0137,
+          0.012,
+          0.0107,
+          0.0044,
+          0.0036,
+          0.0006
         ]
       ],
       "total": {
-        "mean": 6.24,
+        "mean": 6.2,
         "over": {
-          "5.5": 0.5614,
-          "6.5": 0.4661
+          "5.5": 0.5539,
+          "6.5": 0.4519
         }
       },
       "spread": {
-        "home_-1.5": 0.4355,
-        "away_+1.5": 0.5645,
-        "away_-1.5": 0.1869,
-        "home_+1.5": 0.8131
+        "home_-1.5": 0.479,
+        "away_+1.5": 0.521,
+        "away_-1.5": 0.1652,
+        "home_+1.5": 0.8348
       }
     },
     "periods": [
       {
         "n": 1,
-        "xg_home": 1.08,
-        "xg_away": 0.89,
-        "p_home_wins_period": 0.3886,
-        "p_away_wins_period": 0.2929,
-        "p_draw": 0.3185
+        "xg_home": 1.11,
+        "xg_away": 0.84,
+        "p_home_wins_period": 0.4145,
+        "p_away_wins_period": 0.2684,
+        "p_draw": 0.3171
       },
       {
         "n": 2,
-        "xg_home": 1.25,
-        "xg_away": 0.81,
-        "p_home_wins_period": 0.4522,
-        "p_away_wins_period": 0.2395,
-        "p_draw": 0.3083
+        "xg_home": 1.28,
+        "xg_away": 0.77,
+        "p_home_wins_period": 0.4654,
+        "p_away_wins_period": 0.2342,
+        "p_draw": 0.3004
       },
       {
         "n": 3,
-        "xg_home": 1.02,
-        "xg_away": 0.74,
-        "p_home_wins_period": 0.4043,
-        "p_away_wins_period": 0.2584,
-        "p_draw": 0.3374
+        "xg_home": 1.05,
+        "xg_away": 0.7,
+        "p_home_wins_period": 0.4238,
+        "p_away_wins_period": 0.2359,
+        "p_draw": 0.3403
       }
     ],
     "factors": [
@@ -7021,14 +7467,14 @@
       {
         "key": "rest",
         "label": "Lepo / back-to-back",
-        "home": 1.0,
-        "away": 1.0,
+        "home": 1.0223075263379875,
+        "away": 0.9455444987932136,
         "unit": "mult"
       },
       {
         "key": "goalie",
         "label": "Maalivahti",
-        "home": 0.9945606961856577,
+        "home": 0.9989135266468969,
         "away": 0.998264395057704,
         "unit": "mult"
       }
@@ -7043,15 +7489,351 @@
         "mult": 0.998264395057704
       },
       "away": {
-        "id": 8481519,
-        "name": "S. Knight",
+        "id": 8482123,
+        "name": "D. Commesso",
         "status": "projected",
-        "gsax_per60": 0.13,
+        "gsax_per60": 0.04,
         "p_start": 0.7,
-        "mult": 0.9945606961856577
+        "mult": 0.9989135266468969
       }
     },
-    "odds": null,
+    "odds": {
+      "fetched_at": "2026-11-29T22:09:38Z",
+      "markets": [
+        {
+          "key": "h2h",
+          "line": null,
+          "ref": "median",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.6749,
+              "p_market": 0.6998,
+              "best": {
+                "book": "betsson",
+                "price": 1.36
+              },
+              "veikkaus": null,
+              "edge": -0.0249,
+              "ev": -0.0821,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.3251,
+              "p_market": 0.3002,
+              "best": {
+                "book": "betsson",
+                "price": 3.17
+              },
+              "veikkaus": null,
+              "edge": 0.0249,
+              "ev": 0.0306,
+              "value": true,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "betsson",
+              "prices": [
+                1.36,
+                3.17
+              ],
+              "vig": 0.0508,
+              "valid": true
+            },
+            {
+              "book": "nordicbet",
+              "prices": [
+                1.36,
+                3.17
+              ],
+              "vig": 0.0508,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "1x2",
+          "line": null,
+          "ref": "median",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.5569,
+              "p_market": 0.6223,
+              "best": {
+                "book": "marathonbet",
+                "price": 1.64
+              },
+              "veikkaus": null,
+              "edge": -0.0654,
+              "ev": -0.0867,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "draw",
+              "p_model": 0.2218,
+              "p_market": 0.1754,
+              "best": {
+                "book": "leovegas_fi",
+                "price": 5.6
+              },
+              "veikkaus": null,
+              "edge": 0.0464,
+              "ev": 0.2421,
+              "value": true,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.2213,
+              "p_market": 0.2024,
+              "best": {
+                "book": "unibet_fi",
+                "price": 4.8
+              },
+              "veikkaus": null,
+              "edge": 0.0189,
+              "ev": 0.0622,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "unibet_fi",
+              "prices": [
+                1.55,
+                5.5,
+                4.8
+              ],
+              "vig": 0.0353,
+              "valid": true
+            },
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                1.56,
+                5.6,
+                4.8
+              ],
+              "vig": 0.0279,
+              "valid": true
+            },
+            {
+              "book": "coolbet",
+              "prices": [
+                1.63,
+                4.8,
+                4.4
+              ],
+              "vig": 0.0491,
+              "valid": true
+            },
+            {
+              "book": "unibet_se",
+              "prices": [
+                1.56,
+                5.6,
+                4.8
+              ],
+              "vig": 0.0279,
+              "valid": true
+            },
+            {
+              "book": "marathonbet",
+              "prices": [
+                1.64,
+                4.7,
+                4.45
+              ],
+              "vig": 0.0472,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "totals",
+          "line": 6.5,
+          "ref": "median",
+          "outcomes": [
+            {
+              "key": "over",
+              "p_model": 0.4519,
+              "p_market": 0.4273,
+              "best": {
+                "book": "leovegas_fi",
+                "price": 2.23
+              },
+              "veikkaus": null,
+              "edge": 0.0246,
+              "ev": 0.0077,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "under",
+              "p_model": 0.5481,
+              "p_market": 0.5727,
+              "best": {
+                "book": "leovegas_fi",
+                "price": 1.66
+              },
+              "veikkaus": null,
+              "edge": -0.0246,
+              "ev": -0.0901,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                2.23,
+                1.66
+              ],
+              "vig": 0.0508,
+              "valid": true
+            },
+            {
+              "book": "marathonbet",
+              "prices": [
+                2.22,
+                1.66
+              ],
+              "vig": 0.0529,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "spreads",
+          "line": -1.5,
+          "ref": "median",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.479,
+              "p_market": 0.5091,
+              "best": {
+                "book": "marathonbet",
+                "price": 1.91
+              },
+              "veikkaus": null,
+              "edge": -0.0301,
+              "ev": -0.0851,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.521,
+              "p_market": 0.4909,
+              "best": {
+                "book": "leovegas_fi",
+                "price": 1.95
+              },
+              "veikkaus": null,
+              "edge": 0.0301,
+              "ev": 0.0159,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                1.83,
+                1.95
+              ],
+              "vig": 0.0593,
+              "valid": true
+            },
+            {
+              "book": "betsson",
+              "prices": [
+                1.88,
+                1.95
+              ],
+              "vig": 0.0447,
+              "valid": true
+            },
+            {
+              "book": "coolbet",
+              "prices": [
+                1.89,
+                1.92
+              ],
+              "vig": 0.0499,
+              "valid": true
+            },
+            {
+              "book": "nordicbet",
+              "prices": [
+                1.88,
+                1.95
+              ],
+              "vig": 0.0447,
+              "valid": true
+            },
+            {
+              "book": "unibet_se",
+              "prices": [
+                1.83,
+                1.95
+              ],
+              "vig": 0.0593,
+              "valid": true
+            },
+            {
+              "book": "marathonbet",
+              "prices": [
+                1.91,
+                1.9
+              ],
+              "vig": 0.0499,
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "picks": [
+        {
+          "market": "1x2",
+          "line": null,
+          "outcome": "draw",
+          "book": "leovegas_fi",
+          "price": 5.6,
+          "p_model": 0.2218,
+          "p_market": 0.1754,
+          "edge": 0.0464,
+          "ev": 0.2421,
+          "flag": null,
+          "stake": 0.0061,
+          "veikkaus": null
+        },
+        {
+          "market": "h2h",
+          "line": null,
+          "outcome": "away",
+          "book": "betsson",
+          "price": 3.17,
+          "p_model": 0.3251,
+          "p_market": 0.3002,
+          "edge": 0.0249,
+          "ev": 0.0306,
+          "flag": null,
+          "stake": null,
+          "veikkaus": null
+        }
+      ]
+    },
     "lineup_changes": [
       {
         "team": "WPG",
@@ -7127,7 +7909,7 @@
         "source": "espn",
         "detail": "Loukkaantumislista",
         "since": "2026-11-27",
-        "impact_attack": -0.067,
+        "impact_attack": -0.063,
         "impact_defense": 0.012
       },
       {
@@ -7138,30 +7920,30 @@
         "source": "espn",
         "detail": "Loukkaantumislista",
         "since": "2026-11-24",
-        "impact_attack": -0.062,
-        "impact_defense": 0.01
+        "impact_attack": -0.059,
+        "impact_defense": 0.009
       },
       {
         "team": "CHI",
         "player": "Tyler Bertuzzi",
         "player_id": 8477479,
-        "kind": "doubtful",
+        "kind": "out",
         "source": "espn",
-        "detail": "Päivittäin arvioitava",
-        "since": "2026-11-28",
-        "impact_attack": -0.024,
-        "impact_defense": 0.006
+        "detail": "Poissa",
+        "since": "2026-11-29",
+        "impact_attack": -0.051,
+        "impact_defense": 0.012
       },
       {
         "team": "CHI",
-        "player": "K. Korchinski",
-        "player_id": 8483466,
-        "kind": "returning",
-        "source": "nhl",
-        "detail": "Palaa kokoonpanoon",
-        "since": "2026-11-27",
-        "impact_attack": 0.006,
-        "impact_defense": -0.011
+        "player": "Jordan Greenway",
+        "player_id": 8478413,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Poissa",
+        "since": "2026-11-29",
+        "impact_attack": -0.016,
+        "impact_defense": 0.007
       },
       {
         "team": "CHI",
@@ -7171,19 +7953,8 @@
         "source": "nhl",
         "detail": "Siirtynyt joukkueesta NYR",
         "since": "2026-11-25",
-        "impact_attack": 0.01,
-        "impact_defense": -0.007
-      },
-      {
-        "team": "CHI",
-        "player": "D. Boucher",
-        "player_id": 8485554,
-        "kind": "returning",
-        "source": "nhl",
-        "detail": "Palaa kokoonpanoon",
-        "since": "2026-11-27",
         "impact_attack": 0.009,
-        "impact_defense": -0.005
+        "impact_defense": -0.007
       },
       {
         "team": "CHI",
@@ -7193,19 +7964,30 @@
         "source": "espn",
         "detail": "Loukkaantumislista",
         "since": "2026-11-21",
-        "impact_attack": -0.004,
+        "impact_attack": -0.003,
         "impact_defense": 0.007
       },
       {
         "team": "CHI",
-        "player": "Jordan Greenway",
-        "player_id": 8478413,
-        "kind": "doubtful",
-        "source": "espn",
-        "detail": "Päivittäin arvioitava",
-        "since": "2026-11-28",
-        "impact_attack": -0.004,
-        "impact_defense": 0.002
+        "player": "L. Slaggert",
+        "player_id": 8482172,
+        "kind": "returning",
+        "source": "nhl",
+        "detail": "Palaa kokoonpanoon",
+        "since": "2026-11-29",
+        "impact_attack": 0.0,
+        "impact_defense": -0.007
+      },
+      {
+        "team": "CHI",
+        "player": "D. Boucher",
+        "player_id": 8485554,
+        "kind": "returning",
+        "source": "nhl",
+        "detail": "Palaa kokoonpanoon",
+        "since": "2026-11-29",
+        "impact_attack": 0.007,
+        "impact_defense": -0.005
       }
     ],
     "insights": [
@@ -7213,7 +7995,13 @@
         "id": "key_absence",
         "team": "CHI",
         "severity": 3,
-        "text": "Chicagon Patrick Kane poissa: maaliodotus −7 %."
+        "text": "Chicagon Patrick Kane poissa: maaliodotus −6 %."
+      },
+      {
+        "id": "b2b",
+        "team": "CHI",
+        "severity": 2,
+        "text": "Chicago pelaa toisena iltana peräkkäin, Winnipeg levänneenä."
       },
       {
         "id": "streak",
@@ -7228,12 +8016,6 @@
         "text": "1. erässä vastustajat luovat Winnipegin vastaan enemmän (xG-osuus 44 %)."
       },
       {
-        "id": "period_weakness",
-        "team": "CHI",
-        "severity": 1,
-        "text": "2. erässä vastustajat luovat Chicagon vastaan enemmän (xG-osuus 39 %)."
-      },
-      {
         "id": "schedule_load",
         "team": "WPG",
         "severity": 1,
@@ -7245,9 +8027,9 @@
       "home": {
         "team": "WPG",
         "dressed": 18,
-        "goals_mean": 3.545,
-        "exp_goals": 3.421,
-        "exp_points": 9.222,
+        "goals_mean": 3.634,
+        "exp_goals": 3.507,
+        "exp_points": 9.453,
         "unassigned": 0.035,
         "top": [
           {
@@ -7257,17 +8039,17 @@
             "pos": "C",
             "toi_proj": 21.9,
             "p_points": [
-              0.7328,
-              0.3819,
-              0.1468
+              0.7426,
+              0.3942,
+              0.1538
             ],
             "p_goals": [
-              0.3178,
-              0.0565,
-              0.0067
+              0.3246,
+              0.0588,
+              0.0071
             ],
-            "exp_goals": 0.382,
-            "exp_points": 1.316,
+            "exp_goals": 0.391,
+            "exp_points": 1.349,
             "odds": null
           },
           {
@@ -7277,17 +8059,17 @@
             "pos": "L",
             "toi_proj": 21.8,
             "p_points": [
-              0.7207,
-              0.3661,
-              0.1364
+              0.7306,
+              0.378,
+              0.1431
             ],
             "p_goals": [
-              0.4538,
-              0.1229,
-              0.0228
+              0.4625,
+              0.1277,
+              0.0241
             ],
-            "exp_goals": 0.603,
-            "exp_points": 1.272,
+            "exp_goals": 0.618,
+            "exp_points": 1.304,
             "odds": null
           },
           {
@@ -7297,17 +8079,17 @@
             "pos": "C",
             "toi_proj": 20.8,
             "p_points": [
-              0.6249,
-              0.2573,
-              0.0753
+              0.6349,
+              0.2664,
+              0.0792
             ],
             "p_goals": [
-              0.3179,
-              0.0565,
-              0.0067
+              0.3247,
+              0.0589,
+              0.0071
             ],
-            "exp_goals": 0.382,
-            "exp_points": 0.977,
+            "exp_goals": 0.391,
+            "exp_points": 1.002,
             "odds": null
           },
           {
@@ -7317,17 +8099,17 @@
             "pos": "C",
             "toi_proj": 16.3,
             "p_points": [
-              0.514,
-              0.1629,
-              0.0357
+              0.5233,
+              0.169,
+              0.0377
             ],
             "p_goals": [
-              0.2806,
-              0.0433,
-              0.0044
+              0.2867,
+              0.0451,
+              0.0047
             ],
-            "exp_goals": 0.329,
-            "exp_points": 0.719,
+            "exp_goals": 0.337,
+            "exp_points": 0.737,
             "odds": null
           },
           {
@@ -7337,17 +8119,17 @@
             "pos": "C",
             "toi_proj": 16.3,
             "p_points": [
-              0.4393,
-              0.1144,
-              0.0203
+              0.4479,
+              0.1189,
+              0.0215
             ],
             "p_goals": [
-              0.2197,
-              0.0259,
-              0.002
+              0.2247,
+              0.027,
+              0.0021
             ],
-            "exp_goals": 0.248,
-            "exp_points": 0.577,
+            "exp_goals": 0.254,
+            "exp_points": 0.591,
             "odds": null
           },
           {
@@ -7357,17 +8139,17 @@
             "pos": "C",
             "toi_proj": 15.5,
             "p_points": [
-              0.4147,
-              0.1006,
-              0.0166
+              0.4229,
+              0.1046,
+              0.0175
             ],
             "p_goals": [
-              0.2034,
-              0.022,
-              0.0016
+              0.2081,
+              0.023,
+              0.0017
             ],
-            "exp_goals": 0.227,
-            "exp_points": 0.534,
+            "exp_goals": 0.233,
+            "exp_points": 0.547,
             "odds": null
           },
           {
@@ -7377,17 +8159,17 @@
             "pos": "D",
             "toi_proj": 22.2,
             "p_points": [
-              0.3717,
-              0.0792,
-              0.0114
+              0.3793,
+              0.0824,
+              0.012
             ],
             "p_goals": [
-              0.1109,
-              0.0063,
+              0.1136,
+              0.0066,
               0.0002
             ],
-            "exp_goals": 0.117,
-            "exp_points": 0.464,
+            "exp_goals": 0.12,
+            "exp_points": 0.475,
             "odds": null
           },
           {
@@ -7397,17 +8179,17 @@
             "pos": "C",
             "toi_proj": 15.1,
             "p_points": [
-              0.3717,
-              0.0792,
-              0.0114
+              0.3793,
+              0.0824,
+              0.012
             ],
             "p_goals": [
-              0.1533,
-              0.0123,
-              0.0006
+              0.1568,
+              0.0128,
+              0.0007
             ],
-            "exp_goals": 0.166,
-            "exp_points": 0.463,
+            "exp_goals": 0.17,
+            "exp_points": 0.475,
             "odds": null
           },
           {
@@ -7417,17 +8199,17 @@
             "pos": "C",
             "toi_proj": 16.0,
             "p_points": [
-              0.3625,
-              0.075,
-              0.0104
+              0.37,
+              0.0781,
+              0.0111
             ],
             "p_goals": [
-              0.1529,
-              0.0122,
-              0.0006
+              0.1565,
+              0.0127,
+              0.0007
             ],
-            "exp_goals": 0.166,
-            "exp_points": 0.449,
+            "exp_goals": 0.17,
+            "exp_points": 0.46,
             "odds": null
           },
           {
@@ -7437,17 +8219,17 @@
             "pos": "D",
             "toi_proj": 21.5,
             "p_points": [
-              0.36,
-              0.0739,
-              0.0102
+              0.3674,
+              0.0769,
+              0.0108
             ],
             "p_goals": [
-              0.0778,
-              0.0031,
+              0.0797,
+              0.0032,
               0.0001
             ],
-            "exp_goals": 0.081,
-            "exp_points": 0.445,
+            "exp_goals": 0.083,
+            "exp_points": 0.456,
             "odds": null
           },
           {
@@ -7457,17 +8239,17 @@
             "pos": "L",
             "toi_proj": 13.4,
             "p_points": [
-              0.3095,
-              0.0534,
-              0.0061
+              0.3162,
+              0.0556,
+              0.0065
             ],
             "p_goals": [
-              0.1515,
-              0.012,
-              0.0006
+              0.1551,
+              0.0125,
+              0.0007
             ],
-            "exp_goals": 0.164,
-            "exp_points": 0.37,
+            "exp_goals": 0.168,
+            "exp_points": 0.379,
             "odds": null
           },
           {
@@ -7477,17 +8259,17 @@
             "pos": "C",
             "toi_proj": 10.6,
             "p_points": [
-              0.258,
-              0.0363,
-              0.0034
+              0.2637,
+              0.0378,
+              0.0036
             ],
             "p_goals": [
-              0.1235,
-              0.0079,
+              0.1264,
+              0.0082,
               0.0003
             ],
-            "exp_goals": 0.132,
-            "exp_points": 0.298,
+            "exp_goals": 0.135,
+            "exp_points": 0.305,
             "odds": null
           }
         ]
@@ -7495,9 +8277,9 @@
       "away": {
         "team": "CHI",
         "dressed": 18,
-        "goals_mean": 2.612,
-        "exp_goals": 2.52,
-        "exp_points": 6.794,
+        "goals_mean": 2.481,
+        "exp_goals": 2.394,
+        "exp_points": 6.454,
         "unassigned": 0.035,
         "top": [
           {
@@ -7505,19 +8287,19 @@
             "name": "S. Rinzel",
             "team": "CHI",
             "pos": "D",
-            "toi_proj": 23.6,
+            "toi_proj": 23.3,
             "p_points": [
-              0.5365,
-              0.1856,
-              0.0465
+              0.5037,
+              0.1611,
+              0.0372
             ],
             "p_goals": [
-              0.1117,
-              0.0067,
-              0.0003
+              0.1028,
+              0.0056,
+              0.0002
             ],
-            "exp_goals": 0.119,
-            "exp_points": 0.779,
+            "exp_goals": 0.109,
+            "exp_points": 0.71,
             "odds": null
           },
           {
@@ -7525,19 +8307,19 @@
             "name": "F. Nazar",
             "team": "CHI",
             "pos": "C",
-            "toi_proj": 21.2,
+            "toi_proj": 20.0,
             "p_points": [
-              0.5038,
-              0.1608,
-              0.0369
+              0.4569,
+              0.1294,
+              0.0262
             ],
             "p_goals": [
-              0.3293,
-              0.0632,
-              0.0084
+              0.2952,
+              0.0502,
+              0.0059
             ],
-            "exp_goals": 0.402,
-            "exp_points": 0.709,
+            "exp_goals": 0.352,
+            "exp_points": 0.617,
             "odds": null
           },
           {
@@ -7545,19 +8327,19 @@
             "name": "R. Kantserov",
             "team": "CHI",
             "pos": "R",
-            "toi_proj": 17.1,
+            "toi_proj": 16.9,
             "p_points": [
-              0.4554,
-              0.1282,
-              0.0257
+              0.4255,
+              0.1106,
+              0.0204
             ],
             "p_goals": [
-              0.299,
-              0.0514,
-              0.0061
+              0.2781,
+              0.0442,
+              0.0049
             ],
-            "exp_goals": 0.357,
-            "exp_points": 0.614,
+            "exp_goals": 0.328,
+            "exp_points": 0.56,
             "odds": null
           },
           {
@@ -7565,39 +8347,19 @@
             "name": "A. Frondell",
             "team": "CHI",
             "pos": "C",
-            "toi_proj": 15.1,
+            "toi_proj": 15.6,
             "p_points": [
-              0.365,
-              0.0789,
-              0.0119
+              0.3513,
+              0.0728,
+              0.0106
             ],
             "p_goals": [
-              0.1624,
-              0.0144,
-              0.0009
+              0.1563,
+              0.0133,
+              0.0008
             ],
-            "exp_goals": 0.178,
-            "exp_points": 0.457,
-            "odds": null
-          },
-          {
-            "id": 8477987,
-            "name": "R. Donato",
-            "team": "CHI",
-            "pos": "C",
-            "toi_proj": 14.4,
-            "p_points": [
-              0.3592,
-              0.0762,
-              0.0113
-            ],
-            "p_goals": [
-              0.1792,
-              0.0176,
-              0.0012
-            ],
-            "exp_goals": 0.198,
-            "exp_points": 0.448,
+            "exp_goals": 0.17,
+            "exp_points": 0.436,
             "odds": null
           },
           {
@@ -7605,19 +8367,39 @@
             "name": "O. Moore",
             "team": "CHI",
             "pos": "C",
-            "toi_proj": 14.1,
+            "toi_proj": 15.0,
             "p_points": [
-              0.3493,
-              0.0717,
-              0.0102
+              0.344,
+              0.0696,
+              0.0098
             ],
             "p_goals": [
-              0.142,
-              0.0109,
-              0.0006
+              0.1403,
+              0.0107,
+              0.0005
             ],
-            "exp_goals": 0.153,
-            "exp_points": 0.432,
+            "exp_goals": 0.152,
+            "exp_points": 0.425,
+            "odds": null
+          },
+          {
+            "id": 8477987,
+            "name": "R. Donato",
+            "team": "CHI",
+            "pos": "C",
+            "toi_proj": 14.6,
+            "p_points": [
+              0.3405,
+              0.0681,
+              0.0095
+            ],
+            "p_goals": [
+              0.1696,
+              0.0157,
+              0.001
+            ],
+            "exp_goals": 0.186,
+            "exp_points": 0.419,
             "odds": null
           },
           {
@@ -7625,15 +8407,15 @@
             "name": "T. Teravainen",
             "team": "CHI",
             "pos": "C",
-            "toi_proj": 14.6,
+            "toi_proj": 15.8,
             "p_points": [
-              0.3222,
+              0.3216,
               0.0603,
-              0.0078
+              0.0079
             ],
             "p_goals": [
-              0.117,
-              0.0073,
+              0.1175,
+              0.0074,
               0.0003
             ],
             "exp_goals": 0.125,
@@ -7645,19 +8427,19 @@
             "name": "C. Smith",
             "team": "CHI",
             "pos": "R",
-            "toi_proj": 14.6,
+            "toi_proj": 15.5,
             "p_points": [
-              0.3057,
-              0.0539,
-              0.0066
+              0.3004,
+              0.0521,
+              0.0063
             ],
             "p_goals": [
-              0.1512,
-              0.0124,
+              0.1491,
+              0.0121,
               0.0007
             ],
-            "exp_goals": 0.164,
-            "exp_points": 0.367,
+            "exp_goals": 0.162,
+            "exp_points": 0.359,
             "odds": null
           },
           {
@@ -7665,19 +8447,19 @@
             "name": "A. Mangiapane",
             "team": "CHI",
             "pos": "L",
-            "toi_proj": 11.5,
+            "toi_proj": 12.2,
             "p_points": [
-              0.2954,
-              0.0501,
-              0.0059
+              0.2901,
+              0.0483,
+              0.0056
             ],
             "p_goals": [
-              0.1509,
-              0.0123,
+              0.1487,
+              0.012,
               0.0007
             ],
-            "exp_goals": 0.164,
-            "exp_points": 0.352,
+            "exp_goals": 0.161,
+            "exp_points": 0.345,
             "odds": null
           },
           {
@@ -7685,19 +8467,19 @@
             "name": "A. Vlasic",
             "team": "CHI",
             "pos": "D",
-            "toi_proj": 26.3,
+            "toi_proj": 26.9,
             "p_points": [
-              0.2931,
-              0.0493,
-              0.0057
+              0.2791,
+              0.0446,
+              0.0049
             ],
             "p_goals": [
-              0.0402,
+              0.0382,
               0.0008,
               0.0
             ],
-            "exp_goals": 0.041,
-            "exp_points": 0.349,
+            "exp_goals": 0.039,
+            "exp_points": 0.329,
             "odds": null
           },
           {
@@ -7705,19 +8487,19 @@
             "name": "L. Slaggert",
             "team": "CHI",
             "pos": "L",
-            "toi_proj": 10.5,
+            "toi_proj": 10.3,
             "p_points": [
-              0.2601,
-              0.0383,
-              0.0039
+              0.2386,
+              0.032,
+              0.003
             ],
             "p_goals": [
-              0.1186,
-              0.0075,
-              0.0003
+              0.1086,
+              0.0063,
+              0.0002
             ],
-            "exp_goals": 0.126,
-            "exp_points": 0.303,
+            "exp_goals": 0.115,
+            "exp_points": 0.274,
             "odds": null
           },
           {
@@ -7725,19 +8507,19 @@
             "name": "R. Greene",
             "team": "CHI",
             "pos": "C",
-            "toi_proj": 15.1,
+            "toi_proj": 14.0,
             "p_points": [
-              0.2553,
-              0.0368,
-              0.0036
+              0.223,
+              0.0278,
+              0.0024
             ],
             "p_goals": [
-              0.1297,
-              0.009,
-              0.0004
+              0.1127,
+              0.0068,
+              0.0003
             ],
-            "exp_goals": 0.139,
-            "exp_points": 0.296,
+            "exp_goals": 0.12,
+            "exp_points": 0.253,
             "odds": null
           }
         ]
@@ -7769,18 +8551,18 @@
           "V",
           "V",
           "V",
+          "V",
           "H",
           "V",
           "J",
           "V",
-          "H",
           "H"
         ],
-        "last10": "6-3-1",
-        "streak": "V4",
-        "gf": 33,
-        "ga": 34,
-        "xgf_pct": 0.435
+        "last10": "7-2-1",
+        "streak": "V5",
+        "gf": 35,
+        "ga": 32,
+        "xgf_pct": 0.445
       }
     },
     "season_compare": {
@@ -7806,13 +8588,13 @@
       },
       "away": {
         "now": {
-          "gp": 26,
-          "pts_pct": 0.423,
-          "gf_pg": 2.65,
-          "ga_pg": 3.73,
-          "xgf_pct": 0.416,
-          "pp": 0.225,
-          "pk": 0.786
+          "gp": 27,
+          "pts_pct": 0.444,
+          "gf_pg": 2.67,
+          "ga_pg": 3.67,
+          "xgf_pct": 0.419,
+          "pp": 0.228,
+          "pk": 0.792
         },
         "last": {
           "gp": 82,
@@ -7934,7 +8716,7 @@
         {
           "home": 4,
           "away": 3,
-          "p": 0.054
+          "p": 0.0541
         }
       ],
       "matrix": [
@@ -7951,8 +8733,8 @@
         [
           0.0057,
           0.0,
-          0.0326,
-          0.0195,
+          0.0327,
+          0.0193,
           0.0355,
           0.011,
           0.0044,
@@ -7973,8 +8755,8 @@
           0.0268,
           0.0608,
           0.0,
-          0.0538,
-          0.0198,
+          0.0539,
+          0.0197,
           0.02,
           0.0042
         ],
@@ -7982,7 +8764,7 @@
           0.0105,
           0.0541,
           0.0354,
-          0.054,
+          0.0541,
           0.0,
           0.0306,
           0.0078,
@@ -7992,7 +8774,7 @@
           0.0064,
           0.0173,
           0.0543,
-          0.0241,
+          0.024,
           0.0308,
           0.0,
           0.0085,
@@ -8027,10 +8809,10 @@
         }
       },
       "spread": {
-        "home_-1.5": 0.3694,
-        "away_+1.5": 0.6306,
-        "away_-1.5": 0.242,
-        "home_+1.5": 0.758
+        "home_-1.5": 0.3693,
+        "away_+1.5": 0.6307,
+        "away_-1.5": 0.2417,
+        "home_+1.5": 0.7583
       }
     },
     "periods": [
@@ -8107,7 +8889,445 @@
         "mult": 0.9913314929519093
       }
     },
-    "odds": null,
+    "odds": {
+      "fetched_at": "2026-11-29T22:09:38Z",
+      "markets": [
+        {
+          "key": "h2h",
+          "line": null,
+          "ref": "pinnacle",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.5658,
+              "p_market": 0.5,
+              "best": {
+                "book": "pinnacle",
+                "price": 1.95
+              },
+              "veikkaus": {
+                "price": 1.81,
+                "ev": 0.0241,
+                "value": false,
+                "stake": null
+              },
+              "edge": 0.0658,
+              "ev": 0.1033,
+              "value": true,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.4342,
+              "p_market": 0.5,
+              "best": {
+                "book": "veikkaus_fi",
+                "price": 2.0
+              },
+              "veikkaus": {
+                "price": 2.0,
+                "ev": -0.1316,
+                "value": false,
+                "stake": null
+              },
+              "edge": -0.0658,
+              "ev": -0.1316,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "veikkaus_fi",
+              "prices": [
+                1.81,
+                2.0
+              ],
+              "vig": 0.0525,
+              "valid": true
+            },
+            {
+              "book": "pinnacle",
+              "prices": [
+                1.95,
+                1.95
+              ],
+              "vig": 0.0256,
+              "valid": true
+            },
+            {
+              "book": "betsson",
+              "prices": [
+                1.9,
+                1.9
+              ],
+              "vig": 0.0526,
+              "valid": true
+            },
+            {
+              "book": "nordicbet",
+              "prices": [
+                1.9,
+                1.9
+              ],
+              "vig": 0.0526,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "1x2",
+          "line": null,
+          "ref": "median",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.446,
+              "p_market": 0.3874,
+              "best": {
+                "book": "leovegas_fi",
+                "price": 2.5
+              },
+              "veikkaus": null,
+              "edge": 0.0586,
+              "ev": 0.115,
+              "value": true,
+              "flag": null
+            },
+            {
+              "key": "draw",
+              "p_model": 0.2431,
+              "p_market": 0.2252,
+              "best": {
+                "book": "unibet_fi",
+                "price": 4.3
+              },
+              "veikkaus": null,
+              "edge": 0.0179,
+              "ev": 0.0453,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.311,
+              "p_market": 0.3874,
+              "best": {
+                "book": "unibet_fi",
+                "price": 2.5
+              },
+              "veikkaus": null,
+              "edge": -0.0764,
+              "ev": -0.2225,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "unibet_fi",
+              "prices": [
+                2.48,
+                4.3,
+                2.5
+              ],
+              "vig": 0.0358,
+              "valid": true
+            },
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                2.5,
+                4.3,
+                2.5
+              ],
+              "vig": 0.0326,
+              "valid": true
+            },
+            {
+              "book": "coolbet",
+              "prices": [
+                2.5,
+                4.2,
+                2.45
+              ],
+              "vig": 0.0463,
+              "valid": true
+            },
+            {
+              "book": "unibet_se",
+              "prices": [
+                2.5,
+                4.3,
+                2.5
+              ],
+              "vig": 0.0326,
+              "valid": true
+            },
+            {
+              "book": "marathonbet",
+              "prices": [
+                2.46,
+                4.3,
+                2.46
+              ],
+              "vig": 0.0456,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "totals",
+          "line": 6.5,
+          "ref": "pinnacle",
+          "outcomes": [
+            {
+              "key": "over",
+              "p_model": 0.5032,
+              "p_market": 0.5,
+              "best": {
+                "book": "marathonbet",
+                "price": 2.15
+              },
+              "veikkaus": null,
+              "edge": 0.0032,
+              "ev": 0.0819,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "under",
+              "p_model": 0.4967,
+              "p_market": 0.5,
+              "best": {
+                "book": "pinnacle",
+                "price": 1.94
+              },
+              "veikkaus": null,
+              "edge": -0.0033,
+              "ev": -0.0363,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                2.12,
+                1.73
+              ],
+              "vig": 0.0497,
+              "valid": true
+            },
+            {
+              "book": "pinnacle",
+              "prices": [
+                1.94,
+                1.94
+              ],
+              "vig": 0.0309,
+              "valid": true
+            },
+            {
+              "book": "marathonbet",
+              "prices": [
+                2.15,
+                1.7
+              ],
+              "vig": 0.0534,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "spreads",
+          "line": -1.5,
+          "ref": "pinnacle",
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": 0.3693,
+              "p_market": 0.2959,
+              "best": {
+                "book": "pinnacle",
+                "price": 3.26
+              },
+              "veikkaus": null,
+              "edge": 0.0734,
+              "ev": 0.2039,
+              "value": true,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": 0.6307,
+              "p_market": 0.7041,
+              "best": {
+                "book": "pinnacle",
+                "price": 1.37
+              },
+              "veikkaus": null,
+              "edge": -0.0734,
+              "ev": -0.1359,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "leovegas_fi",
+              "prices": [
+                3.2,
+                1.36
+              ],
+              "vig": 0.0478,
+              "valid": true
+            },
+            {
+              "book": "pinnacle",
+              "prices": [
+                3.26,
+                1.37
+              ],
+              "vig": 0.0367,
+              "valid": true
+            },
+            {
+              "book": "betsson",
+              "prices": [
+                3.15,
+                1.36
+              ],
+              "vig": 0.0528,
+              "valid": true
+            },
+            {
+              "book": "coolbet",
+              "prices": [
+                3.18,
+                1.36
+              ],
+              "vig": 0.0498,
+              "valid": true
+            },
+            {
+              "book": "nordicbet",
+              "prices": [
+                3.15,
+                1.36
+              ],
+              "vig": 0.0528,
+              "valid": true
+            },
+            {
+              "book": "unibet_se",
+              "prices": [
+                3.2,
+                1.36
+              ],
+              "vig": 0.0478,
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "spreads",
+          "line": 0.0,
+          "ref": null,
+          "outcomes": [
+            {
+              "key": "home",
+              "p_model": null,
+              "p_market": null,
+              "best": {
+                "book": "marathonbet",
+                "price": 1.91
+              },
+              "veikkaus": null,
+              "edge": null,
+              "ev": null,
+              "value": false,
+              "flag": null
+            },
+            {
+              "key": "away",
+              "p_model": null,
+              "p_market": null,
+              "best": {
+                "book": "marathonbet",
+                "price": 1.91
+              },
+              "veikkaus": null,
+              "edge": null,
+              "ev": null,
+              "value": false,
+              "flag": null
+            }
+          ],
+          "books": [
+            {
+              "book": "marathonbet",
+              "prices": [
+                1.91,
+                1.91
+              ],
+              "vig": 0.0471,
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "picks": [
+        {
+          "market": "spreads",
+          "line": -1.5,
+          "outcome": "home",
+          "book": "pinnacle",
+          "price": 3.26,
+          "p_model": 0.3693,
+          "p_market": 0.2959,
+          "edge": 0.0734,
+          "ev": 0.2039,
+          "flag": null,
+          "stake": 0.0093,
+          "veikkaus": null
+        },
+        {
+          "market": "1x2",
+          "line": null,
+          "outcome": "home",
+          "book": "leovegas_fi",
+          "price": 2.5,
+          "p_model": 0.446,
+          "p_market": 0.3874,
+          "edge": 0.0586,
+          "ev": 0.115,
+          "flag": null,
+          "stake": 0.007,
+          "veikkaus": null
+        },
+        {
+          "market": "h2h",
+          "line": null,
+          "outcome": "home",
+          "book": "pinnacle",
+          "price": 1.95,
+          "p_model": 0.5658,
+          "p_market": 0.5,
+          "edge": 0.0658,
+          "ev": 0.1033,
+          "flag": null,
+          "stake": 0.0103,
+          "veikkaus": {
+            "price": 1.81,
+            "ev": 0.0241,
+            "value": false,
+            "stake": null
+          }
+        }
+      ]
+    },
     "lineup_changes": [
       {
         "team": "UTA",
@@ -8320,7 +9540,7 @@
         "dressed": 18,
         "goals_mean": 3.407,
         "exp_goals": 3.288,
-        "exp_points": 8.864,
+        "exp_points": 8.863,
         "unassigned": 0.035,
         "top": [
           {
@@ -8548,9 +9768,9 @@
       "away": {
         "team": "MTL",
         "dressed": 18,
-        "goals_mean": 2.966,
+        "goals_mean": 2.965,
         "exp_goals": 2.862,
-        "exp_points": 7.715,
+        "exp_points": 7.714,
         "unassigned": 0.035,
         "top": [
           {
@@ -8560,7 +9780,7 @@
             "pos": "C",
             "toi_proj": 19.4,
             "p_points": [
-              0.561,
+              0.5609,
               0.2014,
               0.0516
             ],
@@ -8582,7 +9802,7 @@
             "p_points": [
               0.5412,
               0.1854,
-              0.0451
+              0.045
             ],
             "p_goals": [
               0.1357,
@@ -8601,7 +9821,7 @@
             "toi_proj": 18.0,
             "p_points": [
               0.503,
-              0.1569,
+              0.1568,
               0.0344
             ],
             "p_goals": [
@@ -8626,7 +9846,7 @@
             ],
             "p_goals": [
               0.2381,
-              0.0311,
+              0.031,
               0.0027
             ],
             "exp_goals": 0.272,
@@ -8640,7 +9860,7 @@
             "pos": "L",
             "toi_proj": 18.4,
             "p_points": [
-              0.476,
+              0.4759,
               0.1384,
               0.0281
             ],
@@ -8665,7 +9885,7 @@
               0.015
             ],
             "p_goals": [
-              0.2201,
+              0.22,
               0.0263,
               0.0021
             ],
@@ -8685,7 +9905,7 @@
               0.0119
             ],
             "p_goals": [
-              0.1588,
+              0.1587,
               0.0134,
               0.0007
             ],
@@ -8700,7 +9920,7 @@
             "pos": "D",
             "toi_proj": 22.0,
             "p_points": [
-              0.3201,
+              0.32,
               0.0581,
               0.0072
             ],
@@ -8720,12 +9940,12 @@
             "pos": "C",
             "toi_proj": 16.2,
             "p_points": [
-              0.3075,
+              0.3074,
               0.0533,
               0.0063
             ],
             "p_goals": [
-              0.1465,
+              0.1464,
               0.0113,
               0.0006
             ],
@@ -8760,7 +9980,7 @@
             "pos": "L",
             "toi_proj": 14.8,
             "p_points": [
-              0.2926,
+              0.2925,
               0.048,
               0.0053
             ],
