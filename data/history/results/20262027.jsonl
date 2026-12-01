@@ -432,3 +432,4 @@
 {"game_id":2026020432,"date":"2026-11-30","home":"PIT","away":"CBJ","home_goals":3,"away_goals":5,"reg_home_goals":3,"reg_away_goals":5,"decided":"REG","home_won":false}
 {"game_id":2026020433,"date":"2026-11-30","home":"TOR","away":"PHI","home_goals":3,"away_goals":2,"reg_home_goals":3,"reg_away_goals":2,"decided":"REG","home_won":true}
 {"game_id":2026020434,"date":"2026-11-30","home":"WPG","away":"CHI","home_goals":2,"away_goals":3,"reg_home_goals":2,"reg_away_goals":3,"decided":"REG","home_won":false}
+{"game_id":2026020435,"date":"2026-11-30","home":"UTA","away":"MTL","home_goals":1,"away_goals":0,"reg_home_goals":0,"reg_away_goals":0,"decided":"OT","home_won":true}
