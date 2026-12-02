@@ -1,5589 +1,9 @@
 [
   {
-    "id": 2026020436,
-    "start_utc": "2026-12-02T00:00:00Z",
-    "nhl_date": "2026-12-01",
-    "state": "upcoming",
-    "home": {
-      "id": 17,
-      "abbr": "DET",
-      "name": "Detroit Red Wings",
-      "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-      "logo_dark": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg"
-    },
-    "away": {
-      "id": 20,
-      "abbr": "CGY",
-      "name": "Calgary Flames",
-      "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-      "logo_dark": "https://assets.nhle.com/logos/nhl/svg/CGY_dark.svg"
-    },
-    "prob": {
-      "home_win": 0.5865,
-      "away_win": 0.4135,
-      "reg_home": 0.4546,
-      "reg_draw": 0.2594,
-      "reg_away": 0.286,
-      "confidence": "normal"
-    },
-    "xg": {
-      "home": 2.91,
-      "away": 2.32
-    },
-    "score": {
-      "most_likely": {
-        "home": 3,
-        "away": 2,
-        "p": 0.0702
-      },
-      "top": [
-        {
-          "home": 3,
-          "away": 2,
-          "p": 0.0702
-        },
-        {
-          "home": 2,
-          "away": 3,
-          "p": 0.0698
-        },
-        {
-          "home": 4,
-          "away": 1,
-          "p": 0.0687
-        },
-        {
-          "home": 2,
-          "away": 1,
-          "p": 0.0541
-        },
-        {
-          "home": 4,
-          "away": 3,
-          "p": 0.052
-        }
-      ],
-      "matrix": [
-        [
-          0.0,
-          0.0101,
-          0.0091,
-          0.0187,
-          0.0067,
-          0.0026,
-          0.0015,
-          0.0005
-        ],
-        [
-          0.0135,
-          0.0,
-          0.046,
-          0.0266,
-          0.0405,
-          0.0092,
-          0.0026,
-          0.0013
-        ],
-        [
-          0.0133,
-          0.0541,
-          0.0,
-          0.0698,
-          0.0279,
-          0.0301,
-          0.0042,
-          0.0024
-        ],
-        [
-          0.0319,
-          0.0342,
-          0.0702,
-          0.0,
-          0.0478,
-          0.0115,
-          0.0116,
-          0.0018
-        ],
-        [
-          0.0149,
-          0.0687,
-          0.0342,
-          0.052,
-          0.0,
-          0.0162,
-          0.0047,
-          0.0029
-        ],
-        [
-          0.0087,
-          0.0195,
-          0.0509,
-          0.0169,
-          0.0178,
-          0.0,
-          0.0037,
-          0.0018
-        ],
-        [
-          0.0033,
-          0.0095,
-          0.0096,
-          0.0206,
-          0.0057,
-          0.0065,
-          0.0,
-          0.0014
-        ],
-        [
-          0.0028,
-          0.006,
-          0.0056,
-          0.0053,
-          0.0079,
-          0.0017,
-          0.0012,
-          0.0003
-        ]
-      ],
-      "total": {
-        "mean": 5.67,
-        "over": {
-          "5.5": 0.4604,
-          "6.5": 0.3648
-        }
-      },
-      "spread": {
-        "home_-1.5": 0.3716,
-        "away_+1.5": 0.6284,
-        "away_-1.5": 0.219,
-        "home_+1.5": 0.781
-      }
-    },
-    "periods": [
-      {
-        "n": 1,
-        "xg_home": 0.84,
-        "xg_away": 0.74,
-        "p_home_wins_period": 0.3433,
-        "p_away_wins_period": 0.2957,
-        "p_draw": 0.361
-      },
-      {
-        "n": 2,
-        "xg_home": 1.01,
-        "xg_away": 0.84,
-        "p_home_wins_period": 0.3723,
-        "p_away_wins_period": 0.2955,
-        "p_draw": 0.3322
-      },
-      {
-        "n": 3,
-        "xg_home": 1.06,
-        "xg_away": 0.74,
-        "p_home_wins_period": 0.4108,
-        "p_away_wins_period": 0.2513,
-        "p_draw": 0.3379
-      }
-    ],
-    "factors": [
-      {
-        "key": "base",
-        "label": "Joukkuevahvuus",
-        "home": 2.7428600573299016,
-        "away": 2.304075163649949,
-        "unit": "goals"
-      },
-      {
-        "key": "home_ice",
-        "label": "Kotietu",
-        "home": 1.056788945820485,
-        "away": 1.0,
-        "unit": "mult"
-      },
-      {
-        "key": "rest",
-        "label": "Lepo / back-to-back",
-        "home": 1.0,
-        "away": 1.0,
-        "unit": "mult"
-      },
-      {
-        "key": "goalie",
-        "label": "Maalivahti",
-        "home": 1.0022479773661979,
-        "away": 1.0072046572370823,
-        "unit": "mult"
-      }
-    ],
-    "goalies": {
-      "home": {
-        "id": 8476434,
-        "name": "J. Gibson",
-        "status": "projected",
-        "gsax_per60": -0.31,
-        "p_start": 0.7,
-        "mult": 1.0072046572370823
-      },
-      "away": {
-        "id": 8481692,
-        "name": "D. Wolf",
-        "status": "projected",
-        "gsax_per60": -0.09,
-        "p_start": 0.7,
-        "mult": 1.0022479773661979
-      }
-    },
-    "odds": {
-      "fetched_at": "2026-12-01T10:09:10Z",
-      "markets": [
-        {
-          "key": "h2h",
-          "line": null,
-          "ref": "pinnacle",
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": 0.5865,
-              "p_market": 0.5789,
-              "best": {
-                "book": "pinnacle",
-                "price": 1.68
-              },
-              "veikkaus": {
-                "price": 1.67,
-                "ev": -0.0205,
-                "value": false,
-                "stake": null
-              },
-              "edge": 0.0076,
-              "ev": -0.0147,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": 0.4135,
-              "p_market": 0.4211,
-              "best": {
-                "book": "pinnacle",
-                "price": 2.31
-              },
-              "veikkaus": {
-                "price": 2.2,
-                "ev": -0.0903,
-                "value": false,
-                "stake": null
-              },
-              "edge": -0.0076,
-              "ev": -0.0448,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "veikkaus_fi",
-              "prices": [
-                1.67,
-                2.2
-              ],
-              "vig": 0.0533,
-              "valid": true
-            },
-            {
-              "book": "pinnacle",
-              "prices": [
-                1.68,
-                2.31
-              ],
-              "vig": 0.0281,
-              "valid": true
-            },
-            {
-              "book": "betsson",
-              "prices": [
-                1.66,
-                2.22
-              ],
-              "vig": 0.0529,
-              "valid": true
-            },
-            {
-              "book": "nordicbet",
-              "prices": [
-                1.66,
-                2.22
-              ],
-              "vig": 0.0529,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "1x2",
-          "line": null,
-          "ref": "median",
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": 0.4546,
-              "p_market": 0.4617,
-              "best": {
-                "book": "marathonbet",
-                "price": 2.12
-              },
-              "veikkaus": null,
-              "edge": -0.0071,
-              "ev": -0.0362,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "draw",
-              "p_model": 0.2594,
-              "p_market": 0.2204,
-              "best": {
-                "book": "unibet_fi",
-                "price": 4.4
-              },
-              "veikkaus": null,
-              "edge": 0.039,
-              "ev": 0.1414,
-              "value": true,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": 0.286,
-              "p_market": 0.3179,
-              "best": {
-                "book": "unibet_fi",
-                "price": 3.05
-              },
-              "veikkaus": null,
-              "edge": -0.0319,
-              "ev": -0.1277,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "unibet_fi",
-              "prices": [
-                2.08,
-                4.4,
-                3.05
-              ],
-              "vig": 0.0359,
-              "valid": true
-            },
-            {
-              "book": "leovegas_fi",
-              "prices": [
-                2.1,
-                4.4,
-                3.05
-              ],
-              "vig": 0.0313,
-              "valid": true
-            },
-            {
-              "book": "coolbet",
-              "prices": [
-                2.11,
-                4.2,
-                3.0
-              ],
-              "vig": 0.0454,
-              "valid": true
-            },
-            {
-              "book": "unibet_se",
-              "prices": [
-                2.1,
-                4.4,
-                3.05
-              ],
-              "vig": 0.0313,
-              "valid": true
-            },
-            {
-              "book": "marathonbet",
-              "prices": [
-                2.12,
-                4.15,
-                2.99
-              ],
-              "vig": 0.0471,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "totals",
-          "line": 5.5,
-          "ref": "pinnacle",
-          "outcomes": [
-            {
-              "key": "over",
-              "p_model": 0.4604,
-              "p_market": 0.5168,
-              "best": {
-                "book": "pinnacle",
-                "price": 1.87
-              },
-              "veikkaus": null,
-              "edge": -0.0564,
-              "ev": -0.139,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "under",
-              "p_model": 0.5396,
-              "p_market": 0.4832,
-              "best": {
-                "book": "pinnacle",
-                "price": 2.0
-              },
-              "veikkaus": null,
-              "edge": 0.0564,
-              "ev": 0.0792,
-              "value": true,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "leovegas_fi",
-              "prices": [
-                1.83,
-                1.95
-              ],
-              "vig": 0.0593,
-              "valid": true
-            },
-            {
-              "book": "pinnacle",
-              "prices": [
-                1.87,
-                2.0
-              ],
-              "vig": 0.0348,
-              "valid": true
-            },
-            {
-              "book": "coolbet",
-              "prices": [
-                1.86,
-                1.95
-              ],
-              "vig": 0.0505,
-              "valid": true
-            },
-            {
-              "book": "marathonbet",
-              "prices": [
-                1.85,
-                1.95
-              ],
-              "vig": 0.0534,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "spreads",
-          "line": -1.5,
-          "ref": "pinnacle",
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": 0.3716,
-              "p_market": 0.3538,
-              "best": {
-                "book": "coolbet",
-                "price": 2.8
-              },
-              "veikkaus": null,
-              "edge": 0.0178,
-              "ev": 0.0405,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": 0.6284,
-              "p_market": 0.6462,
-              "best": {
-                "book": "pinnacle",
-                "price": 1.5
-              },
-              "veikkaus": null,
-              "edge": -0.0178,
-              "ev": -0.0574,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "leovegas_fi",
-              "prices": [
-                2.65,
-                1.48
-              ],
-              "vig": 0.053,
-              "valid": true
-            },
-            {
-              "book": "pinnacle",
-              "prices": [
-                2.74,
-                1.5
-              ],
-              "vig": 0.0316,
-              "valid": true
-            },
-            {
-              "book": "betsson",
-              "prices": [
-                2.6,
-                1.5
-              ],
-              "vig": 0.0513,
-              "valid": true
-            },
-            {
-              "book": "coolbet",
-              "prices": [
-                2.8,
-                1.47
-              ],
-              "vig": 0.0374,
-              "valid": true
-            },
-            {
-              "book": "nordicbet",
-              "prices": [
-                2.6,
-                1.5
-              ],
-              "vig": 0.0513,
-              "valid": true
-            },
-            {
-              "book": "unibet_se",
-              "prices": [
-                2.65,
-                1.48
-              ],
-              "vig": 0.053,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "spreads",
-          "line": -1.0,
-          "ref": null,
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": null,
-              "p_market": null,
-              "best": {
-                "book": "marathonbet",
-                "price": 2.38
-              },
-              "veikkaus": null,
-              "edge": null,
-              "ev": null,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": null,
-              "p_market": null,
-              "best": {
-                "book": "marathonbet",
-                "price": 1.59
-              },
-              "veikkaus": null,
-              "edge": null,
-              "ev": null,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "marathonbet",
-              "prices": [
-                2.38,
-                1.59
-              ],
-              "vig": 0.0491,
-              "valid": true
-            }
-          ]
-        }
-      ],
-      "picks": [
-        {
-          "market": "1x2",
-          "line": null,
-          "outcome": "draw",
-          "book": "unibet_fi",
-          "price": 4.4,
-          "p_model": 0.2594,
-          "p_market": 0.2204,
-          "edge": 0.039,
-          "ev": 0.1414,
-          "flag": null,
-          "stake": 0.0041,
-          "veikkaus": null
-        },
-        {
-          "market": "totals",
-          "line": 5.5,
-          "outcome": "under",
-          "book": "pinnacle",
-          "price": 2.0,
-          "p_model": 0.5396,
-          "p_market": 0.4832,
-          "edge": 0.0564,
-          "ev": 0.0792,
-          "flag": null,
-          "stake": 0.0057,
-          "veikkaus": null
-        }
-      ]
-    },
-    "lineup_changes": [
-      {
-        "team": "DET",
-        "player": "K. Dach",
-        "player_id": 8481523,
-        "kind": "acquired",
-        "source": "nhl",
-        "detail": "Siirtynyt joukkueesta MTL",
-        "since": "2026-11-25",
-        "impact_attack": 0.026,
-        "impact_defense": -0.008
-      },
-      {
-        "team": "DET",
-        "player": "D. Larkin",
-        "player_id": 8477946,
-        "kind": "traded_away",
-        "source": "nhl",
-        "detail": "Siirtynyt joukkueeseen MTL",
-        "since": "2026-11-23",
-        "impact_attack": -0.025,
-        "impact_defense": 0.006
-      },
-      {
-        "team": "DET",
-        "player": "William Wallinder",
-        "player_id": 8482171,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-11-30",
-        "impact_attack": -0.013,
-        "impact_defense": 0.017
-      },
-      {
-        "team": "DET",
-        "player": "Sam Montembeault",
-        "player_id": null,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-23",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
-      },
-      {
-        "team": "DET",
-        "player": "Simon Edvinsson",
-        "player_id": null,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-10-14",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
-      },
-      {
-        "team": "CGY",
-        "player": "Kevin Bahl",
-        "player_id": 8480860,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-08",
-        "impact_attack": -0.006,
-        "impact_defense": 0.018
-      },
-      {
-        "team": "CGY",
-        "player": "Brennan Othmann",
-        "player_id": 8482747,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-11-28",
-        "impact_attack": -0.009,
-        "impact_defense": 0.003
-      },
-      {
-        "team": "CGY",
-        "player": "Jonathan Huberdeau",
-        "player_id": null,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-30",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
-      }
-    ],
-    "insights": [
-      {
-        "id": "key_absence",
-        "team": "DET",
-        "severity": 3,
-        "text": "Detroitin D. Larkin siirtynyt pois: maaliodotus −2 %."
-      },
-      {
-        "id": "return_or_trade",
-        "team": "DET",
-        "severity": 2,
-        "text": "K. Dach on uusi hankinta: Detroitin maaliodotus +3 %."
-      },
-      {
-        "id": "period_weakness",
-        "team": "CGY",
-        "severity": 1,
-        "text": "2. erässä vastustajat luovat Calgaryn vastaan enemmän (xG-osuus 45 %)."
-      },
-      {
-        "id": "first_goal",
-        "team": "DET",
-        "severity": 1,
-        "text": "Detroit voittaa vain 55 % otteluista, joissa se tekee avausmaalin (otos 11 ottelua)."
-      },
-      {
-        "id": "schedule_load",
-        "team": "CGY",
-        "severity": 1,
-        "text": "Calgaryn viides peräkkäinen vierasottelu."
-      }
-    ],
-    "players": {
-      "lineup": "projected",
-      "home": {
-        "team": "DET",
-        "dressed": 18,
-        "goals_mean": 3.059,
-        "exp_goals": 2.952,
-        "exp_points": 7.959,
-        "unassigned": 0.035,
-        "top": [
-          {
-            "id": 8482078,
-            "name": "L. Raymond",
-            "team": "DET",
-            "pos": "L",
-            "toi_proj": 18.6,
-            "p_points": [
-              0.5789,
-              0.2167,
-              0.0574
-            ],
-            "p_goals": [
-              0.2773,
-              0.0426,
-              0.0044
-            ],
-            "exp_goals": 0.325,
-            "exp_points": 0.866,
-            "odds": null
-          },
-          {
-            "id": 8479337,
-            "name": "A. DeBrincat",
-            "team": "DET",
-            "pos": "R",
-            "toi_proj": 19.4,
-            "p_points": [
-              0.5333,
-              0.179,
-              0.042
-            ],
-            "p_goals": [
-              0.3036,
-              0.0517,
-              0.0059
-            ],
-            "exp_goals": 0.362,
-            "exp_points": 0.763,
-            "odds": null
-          },
-          {
-            "id": 8478042,
-            "name": "V. Arvidsson",
-            "team": "DET",
-            "pos": "L",
-            "toi_proj": 15.9,
-            "p_points": [
-              0.4902,
-              0.1477,
-              0.0308
-            ],
-            "p_goals": [
-              0.265,
-              0.0387,
-              0.0038
-            ],
-            "exp_goals": 0.308,
-            "exp_points": 0.674,
-            "odds": null
-          },
-          {
-            "id": 8481542,
-            "name": "M. Seider",
-            "team": "DET",
-            "pos": "D",
-            "toi_proj": 25.7,
-            "p_points": [
-              0.4857,
-              0.1447,
-              0.0298
-            ],
-            "p_goals": [
-              0.0791,
-              0.0032,
-              0.0001
-            ],
-            "exp_goals": 0.082,
-            "exp_points": 0.665,
-            "odds": null
-          },
-          {
-            "id": 8477429,
-            "name": "A. Copp",
-            "team": "DET",
-            "pos": "C",
-            "toi_proj": 19.6,
-            "p_points": [
-              0.4562,
-              0.1256,
-              0.0238
-            ],
-            "p_goals": [
-              0.191,
-              0.0195,
-              0.0013
-            ],
-            "exp_goals": 0.212,
-            "exp_points": 0.609,
-            "odds": null
-          },
-          {
-            "id": 8484471,
-            "name": "E. Finnie",
-            "team": "DET",
-            "pos": "C",
-            "toi_proj": 16.8,
-            "p_points": [
-              0.4086,
-              0.0984,
-              0.0161
-            ],
-            "p_goals": [
-              0.2472,
-              0.0334,
-              0.003
-            ],
-            "exp_goals": 0.284,
-            "exp_points": 0.525,
-            "odds": null
-          },
-          {
-            "id": 8484794,
-            "name": "M. Brandsegg-Nygård",
-            "team": "DET",
-            "pos": "R",
-            "toi_proj": 13.4,
-            "p_points": [
-              0.3754,
-              0.0817,
-              0.012
-            ],
-            "p_goals": [
-              0.1784,
-              0.0169,
-              0.0011
-            ],
-            "exp_goals": 0.196,
-            "exp_points": 0.471,
-            "odds": null
-          },
-          {
-            "id": 8483464,
-            "name": "M. Kasper",
-            "team": "DET",
-            "pos": "C",
-            "toi_proj": 14.3,
-            "p_points": [
-              0.3587,
-              0.074,
-              0.0103
-            ],
-            "p_goals": [
-              0.1738,
-              0.016,
-              0.001
-            ],
-            "exp_goals": 0.191,
-            "exp_points": 0.444,
-            "odds": null
-          },
-          {
-            "id": 8477456,
-            "name": "J. Compher",
-            "team": "DET",
-            "pos": "L",
-            "toi_proj": 14.7,
-            "p_points": [
-              0.3559,
-              0.0728,
-              0.01
-            ],
-            "p_goals": [
-              0.1802,
-              0.0173,
-              0.0011
-            ],
-            "exp_goals": 0.199,
-            "exp_points": 0.44,
-            "odds": null
-          },
-          {
-            "id": 8481523,
-            "name": "K. Dach",
-            "team": "DET",
-            "pos": "C",
-            "toi_proj": 13.2,
-            "p_points": [
-              0.3424,
-              0.0669,
-              0.0088
-            ],
-            "p_goals": [
-              0.1386,
-              0.0101,
-              0.0005
-            ],
-            "exp_goals": 0.149,
-            "exp_points": 0.419,
-            "odds": null
-          },
-          {
-            "id": 8478891,
-            "name": "M. Appleton",
-            "team": "DET",
-            "pos": "C",
-            "toi_proj": 12.3,
-            "p_points": [
-              0.2487,
-              0.0339,
-              0.0031
-            ],
-            "p_goals": [
-              0.1188,
-              0.0073,
-              0.0003
-            ],
-            "exp_goals": 0.126,
-            "exp_points": 0.286,
-            "odds": null
-          }
-        ]
-      },
-      "away": {
-        "team": "CGY",
-        "dressed": 18,
-        "goals_mean": 2.512,
-        "exp_goals": 2.424,
-        "exp_points": 6.535,
-        "unassigned": 0.035,
-        "top": [
-          {
-            "id": 8482679,
-            "name": "M. Coronato",
-            "team": "CGY",
-            "pos": "R",
-            "toi_proj": 20.8,
-            "p_points": [
-              0.4657,
-              0.1337,
-              0.0269
-            ],
-            "p_goals": [
-              0.2163,
-              0.0257,
-              0.002
-            ],
-            "exp_goals": 0.244,
-            "exp_points": 0.631,
-            "odds": null
-          },
-          {
-            "id": 8480797,
-            "name": "J. Farabee",
-            "team": "CGY",
-            "pos": "L",
-            "toi_proj": 19.7,
-            "p_points": [
-              0.4536,
-              0.1261,
-              0.0244
-            ],
-            "p_goals": [
-              0.2281,
-              0.0287,
-              0.0024
-            ],
-            "exp_goals": 0.259,
-            "exp_points": 0.608,
-            "odds": null
-          },
-          {
-            "id": 8481068,
-            "name": "Y. Sharangovich",
-            "team": "CGY",
-            "pos": "C",
-            "toi_proj": 19.4,
-            "p_points": [
-              0.4081,
-              0.0998,
-              0.0169
-            ],
-            "p_goals": [
-              0.2141,
-              0.0252,
-              0.002
-            ],
-            "exp_goals": 0.241,
-            "exp_points": 0.527,
-            "odds": null
-          },
-          {
-            "id": 8474150,
-            "name": "M. Backlund",
-            "team": "CGY",
-            "pos": "C",
-            "toi_proj": 19.7,
-            "p_points": [
-              0.3495,
-              0.0712,
-              0.0099
-            ],
-            "p_goals": [
-              0.1657,
-              0.0148,
-              0.0009
-            ],
-            "exp_goals": 0.181,
-            "exp_points": 0.432,
-            "odds": null
-          },
-          {
-            "id": 8476458,
-            "name": "R. Strome",
-            "team": "CGY",
-            "pos": "C",
-            "toi_proj": 15.4,
-            "p_points": [
-              0.3482,
-              0.0706,
-              0.0098
-            ],
-            "p_goals": [
-              0.1515,
-              0.0123,
-              0.0007
-            ],
-            "exp_goals": 0.164,
-            "exp_points": 0.43,
-            "odds": null
-          },
-          {
-            "id": 8480028,
-            "name": "M. Frost",
-            "team": "CGY",
-            "pos": "C",
-            "toi_proj": 14.1,
-            "p_points": [
-              0.343,
-              0.0683,
-              0.0093
-            ],
-            "p_goals": [
-              0.1447,
-              0.0112,
-              0.0006
-            ],
-            "exp_goals": 0.156,
-            "exp_points": 0.422,
-            "odds": null
-          },
-          {
-            "id": 8484860,
-            "name": "M. Gridin",
-            "team": "CGY",
-            "pos": "R",
-            "toi_proj": 15.0,
-            "p_points": [
-              0.3326,
-              0.0639,
-              0.0084
-            ],
-            "p_goals": [
-              0.1481,
-              0.0117,
-              0.0006
-            ],
-            "exp_goals": 0.16,
-            "exp_points": 0.406,
-            "odds": null
-          },
-          {
-            "id": 8483495,
-            "name": "S. Nemec",
-            "team": "CGY",
-            "pos": "D",
-            "toi_proj": 20.3,
-            "p_points": [
-              0.3212,
-              0.0593,
-              0.0074
-            ],
-            "p_goals": [
-              0.0741,
-              0.0029,
-              0.0001
-            ],
-            "exp_goals": 0.077,
-            "exp_points": 0.389,
-            "odds": null
-          },
-          {
-            "id": 8484768,
-            "name": "Z. Parekh",
-            "team": "CGY",
-            "pos": "D",
-            "toi_proj": 20.5,
-            "p_points": [
-              0.308,
-              0.0542,
-              0.0065
-            ],
-            "p_goals": [
-              0.0902,
-              0.0043,
-              0.0001
-            ],
-            "exp_goals": 0.095,
-            "exp_points": 0.369,
-            "odds": null
-          },
-          {
-            "id": 8483609,
-            "name": "A. Klapka",
-            "team": "CGY",
-            "pos": "R",
-            "toi_proj": 13.8,
-            "p_points": [
-              0.2992,
-              0.051,
-              0.0059
-            ],
-            "p_goals": [
-              0.1316,
-              0.0092,
-              0.0004
-            ],
-            "exp_goals": 0.141,
-            "exp_points": 0.357,
-            "odds": null
-          },
-          {
-            "id": 8484234,
-            "name": "A. Suniev",
-            "team": "CGY",
-            "pos": "L",
-            "toi_proj": 12.1,
-            "p_points": [
-              0.2569,
-              0.0369,
-              0.0036
-            ],
-            "p_goals": [
-              0.1271,
-              0.0086,
-              0.0004
-            ],
-            "exp_goals": 0.136,
-            "exp_points": 0.298,
-            "odds": null
-          },
-          {
-            "id": 8484154,
-            "name": "J. Castagna",
-            "team": "CGY",
-            "pos": "C",
-            "toi_proj": 12.1,
-            "p_points": [
-              0.2454,
-              0.0335,
-              0.0031
-            ],
-            "p_goals": [
-              0.1381,
-              0.0102,
-              0.0005
-            ],
-            "exp_goals": 0.149,
-            "exp_points": 0.282,
-            "odds": null
-          }
-        ]
-      }
-    },
-    "form": {
-      "home": {
-        "seq": [
-          "H",
-          "V",
-          "V",
-          "H",
-          "H",
-          "V",
-          "H",
-          "H",
-          "H",
-          "H"
-        ],
-        "last10": "3-7-0",
-        "streak": "H1",
-        "gf": 21,
-        "ga": 25,
-        "xgf_pct": 0.489
-      },
-      "away": {
-        "seq": [
-          "H",
-          "H",
-          "V",
-          "H",
-          "J",
-          "H",
-          "V",
-          "H",
-          "V",
-          "H"
-        ],
-        "last10": "3-6-1",
-        "streak": "H2",
-        "gf": 24,
-        "ga": 32,
-        "xgf_pct": 0.461
-      }
-    },
-    "season_compare": {
-      "home": {
-        "now": {
-          "gp": 26,
-          "pts_pct": 0.442,
-          "gf_pg": 2.58,
-          "ga_pg": 2.81,
-          "xgf_pct": 0.513,
-          "pp": 0.188,
-          "pk": 0.775
-        },
-        "last": {
-          "gp": 82,
-          "pts_pct": 0.561,
-          "gf_pg": 2.91,
-          "ga_pg": 3.1,
-          "xgf_pct": 0.504,
-          "pp": 0.203,
-          "pk": 0.793
-        }
-      },
-      "away": {
-        "now": {
-          "gp": 28,
-          "pts_pct": 0.429,
-          "gf_pg": 2.5,
-          "ga_pg": 3.39,
-          "xgf_pct": 0.462,
-          "pp": 0.168,
-          "pk": 0.843
-        },
-        "last": {
-          "gp": 82,
-          "pts_pct": 0.47,
-          "gf_pg": 2.54,
-          "ga_pg": 3.12,
-          "xgf_pct": 0.466,
-          "pp": 0.132,
-          "pk": 0.838
-        }
-      }
-    },
-    "h2h": {
-      "summary": "DET 2–1 viimeisissä 3 kohtaamisessa",
-      "games": [
-        {
-          "date": "2026-10-24",
-          "home": "CGY",
-          "away": "DET",
-          "score": "4-1",
-          "xg": "1.7-2.5"
-        },
-        {
-          "date": "2026-03-16",
-          "home": "DET",
-          "away": "CGY",
-          "score": "5-2",
-          "xg": "3.4-2.1"
-        },
-        {
-          "date": "2025-12-10",
-          "home": "CGY",
-          "away": "DET",
-          "score": "3-4",
-          "xg": "3.1-3.0"
-        }
-      ]
-    }
-  },
-  {
-    "id": 2026020438,
-    "start_utc": "2026-12-02T00:00:00Z",
-    "nhl_date": "2026-12-01",
-    "state": "upcoming",
-    "home": {
-      "id": 2,
-      "abbr": "NYI",
-      "name": "New York Islanders",
-      "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-      "logo_dark": "https://assets.nhle.com/logos/nhl/svg/NYI_dark.svg"
-    },
-    "away": {
-      "id": 13,
-      "abbr": "FLA",
-      "name": "Florida Panthers",
-      "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-      "logo_dark": "https://assets.nhle.com/logos/nhl/svg/FLA_dark.svg"
-    },
-    "prob": {
-      "home_win": 0.4829,
-      "away_win": 0.5171,
-      "reg_home": 0.3519,
-      "reg_draw": 0.259,
-      "reg_away": 0.3891,
-      "confidence": "normal"
-    },
-    "xg": {
-      "home": 2.67,
-      "away": 2.85
-    },
-    "score": {
-      "most_likely": {
-        "home": 3,
-        "away": 2,
-        "p": 0.0697
-      },
-      "top": [
-        {
-          "home": 3,
-          "away": 2,
-          "p": 0.0697
-        },
-        {
-          "home": 2,
-          "away": 3,
-          "p": 0.0694
-        },
-        {
-          "home": 1,
-          "away": 4,
-          "p": 0.052
-        },
-        {
-          "home": 4,
-          "away": 3,
-          "p": 0.0513
-        },
-        {
-          "home": 3,
-          "away": 4,
-          "p": 0.051
-        }
-      ],
-      "matrix": [
-        [
-          0.0,
-          0.0076,
-          0.0091,
-          0.0233,
-          0.0092,
-          0.0075,
-          0.0035,
-          0.0015
-        ],
-        [
-          0.0078,
-          0.0,
-          0.0445,
-          0.0262,
-          0.052,
-          0.0135,
-          0.007,
-          0.0046
-        ],
-        [
-          0.0096,
-          0.0409,
-          0.0,
-          0.0694,
-          0.0299,
-          0.0445,
-          0.0096,
-          0.0067
-        ],
-        [
-          0.022,
-          0.0291,
-          0.0697,
-          0.0,
-          0.051,
-          0.0189,
-          0.0211,
-          0.0048
-        ],
-        [
-          0.0083,
-          0.0442,
-          0.0315,
-          0.0513,
-          0.0,
-          0.0246,
-          0.006,
-          0.0078
-        ],
-        [
-          0.0045,
-          0.0129,
-          0.0394,
-          0.0175,
-          0.0247,
-          0.0,
-          0.0078,
-          0.0034
-        ],
-        [
-          0.0024,
-          0.0052,
-          0.0068,
-          0.0169,
-          0.0053,
-          0.0073,
-          0.0,
-          0.0018
-        ],
-        [
-          0.0012,
-          0.0033,
-          0.004,
-          0.0047,
-          0.0069,
-          0.0026,
-          0.0028,
-          0.0005
-        ]
-      ],
-      "total": {
-        "mean": 6.01,
-        "over": {
-          "5.5": 0.5151,
-          "6.5": 0.4214
-        }
-      },
-      "spread": {
-        "home_-1.5": 0.2785,
-        "away_+1.5": 0.7215,
-        "away_-1.5": 0.3106,
-        "home_+1.5": 0.6894
-      }
-    },
-    "periods": [
-      {
-        "n": 1,
-        "xg_home": 0.84,
-        "xg_away": 0.88,
-        "p_home_wins_period": 0.3287,
-        "p_away_wins_period": 0.3355,
-        "p_draw": 0.3357
-      },
-      {
-        "n": 2,
-        "xg_home": 1.06,
-        "xg_away": 1.07,
-        "p_home_wins_period": 0.3511,
-        "p_away_wins_period": 0.3432,
-        "p_draw": 0.3057
-      },
-      {
-        "n": 3,
-        "xg_home": 0.77,
-        "xg_away": 0.9,
-        "p_home_wins_period": 0.2852,
-        "p_away_wins_period": 0.3582,
-        "p_draw": 0.3566
-      }
-    ],
-    "factors": [
-      {
-        "key": "base",
-        "label": "Joukkuevahvuus",
-        "home": 2.5301653093149326,
-        "away": 2.851311737765869,
-        "unit": "goals"
-      },
-      {
-        "key": "home_ice",
-        "label": "Kotietu",
-        "home": 1.056788945820485,
-        "away": 1.0,
-        "unit": "mult"
-      },
-      {
-        "key": "rest",
-        "label": "Lepo / back-to-back",
-        "home": 1.0,
-        "away": 1.0,
-        "unit": "mult"
-      },
-      {
-        "key": "goalie",
-        "label": "Maalivahti",
-        "home": 0.998771296250466,
-        "away": 0.9984182223299571,
-        "unit": "mult"
-      }
-    ],
-    "goalies": {
-      "home": {
-        "id": 8478009,
-        "name": "I. Sorokin",
-        "status": "projected",
-        "gsax_per60": 0.59,
-        "p_start": 0.7,
-        "mult": 0.9984182223299571
-      },
-      "away": {
-        "id": 8474593,
-        "name": "J. Markstrom",
-        "status": "projected",
-        "gsax_per60": 0.12,
-        "p_start": 0.7,
-        "mult": 0.998771296250466
-      }
-    },
-    "odds": {
-      "fetched_at": "2026-12-01T10:09:10Z",
-      "markets": [
-        {
-          "key": "h2h",
-          "line": null,
-          "ref": "pinnacle",
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": 0.4829,
-              "p_market": 0.443,
-              "best": {
-                "book": "pinnacle",
-                "price": 2.2
-              },
-              "veikkaus": {
-                "price": 2.15,
-                "ev": 0.0382,
-                "value": true,
-                "stake": null
-              },
-              "edge": 0.0399,
-              "ev": 0.0624,
-              "value": true,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": 0.5171,
-              "p_market": 0.557,
-              "best": {
-                "book": "pinnacle",
-                "price": 1.75
-              },
-              "veikkaus": {
-                "price": 1.7,
-                "ev": -0.1209,
-                "value": false,
-                "stake": null
-              },
-              "edge": -0.0399,
-              "ev": -0.0951,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "veikkaus_fi",
-              "prices": [
-                2.15,
-                1.7
-              ],
-              "vig": 0.0534,
-              "valid": true
-            },
-            {
-              "book": "pinnacle",
-              "prices": [
-                2.2,
-                1.75
-              ],
-              "vig": 0.026,
-              "valid": true
-            },
-            {
-              "book": "betsson",
-              "prices": [
-                2.12,
-                1.72
-              ],
-              "vig": 0.0531,
-              "valid": true
-            },
-            {
-              "book": "nordicbet",
-              "prices": [
-                2.12,
-                1.72
-              ],
-              "vig": 0.0531,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "1x2",
-          "line": null,
-          "ref": "median",
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": 0.3519,
-              "p_market": 0.3357,
-              "best": {
-                "book": "unibet_fi",
-                "price": 2.88
-              },
-              "veikkaus": null,
-              "edge": 0.0162,
-              "ev": 0.0135,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "draw",
-              "p_model": 0.259,
-              "p_market": 0.2231,
-              "best": {
-                "book": "unibet_fi",
-                "price": 4.35
-              },
-              "veikkaus": null,
-              "edge": 0.0359,
-              "ev": 0.1266,
-              "value": true,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": 0.3891,
-              "p_market": 0.4411,
-              "best": {
-                "book": "leovegas_fi",
-                "price": 2.2
-              },
-              "veikkaus": null,
-              "edge": -0.052,
-              "ev": -0.144,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "unibet_fi",
-              "prices": [
-                2.88,
-                4.35,
-                2.18
-              ],
-              "vig": 0.0358,
-              "valid": true
-            },
-            {
-              "book": "leovegas_fi",
-              "prices": [
-                2.88,
-                4.35,
-                2.2
-              ],
-              "vig": 0.0317,
-              "valid": true
-            },
-            {
-              "book": "coolbet",
-              "prices": [
-                2.85,
-                4.05,
-                2.2
-              ],
-              "vig": 0.0523,
-              "valid": true
-            },
-            {
-              "book": "unibet_se",
-              "prices": [
-                2.88,
-                4.35,
-                2.2
-              ],
-              "vig": 0.0317,
-              "valid": true
-            },
-            {
-              "book": "marathonbet",
-              "prices": [
-                2.85,
-                4.15,
-                2.2
-              ],
-              "vig": 0.0464,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "totals",
-          "line": 5.5,
-          "ref": "median",
-          "outcomes": [
-            {
-              "key": "over",
-              "p_model": 0.5151,
-              "p_market": 0.5249,
-              "best": {
-                "book": "marathonbet",
-                "price": 1.82
-              },
-              "veikkaus": null,
-              "edge": -0.0099,
-              "ev": -0.0626,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "under",
-              "p_model": 0.4849,
-              "p_market": 0.4751,
-              "best": {
-                "book": "coolbet",
-                "price": 2.01
-              },
-              "veikkaus": null,
-              "edge": 0.0099,
-              "ev": -0.0253,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "leovegas_fi",
-              "prices": [
-                1.81,
-                2.0
-              ],
-              "vig": 0.0525,
-              "valid": true
-            },
-            {
-              "book": "coolbet",
-              "prices": [
-                1.81,
-                2.01
-              ],
-              "vig": 0.05,
-              "valid": true
-            },
-            {
-              "book": "marathonbet",
-              "prices": [
-                1.82,
-                1.99
-              ],
-              "vig": 0.052,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "totals",
-          "line": 6.0,
-          "ref": "pinnacle",
-          "outcomes": [
-            {
-              "key": "over",
-              "p_model": 0.4649,
-              "p_market": 0.4716,
-              "best": {
-                "book": "pinnacle",
-                "price": 2.05
-              },
-              "veikkaus": null,
-              "edge": -0.0067,
-              "ev": -0.0425,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "under",
-              "p_model": 0.5351,
-              "p_market": 0.5284,
-              "best": {
-                "book": "pinnacle",
-                "price": 1.83
-              },
-              "veikkaus": null,
-              "edge": 0.0067,
-              "ev": -0.0189,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "pinnacle",
-              "prices": [
-                2.05,
-                1.83
-              ],
-              "vig": 0.0343,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "spreads",
-          "line": 0.0,
-          "ref": null,
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": null,
-              "p_market": null,
-              "best": {
-                "book": "marathonbet",
-                "price": 2.17
-              },
-              "veikkaus": null,
-              "edge": null,
-              "ev": null,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": null,
-              "p_market": null,
-              "best": {
-                "book": "marathonbet",
-                "price": 1.7
-              },
-              "veikkaus": null,
-              "edge": null,
-              "ev": null,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "marathonbet",
-              "prices": [
-                2.17,
-                1.7
-              ],
-              "vig": 0.0491,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "spreads",
-          "line": 1.5,
-          "ref": "pinnacle",
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": 0.6894,
-              "p_market": 0.6689,
-              "best": {
-                "book": "pinnacle",
-                "price": 1.45
-              },
-              "veikkaus": null,
-              "edge": 0.0205,
-              "ev": -0.0004,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": 0.3106,
-              "p_market": 0.3311,
-              "best": {
-                "book": "pinnacle",
-                "price": 2.93
-              },
-              "veikkaus": null,
-              "edge": -0.0205,
-              "ev": -0.0899,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "leovegas_fi",
-              "prices": [
-                1.42,
-                2.85
-              ],
-              "vig": 0.0551,
-              "valid": true
-            },
-            {
-              "book": "pinnacle",
-              "prices": [
-                1.45,
-                2.93
-              ],
-              "vig": 0.031,
-              "valid": true
-            },
-            {
-              "book": "betsson",
-              "prices": [
-                1.42,
-                2.85
-              ],
-              "vig": 0.0551,
-              "valid": true
-            },
-            {
-              "book": "coolbet",
-              "prices": [
-                1.44,
-                2.9
-              ],
-              "vig": 0.0393,
-              "valid": true
-            },
-            {
-              "book": "nordicbet",
-              "prices": [
-                1.42,
-                2.85
-              ],
-              "vig": 0.0551,
-              "valid": true
-            },
-            {
-              "book": "unibet_se",
-              "prices": [
-                1.42,
-                2.85
-              ],
-              "vig": 0.0551,
-              "valid": true
-            }
-          ]
-        }
-      ],
-      "picks": [
-        {
-          "market": "1x2",
-          "line": null,
-          "outcome": "draw",
-          "book": "unibet_fi",
-          "price": 4.35,
-          "p_model": 0.259,
-          "p_market": 0.2231,
-          "edge": 0.0359,
-          "ev": 0.1266,
-          "flag": null,
-          "stake": 0.0036,
-          "veikkaus": null
-        },
-        {
-          "market": "h2h",
-          "line": null,
-          "outcome": "home",
-          "book": "pinnacle",
-          "price": 2.2,
-          "p_model": 0.4829,
-          "p_market": 0.443,
-          "edge": 0.0399,
-          "ev": 0.0624,
-          "flag": null,
-          "stake": 0.0039,
-          "veikkaus": {
-            "price": 2.15,
-            "ev": 0.0382,
-            "value": true,
-            "stake": null
-          }
-        }
-      ]
-    },
-    "lineup_changes": [
-      {
-        "team": "NYI",
-        "player": "Kyle Palmieri",
-        "player_id": 8475151,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-27",
-        "impact_attack": -0.045,
-        "impact_defense": 0.011
-      },
-      {
-        "team": "NYI",
-        "player": "Anthony Duclair",
-        "player_id": 8477407,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-30",
-        "impact_attack": -0.041,
-        "impact_defense": 0.011
-      },
-      {
-        "team": "NYI",
-        "player": "C. Ritchie",
-        "player_id": 8484221,
-        "kind": "returning",
-        "source": "nhl",
-        "detail": "Palaa kokoonpanoon",
-        "since": "2026-11-28",
-        "impact_attack": 0.018,
-        "impact_defense": -0.006
-      },
-      {
-        "team": "NYI",
-        "player": "Ryan Pulock",
-        "player_id": 8477506,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-11-24",
-        "impact_attack": -0.009,
-        "impact_defense": 0.017
-      },
-      {
-        "team": "NYI",
-        "player": "Alexander Romanov",
-        "player_id": 8481014,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-10-19",
-        "impact_attack": 0.0,
-        "impact_defense": 0.002
-      },
-      {
-        "team": "FLA",
-        "player": "B. Marchand",
-        "player_id": 8473419,
-        "kind": "returning",
-        "source": "nhl",
-        "detail": "Palaa kokoonpanoon",
-        "since": "2026-11-28",
-        "impact_attack": 0.074,
-        "impact_defense": -0.009
-      },
-      {
-        "team": "FLA",
-        "player": "A. Barkov",
-        "player_id": 8477493,
-        "kind": "returning",
-        "source": "nhl",
-        "detail": "Palaa kokoonpanoon",
-        "since": "2026-11-28",
-        "impact_attack": 0.048,
-        "impact_defense": -0.012
-      },
-      {
-        "team": "FLA",
-        "player": "U. Balinskis",
-        "player_id": 8484304,
-        "kind": "returning",
-        "source": "nhl",
-        "detail": "Palaa kokoonpanoon",
-        "since": "2026-11-28",
-        "impact_attack": 0.005,
-        "impact_defense": -0.013
-      },
-      {
-        "team": "FLA",
-        "player": "Garnet Hathaway",
-        "player_id": 8477903,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-11-28",
-        "impact_attack": -0.007,
-        "impact_defense": 0.008
-      },
-      {
-        "team": "FLA",
-        "player": "Jonah Gadjovich",
-        "player_id": null,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-19",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
-      }
-    ],
-    "insights": [
-      {
-        "id": "key_absence",
-        "team": "NYI",
-        "severity": 3,
-        "text": "NY Islandersin Kyle Palmieri poissa: maaliodotus −4 %."
-      },
-      {
-        "id": "return_or_trade",
-        "team": "FLA",
-        "severity": 2,
-        "text": "B. Marchand palaa kokoonpanoon: Floridan maaliodotus +7 %."
-      },
-      {
-        "id": "period_strength",
-        "team": "FLA",
-        "severity": 1,
-        "text": "Florida hallitsee 1. erää (xG-osuus 56 %)."
-      },
-      {
-        "id": "first_goal",
-        "team": "FLA",
-        "severity": 1,
-        "text": "Kun Florida tekee avausmaalin, se voittaa 83 % otteluista (otos 12 ottelua)."
-      }
-    ],
-    "players": {
-      "lineup": "projected",
-      "home": {
-        "team": "NYI",
-        "dressed": 17,
-        "goals_mean": 2.89,
-        "exp_goals": 2.789,
-        "exp_points": 7.518,
-        "unassigned": 0.035,
-        "top": [
-          {
-            "id": 8477500,
-            "name": "B. Horvat",
-            "team": "NYI",
-            "pos": "C",
-            "toi_proj": 21.5,
-            "p_points": [
-              0.5511,
-              0.1943,
-              0.0484
-            ],
-            "p_goals": [
-              0.308,
-              0.0536,
-              0.0063
-            ],
-            "exp_goals": 0.368,
-            "exp_points": 0.804,
-            "odds": null
-          },
-          {
-            "id": 8485366,
-            "name": "M. Schaefer",
-            "team": "NYI",
-            "pos": "D",
-            "toi_proj": 26.8,
-            "p_points": [
-              0.5408,
-              0.186,
-              0.0451
-            ],
-            "p_goals": [
-              0.2268,
-              0.0281,
-              0.0023
-            ],
-            "exp_goals": 0.257,
-            "exp_points": 0.781,
-            "odds": null
-          },
-          {
-            "id": 8478445,
-            "name": "M. Barzal",
-            "team": "NYI",
-            "pos": "C",
-            "toi_proj": 19.2,
-            "p_points": [
-              0.5077,
-              0.1609,
-              0.0357
-            ],
-            "p_goals": [
-              0.2133,
-              0.0247,
-              0.0019
-            ],
-            "exp_goals": 0.24,
-            "exp_points": 0.711,
-            "odds": null
-          },
-          {
-            "id": 8481601,
-            "name": "S. Holmstrom",
-            "team": "NYI",
-            "pos": "R",
-            "toi_proj": 18.4,
-            "p_points": [
-              0.4605,
-              0.1291,
-              0.0251
-            ],
-            "p_goals": [
-              0.2499,
-              0.0345,
-              0.0032
-            ],
-            "exp_goals": 0.288,
-            "exp_points": 0.619,
-            "odds": null
-          },
-          {
-            "id": 8475170,
-            "name": "B. Schenn",
-            "team": "NYI",
-            "pos": "C",
-            "toi_proj": 15.6,
-            "p_points": [
-              0.443,
-              0.1184,
-              0.0218
-            ],
-            "p_goals": [
-              0.1922,
-              0.0199,
-              0.0014
-            ],
-            "exp_goals": 0.213,
-            "exp_points": 0.587,
-            "odds": null
-          },
-          {
-            "id": 8481711,
-            "name": "M. Maccelli",
-            "team": "NYI",
-            "pos": "L",
-            "toi_proj": 15.0,
-            "p_points": [
-              0.4383,
-              0.1156,
-              0.021
-            ],
-            "p_goals": [
-              0.1691,
-              0.0153,
-              0.0009
-            ],
-            "exp_goals": 0.185,
-            "exp_points": 0.578,
-            "odds": null
-          },
-          {
-            "id": 8485388,
-            "name": "V. Eklund",
-            "team": "NYI",
-            "pos": "R",
-            "toi_proj": 15.5,
-            "p_points": [
-              0.3542,
-              0.0725,
-              0.0101
-            ],
-            "p_goals": [
-              0.2166,
-              0.0255,
-              0.002
-            ],
-            "exp_goals": 0.244,
-            "exp_points": 0.438,
-            "odds": null
-          },
-          {
-            "id": 8482476,
-            "name": "E. Heineman",
-            "team": "NYI",
-            "pos": "L",
-            "toi_proj": 15.5,
-            "p_points": [
-              0.3303,
-              0.0623,
-              0.008
-            ],
-            "p_goals": [
-              0.1559,
-              0.0129,
-              0.0007
-            ],
-            "exp_goals": 0.17,
-            "exp_points": 0.401,
-            "odds": null
-          },
-          {
-            "id": 8476419,
-            "name": "J. Pageau",
-            "team": "NYI",
-            "pos": "C",
-            "toi_proj": 14.7,
-            "p_points": [
-              0.3293,
-              0.0619,
-              0.0079
-            ],
-            "p_goals": [
-              0.1413,
-              0.0105,
-              0.0005
-            ],
-            "exp_goals": 0.152,
-            "exp_points": 0.4,
-            "odds": null
-          },
-          {
-            "id": 8477950,
-            "name": "T. DeAngelo",
-            "team": "NYI",
-            "pos": "D",
-            "toi_proj": 19.8,
-            "p_points": [
-              0.2923,
-              0.048,
-              0.0053
-            ],
-            "p_goals": [
-              0.0738,
-              0.0028,
-              0.0001
-            ],
-            "exp_goals": 0.077,
-            "exp_points": 0.346,
-            "odds": null
-          },
-          {
-            "id": 8476292,
-            "name": "O. Palat",
-            "team": "NYI",
-            "pos": "L",
-            "toi_proj": 12.1,
-            "p_points": [
-              0.2334,
-              0.0298,
-              0.0025
-            ],
-            "p_goals": [
-              0.1226,
-              0.0079,
-              0.0003
-            ],
-            "exp_goals": 0.131,
-            "exp_points": 0.266,
-            "odds": null
-          }
-        ]
-      },
-      "away": {
-        "team": "FLA",
-        "dressed": 18,
-        "goals_mean": 3.024,
-        "exp_goals": 2.918,
-        "exp_points": 7.867,
-        "unassigned": 0.035,
-        "top": [
-          {
-            "id": 8479314,
-            "name": "M. Tkachuk",
-            "team": "FLA",
-            "pos": "L",
-            "toi_proj": 17.1,
-            "p_points": [
-              0.5882,
-              0.2271,
-              0.063
-            ],
-            "p_goals": [
-              0.1968,
-              0.021,
-              0.0015
-            ],
-            "exp_goals": 0.219,
-            "exp_points": 0.894,
-            "odds": null
-          },
-          {
-            "id": 8477933,
-            "name": "S. Reinhart",
-            "team": "FLA",
-            "pos": "C",
-            "toi_proj": 20.4,
-            "p_points": [
-              0.5298,
-              0.1781,
-              0.0424
-            ],
-            "p_goals": [
-              0.3168,
-              0.0573,
-              0.007
-            ],
-            "exp_goals": 0.382,
-            "exp_points": 0.759,
-            "odds": null
-          },
-          {
-            "id": 8480801,
-            "name": "B. Tkachuk",
-            "team": "FLA",
-            "pos": "L",
-            "toi_proj": 16.4,
-            "p_points": [
-              0.5271,
-              0.176,
-              0.0416
-            ],
-            "p_goals": [
-              0.2632,
-              0.0386,
-              0.0038
-            ],
-            "exp_goals": 0.306,
-            "exp_points": 0.753,
-            "odds": null
-          },
-          {
-            "id": 8477495,
-            "name": "S. Jones",
-            "team": "FLA",
-            "pos": "D",
-            "toi_proj": 24.0,
-            "p_points": [
-              0.5036,
-              0.1586,
-              0.0351
-            ],
-            "p_goals": [
-              0.0964,
-              0.0049,
-              0.0002
-            ],
-            "exp_goals": 0.101,
-            "exp_points": 0.704,
-            "odds": null
-          },
-          {
-            "id": 8477409,
-            "name": "C. Verhaeghe",
-            "team": "FLA",
-            "pos": "C",
-            "toi_proj": 17.2,
-            "p_points": [
-              0.4534,
-              0.1252,
-              0.0241
-            ],
-            "p_goals": [
-              0.2266,
-              0.0282,
-              0.0023
-            ],
-            "exp_goals": 0.257,
-            "exp_points": 0.606,
-            "odds": null
-          },
-          {
-            "id": 8473419,
-            "name": "B. Marchand",
-            "team": "FLA",
-            "pos": "L",
-            "toi_proj": 13.4,
-            "p_points": [
-              0.4332,
-              0.1131,
-              0.0205
-            ],
-            "p_goals": [
-              0.1753,
-              0.0165,
-              0.001
-            ],
-            "exp_goals": 0.193,
-            "exp_points": 0.57,
-            "odds": null
-          },
-          {
-            "id": 8477935,
-            "name": "S. Bennett",
-            "team": "FLA",
-            "pos": "C",
-            "toi_proj": 15.8,
-            "p_points": [
-              0.404,
-              0.097,
-              0.0161
-            ],
-            "p_goals": [
-              0.234,
-              0.0302,
-              0.0026
-            ],
-            "exp_goals": 0.267,
-            "exp_points": 0.519,
-            "odds": null
-          },
-          {
-            "id": 8482113,
-            "name": "A. Lundell",
-            "team": "FLA",
-            "pos": "C",
-            "toi_proj": 16.8,
-            "p_points": [
-              0.3783,
-              0.084,
-              0.0128
-            ],
-            "p_goals": [
-              0.2084,
-              0.0237,
-              0.0018
-            ],
-            "exp_goals": 0.234,
-            "exp_points": 0.477,
-            "odds": null
-          },
-          {
-            "id": 8477493,
-            "name": "A. Barkov",
-            "team": "FLA",
-            "pos": "C",
-            "toi_proj": 17.6,
-            "p_points": [
-              0.3527,
-              0.0722,
-              0.0101
-            ],
-            "p_goals": [
-              0.2028,
-              0.0224,
-              0.0016
-            ],
-            "exp_goals": 0.227,
-            "exp_points": 0.436,
-            "odds": null
-          },
-          {
-            "id": 8480185,
-            "name": "E. Luostarinen",
-            "team": "FLA",
-            "pos": "C",
-            "toi_proj": 15.9,
-            "p_points": [
-              0.2838,
-              0.0453,
-              0.0049
-            ],
-            "p_goals": [
-              0.1334,
-              0.0094,
-              0.0004
-            ],
-            "exp_goals": 0.143,
-            "exp_points": 0.334,
-            "odds": null
-          },
-          {
-            "id": 8483771,
-            "name": "S. Vilmanis",
-            "team": "FLA",
-            "pos": "L",
-            "toi_proj": 10.7,
-            "p_points": [
-              0.2692,
-              0.0405,
-              0.0041
-            ],
-            "p_goals": [
-              0.1154,
-              0.007,
-              0.0003
-            ],
-            "exp_goals": 0.123,
-            "exp_points": 0.314,
-            "odds": null
-          }
-        ]
-      }
-    },
-    "form": {
-      "home": {
-        "seq": [
-          "V",
-          "H",
-          "V",
-          "H",
-          "V",
-          "J",
-          "V",
-          "V",
-          "V",
-          "J"
-        ],
-        "last10": "6-2-2",
-        "streak": "V1",
-        "gf": 31,
-        "ga": 23,
-        "xgf_pct": 0.452
-      },
-      "away": {
-        "seq": [
-          "H",
-          "V",
-          "V",
-          "V",
-          "H",
-          "J",
-          "V",
-          "V",
-          "V",
-          "H"
-        ],
-        "last10": "6-3-1",
-        "streak": "H1",
-        "gf": 30,
-        "ga": 27,
-        "xgf_pct": 0.481
-      }
-    },
-    "season_compare": {
-      "home": {
-        "now": {
-          "gp": 26,
-          "pts_pct": 0.596,
-          "gf_pg": 2.96,
-          "ga_pg": 2.73,
-          "xgf_pct": 0.473,
-          "pp": 0.136,
-          "pk": 0.844
-        },
-        "last": {
-          "gp": 82,
-          "pts_pct": 0.555,
-          "gf_pg": 2.79,
-          "ga_pg": 2.88,
-          "xgf_pct": 0.482,
-          "pp": 0.192,
-          "pk": 0.808
-        }
-      },
-      "away": {
-        "now": {
-          "gp": 27,
-          "pts_pct": 0.611,
-          "gf_pg": 3.15,
-          "ga_pg": 2.89,
-          "xgf_pct": 0.531,
-          "pp": 0.223,
-          "pk": 0.879
-        },
-        "last": {
-          "gp": 82,
-          "pts_pct": 0.512,
-          "gf_pg": 3.0,
-          "ga_pg": 3.34,
-          "xgf_pct": 0.521,
-          "pp": 0.169,
-          "pk": 0.835
-        }
-      }
-    },
-    "h2h": {
-      "summary": "NYI 2–1 viimeisissä 3 kohtaamisessa",
-      "games": [
-        {
-          "date": "2026-03-28",
-          "home": "NYI",
-          "away": "FLA",
-          "score": "5-2",
-          "xg": "4.1-3.1"
-        },
-        {
-          "date": "2026-03-01",
-          "home": "NYI",
-          "away": "FLA",
-          "score": "5-4",
-          "xg": "2.3-3.8"
-        },
-        {
-          "date": "2025-12-07",
-          "home": "FLA",
-          "away": "NYI",
-          "score": "4-1",
-          "xg": "2.7-2.1"
-        }
-      ]
-    }
-  },
-  {
-    "id": 2026020439,
-    "start_utc": "2026-12-02T00:00:00Z",
-    "nhl_date": "2026-12-01",
-    "state": "upcoming",
-    "home": {
-      "id": 15,
-      "abbr": "WSH",
-      "name": "Washington Capitals",
-      "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
-      "logo_dark": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_dark.svg"
-    },
-    "away": {
-      "id": 23,
-      "abbr": "VAN",
-      "name": "Vancouver Canucks",
-      "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-      "logo_dark": "https://assets.nhle.com/logos/nhl/svg/VAN_dark.svg"
-    },
-    "prob": {
-      "home_win": 0.7163,
-      "away_win": 0.2837,
-      "reg_home": 0.6139,
-      "reg_draw": 0.1923,
-      "reg_away": 0.1939,
-      "confidence": "normal"
-    },
-    "xg": {
-      "home": 4.16,
-      "away": 2.57
-    },
-    "score": {
-      "most_likely": {
-        "home": 5,
-        "away": 2,
-        "p": 0.0711
-      },
-      "top": [
-        {
-          "home": 5,
-          "away": 2,
-          "p": 0.0711
-        },
-        {
-          "home": 4,
-          "away": 1,
-          "p": 0.0621
-        },
-        {
-          "home": 3,
-          "away": 2,
-          "p": 0.0511
-        },
-        {
-          "home": 4,
-          "away": 3,
-          "p": 0.0482
-        },
-        {
-          "home": 6,
-          "away": 3,
-          "p": 0.045
-        }
-      ],
-      "matrix": [
-        [
-          0.0,
-          0.0022,
-          0.0023,
-          0.0063,
-          0.0019,
-          0.001,
-          0.0006,
-          0.0005
-        ],
-        [
-          0.004,
-          0.0,
-          0.0158,
-          0.0106,
-          0.0172,
-          0.0041,
-          0.001,
-          0.0004
-        ],
-        [
-          0.0045,
-          0.0236,
-          0.0,
-          0.0372,
-          0.0182,
-          0.022,
-          0.004,
-          0.0026
-        ],
-        [
-          0.0233,
-          0.0195,
-          0.0511,
-          0.0,
-          0.0401,
-          0.015,
-          0.015,
-          0.0033
-        ],
-        [
-          0.0145,
-          0.0621,
-          0.0349,
-          0.0482,
-          0.0,
-          0.0281,
-          0.008,
-          0.006
-        ],
-        [
-          0.0107,
-          0.0293,
-          0.0711,
-          0.0274,
-          0.0307,
-          0.0,
-          0.0092,
-          0.0057
-        ],
-        [
-          0.008,
-          0.0197,
-          0.028,
-          0.045,
-          0.0129,
-          0.013,
-          0.0,
-          0.0041
-        ],
-        [
-          0.0085,
-          0.0261,
-          0.031,
-          0.0248,
-          0.025,
-          0.0114,
-          0.006,
-          0.0032
-        ]
-      ],
-      "total": {
-        "mean": 7.11,
-        "over": {
-          "5.5": 0.6923,
-          "6.5": 0.5973
-        }
-      },
-      "spread": {
-        "home_-1.5": 0.5403,
-        "away_+1.5": 0.4597,
-        "away_-1.5": 0.147,
-        "home_+1.5": 0.853
-      }
-    },
-    "periods": [
-      {
-        "n": 1,
-        "xg_home": 1.49,
-        "xg_away": 0.83,
-        "p_home_wins_period": 0.514,
-        "p_away_wins_period": 0.2126,
-        "p_draw": 0.2734
-      },
-      {
-        "n": 2,
-        "xg_home": 1.46,
-        "xg_away": 0.84,
-        "p_home_wins_period": 0.512,
-        "p_away_wins_period": 0.2206,
-        "p_draw": 0.2674
-      },
-      {
-        "n": 3,
-        "xg_home": 1.2,
-        "xg_away": 0.9,
-        "p_home_wins_period": 0.4202,
-        "p_away_wins_period": 0.2847,
-        "p_draw": 0.2951
-      }
-    ],
-    "factors": [
-      {
-        "key": "base",
-        "label": "Joukkuevahvuus",
-        "home": 4.003679509074459,
-        "away": 2.5653472122574352,
-        "unit": "goals"
-      },
-      {
-        "key": "home_ice",
-        "label": "Kotietu",
-        "home": 1.056788945820485,
-        "away": 1.0,
-        "unit": "mult"
-      },
-      {
-        "key": "rest",
-        "label": "Lepo / back-to-back",
-        "home": 1.0,
-        "away": 1.0,
-        "unit": "mult"
-      },
-      {
-        "key": "goalie",
-        "label": "Maalivahti",
-        "home": 0.9835236444019809,
-        "away": 1.0011412390779868,
-        "unit": "mult"
-      }
-    ],
-    "goalies": {
-      "home": {
-        "id": 8480313,
-        "name": "L. Thompson",
-        "status": "projected",
-        "gsax_per60": -0.24,
-        "p_start": 0.7,
-        "mult": 1.0011412390779868
-      },
-      "away": {
-        "id": 8482447,
-        "name": "L. Meriläinen",
-        "status": "projected",
-        "gsax_per60": -0.45,
-        "p_start": 0.7,
-        "mult": 0.9835236444019809
-      }
-    },
-    "odds": {
-      "fetched_at": "2026-12-01T10:09:10Z",
-      "markets": [
-        {
-          "key": "h2h",
-          "line": null,
-          "ref": "pinnacle",
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": 0.7163,
-              "p_market": 0.7416,
-              "best": {
-                "book": "pinnacle",
-                "price": 1.31
-              },
-              "veikkaus": {
-                "price": 1.25,
-                "ev": -0.1046,
-                "value": false,
-                "stake": null
-              },
-              "edge": -0.0253,
-              "ev": -0.0616,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": 0.2837,
-              "p_market": 0.2584,
-              "best": {
-                "book": "veikkaus_fi",
-                "price": 3.95
-              },
-              "veikkaus": {
-                "price": 3.95,
-                "ev": 0.1206,
-                "value": true,
-                "stake": 0.006
-              },
-              "edge": 0.0253,
-              "ev": 0.1206,
-              "value": true,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "veikkaus_fi",
-              "prices": [
-                1.25,
-                3.95
-              ],
-              "vig": 0.0532,
-              "valid": true
-            },
-            {
-              "book": "pinnacle",
-              "prices": [
-                1.31,
-                3.76
-              ],
-              "vig": 0.0293,
-              "valid": true
-            },
-            {
-              "book": "betsson",
-              "prices": [
-                1.31,
-                3.49
-              ],
-              "vig": 0.0499,
-              "valid": true
-            },
-            {
-              "book": "nordicbet",
-              "prices": [
-                1.31,
-                3.49
-              ],
-              "vig": 0.0499,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "1x2",
-          "line": null,
-          "ref": "median",
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": 0.6139,
-              "p_market": 0.6419,
-              "best": {
-                "book": "coolbet",
-                "price": 1.53
-              },
-              "veikkaus": null,
-              "edge": -0.028,
-              "ev": -0.0607,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "draw",
-              "p_model": 0.1923,
-              "p_market": 0.1817,
-              "best": {
-                "book": "leovegas_fi",
-                "price": 5.4
-              },
-              "veikkaus": null,
-              "edge": 0.0106,
-              "ev": 0.0384,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": 0.1939,
-              "p_market": 0.1764,
-              "best": {
-                "book": "unibet_fi",
-                "price": 5.5
-              },
-              "veikkaus": null,
-              "edge": 0.0175,
-              "ev": 0.0664,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "unibet_fi",
-              "prices": [
-                1.5,
-                5.3,
-                5.5
-              ],
-              "vig": 0.0372,
-              "valid": true
-            },
-            {
-              "book": "leovegas_fi",
-              "prices": [
-                1.51,
-                5.4,
-                5.5
-              ],
-              "vig": 0.0293,
-              "valid": true
-            },
-            {
-              "book": "coolbet",
-              "prices": [
-                1.53,
-                5.1,
-                5.2
-              ],
-              "vig": 0.042,
-              "valid": true
-            },
-            {
-              "book": "unibet_se",
-              "prices": [
-                1.51,
-                5.4,
-                5.5
-              ],
-              "vig": 0.0293,
-              "valid": true
-            },
-            {
-              "book": "marathonbet",
-              "prices": [
-                1.53,
-                5.1,
-                5.05
-              ],
-              "vig": 0.0477,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "totals",
-          "line": 6.5,
-          "ref": "pinnacle",
-          "outcomes": [
-            {
-              "key": "over",
-              "p_model": 0.5973,
-              "p_market": 0.5373,
-              "best": {
-                "book": "coolbet",
-                "price": 1.96
-              },
-              "veikkaus": null,
-              "edge": 0.06,
-              "ev": 0.1706,
-              "value": true,
-              "flag": null
-            },
-            {
-              "key": "under",
-              "p_model": 0.4027,
-              "p_market": 0.4627,
-              "best": {
-                "book": "pinnacle",
-                "price": 2.09
-              },
-              "veikkaus": null,
-              "edge": -0.06,
-              "ev": -0.1583,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "leovegas_fi",
-              "prices": [
-                1.94,
-                1.85
-              ],
-              "vig": 0.056,
-              "valid": true
-            },
-            {
-              "book": "pinnacle",
-              "prices": [
-                1.8,
-                2.09
-              ],
-              "vig": 0.034,
-              "valid": true
-            },
-            {
-              "book": "coolbet",
-              "prices": [
-                1.96,
-                1.85
-              ],
-              "vig": 0.0507,
-              "valid": true
-            },
-            {
-              "book": "marathonbet",
-              "prices": [
-                1.95,
-                1.85
-              ],
-              "vig": 0.0534,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "spreads",
-          "line": -2.0,
-          "ref": null,
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": null,
-              "p_market": null,
-              "best": {
-                "book": "marathonbet",
-                "price": 1.99
-              },
-              "veikkaus": null,
-              "edge": null,
-              "ev": null,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": null,
-              "p_market": null,
-              "best": {
-                "book": "marathonbet",
-                "price": 1.83
-              },
-              "veikkaus": null,
-              "edge": null,
-              "ev": null,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "marathonbet",
-              "prices": [
-                1.99,
-                1.83
-              ],
-              "vig": 0.049,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "spreads",
-          "line": -1.5,
-          "ref": "pinnacle",
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": 0.5403,
-              "p_market": 0.5434,
-              "best": {
-                "book": "coolbet",
-                "price": 1.82
-              },
-              "veikkaus": null,
-              "edge": -0.0031,
-              "ev": -0.0167,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": 0.4597,
-              "p_market": 0.4566,
-              "best": {
-                "book": "pinnacle",
-                "price": 2.13
-              },
-              "veikkaus": null,
-              "edge": 0.0031,
-              "ev": -0.0208,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "leovegas_fi",
-              "prices": [
-                1.77,
-                2.05
-              ],
-              "vig": 0.0528,
-              "valid": true
-            },
-            {
-              "book": "pinnacle",
-              "prices": [
-                1.79,
-                2.13
-              ],
-              "vig": 0.0281,
-              "valid": true
-            },
-            {
-              "book": "betsson",
-              "prices": [
-                1.78,
-                2.02
-              ],
-              "vig": 0.0568,
-              "valid": true
-            },
-            {
-              "book": "coolbet",
-              "prices": [
-                1.82,
-                2.04
-              ],
-              "vig": 0.0396,
-              "valid": true
-            },
-            {
-              "book": "nordicbet",
-              "prices": [
-                1.78,
-                2.02
-              ],
-              "vig": 0.0568,
-              "valid": true
-            },
-            {
-              "book": "unibet_se",
-              "prices": [
-                1.77,
-                2.05
-              ],
-              "vig": 0.0528,
-              "valid": true
-            }
-          ]
-        }
-      ],
-      "picks": [
-        {
-          "market": "totals",
-          "line": 6.5,
-          "outcome": "over",
-          "book": "coolbet",
-          "price": 1.96,
-          "p_model": 0.5973,
-          "p_market": 0.5373,
-          "edge": 0.06,
-          "ev": 0.1706,
-          "flag": null,
-          "stake": 0.0291,
-          "veikkaus": null
-        },
-        {
-          "market": "h2h",
-          "line": null,
-          "outcome": "away",
-          "book": "veikkaus_fi",
-          "price": 3.95,
-          "p_model": 0.2837,
-          "p_market": 0.2584,
-          "edge": 0.0253,
-          "ev": 0.1206,
-          "flag": null,
-          "stake": 0.006,
-          "veikkaus": {
-            "price": 3.95,
-            "ev": 0.1206,
-            "value": true,
-            "stake": 0.006
-          }
-        }
-      ]
-    },
-    "lineup_changes": [
-      {
-        "team": "WSH",
-        "player": "Jakob Chychrun",
-        "player_id": 8479345,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-30",
-        "impact_attack": -0.041,
-        "impact_defense": 0.039
-      },
-      {
-        "team": "WSH",
-        "player": "Jordan Kyrou",
-        "player_id": 8479385,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-27",
-        "impact_attack": -0.033,
-        "impact_defense": 0.01
-      },
-      {
-        "team": "WSH",
-        "player": "Rasmus Sandin",
-        "player_id": null,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-24",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
-      },
-      {
-        "team": "VAN",
-        "player": "Filip Chytil",
-        "player_id": 8480078,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-30",
-        "impact_attack": -0.032,
-        "impact_defense": 0.009
-      },
-      {
-        "team": "VAN",
-        "player": "M. Sasson",
-        "player_id": 8484136,
-        "kind": "traded_away",
-        "source": "nhl",
-        "detail": "Siirtynyt joukkueeseen NYR",
-        "since": "2026-11-22",
-        "impact_attack": -0.025,
-        "impact_defense": 0.008
-      },
-      {
-        "team": "VAN",
-        "player": "Brendan Gallagher",
-        "player_id": 8475848,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-21",
-        "impact_attack": -0.023,
-        "impact_defense": 0.006
-      },
-      {
-        "team": "VAN",
-        "player": "C. Reinhardt",
-        "player_id": 8481133,
-        "kind": "acquired",
-        "source": "nhl",
-        "detail": "Siirtynyt joukkueesta FLA",
-        "since": "2026-11-25",
-        "impact_attack": 0.022,
-        "impact_defense": -0.008
-      },
-      {
-        "team": "VAN",
-        "player": "Guillaume Brisebois",
-        "player_id": 8478465,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-13",
-        "impact_attack": -0.005,
-        "impact_defense": 0.005
-      },
-      {
-        "team": "VAN",
-        "player": "Elias N. Pettersson",
-        "player_id": null,
-        "kind": "doubtful",
-        "source": "espn",
-        "detail": "Päivittäin arvioitava",
-        "since": "2026-11-30",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
-      },
-      {
-        "team": "VAN",
-        "player": "Elias Pettersson",
-        "player_id": null,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-28",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
-      },
-      {
-        "team": "VAN",
-        "player": "Mackenzie MacEachern",
-        "player_id": null,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-09-29",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
-      }
-    ],
-    "insights": [
-      {
-        "id": "key_absence",
-        "team": "WSH",
-        "severity": 3,
-        "text": "Washingtonin Jakob Chychrun poissa: maaliodotus −4 %."
-      },
-      {
-        "id": "key_absence",
-        "team": "VAN",
-        "severity": 3,
-        "text": "Vancouverin Filip Chytil poissa: maaliodotus −3 %."
-      },
-      {
-        "id": "return_or_trade",
-        "team": "VAN",
-        "severity": 2,
-        "text": "C. Reinhardt on uusi hankinta: Vancouverin maaliodotus +2 %."
-      },
-      {
-        "id": "period_weakness",
-        "team": "VAN",
-        "severity": 1,
-        "text": "1. erässä vastustajat luovat Vancouverin vastaan enemmän (xG-osuus 37 %)."
-      },
-      {
-        "id": "first_goal",
-        "team": "WSH",
-        "severity": 1,
-        "text": "Washington voittaa vain 55 % otteluista, joissa se tekee avausmaalin (otos 11 ottelua)."
-      }
-    ],
-    "players": {
-      "lineup": "projected",
-      "home": {
-        "team": "WSH",
-        "dressed": 17,
-        "goals_mean": 4.302,
-        "exp_goals": 4.151,
-        "exp_points": 11.191,
-        "unassigned": 0.035,
-        "top": [
-          {
-            "id": 8477949,
-            "name": "A. Tuch",
-            "team": "WSH",
-            "pos": "R",
-            "toi_proj": 20.5,
-            "p_points": [
-              0.64,
-              0.2709,
-              0.0817
-            ],
-            "p_goals": [
-              0.4362,
-              0.112,
-              0.0196
-            ],
-            "exp_goals": 0.571,
-            "exp_points": 1.015,
-            "odds": null
-          },
-          {
-            "id": 8484186,
-            "name": "R. Leonard",
-            "team": "WSH",
-            "pos": "R",
-            "toi_proj": 14.9,
-            "p_points": [
-              0.6282,
-              0.259,
-              0.0759
-            ],
-            "p_goals": [
-              0.3166,
-              0.0557,
-              0.0066
-            ],
-            "exp_goals": 0.379,
-            "exp_points": 0.983,
-            "odds": null
-          },
-          {
-            "id": 8479400,
-            "name": "P. Dubois",
-            "team": "WSH",
-            "pos": "C",
-            "toi_proj": 16.3,
-            "p_points": [
-              0.5944,
-              0.227,
-              0.0611
-            ],
-            "p_goals": [
-              0.3054,
-              0.0516,
-              0.0058
-            ],
-            "exp_goals": 0.363,
-            "exp_points": 0.897,
-            "odds": null
-          },
-          {
-            "id": 8484873,
-            "name": "C. Hutson",
-            "team": "WSH",
-            "pos": "D",
-            "toi_proj": 19.7,
-            "p_points": [
-              0.5793,
-              0.2137,
-              0.0553
-            ],
-            "p_goals": [
-              0.2429,
-              0.0318,
-              0.0028
-            ],
-            "exp_goals": 0.278,
-            "exp_points": 0.861,
-            "odds": null
-          },
-          {
-            "id": 8481656,
-            "name": "A. Protas",
-            "team": "WSH",
-            "pos": "L",
-            "toi_proj": 17.3,
-            "p_points": [
-              0.5689,
-              0.2048,
-              0.0516
-            ],
-            "p_goals": [
-              0.247,
-              0.0329,
-              0.0029
-            ],
-            "exp_goals": 0.283,
-            "exp_points": 0.837,
-            "odds": null
-          },
-          {
-            "id": 8478440,
-            "name": "D. Strome",
-            "team": "WSH",
-            "pos": "C",
-            "toi_proj": 14.2,
-            "p_points": [
-              0.5543,
-              0.1927,
-              0.0467
-            ],
-            "p_goals": [
-              0.2247,
-              0.027,
-              0.0021
-            ],
-            "exp_goals": 0.254,
-            "exp_points": 0.803,
-            "odds": null
-          },
-          {
-            "id": 8484999,
-            "name": "I. Protas",
-            "team": "WSH",
-            "pos": "L",
-            "toi_proj": 15.4,
-            "p_points": [
-              0.5102,
-              0.1592,
-              0.0344
-            ],
-            "p_goals": [
-              0.2155,
-              0.0247,
-              0.0019
-            ],
-            "exp_goals": 0.242,
-            "exp_points": 0.71,
-            "odds": null
-          },
-          {
-            "id": 8476432,
-            "name": "B. Jenner",
-            "team": "WSH",
-            "pos": "C",
-            "toi_proj": 15.8,
-            "p_points": [
-              0.4966,
-              0.1498,
-              0.0311
-            ],
-            "p_goals": [
-              0.2868,
-              0.0451,
-              0.0047
-            ],
-            "exp_goals": 0.337,
-            "exp_points": 0.683,
-            "odds": null
-          },
-          {
-            "id": 8476880,
-            "name": "T. Wilson",
-            "team": "WSH",
-            "pos": "R",
-            "toi_proj": 17.6,
-            "p_points": [
-              0.4852,
-              0.1421,
-              0.0286
-            ],
-            "p_goals": [
-              0.2526,
-              0.0345,
-              0.0031
-            ],
-            "exp_goals": 0.29,
-            "exp_points": 0.661,
-            "odds": null
-          },
-          {
-            "id": 8478911,
-            "name": "M. Roy",
-            "team": "WSH",
-            "pos": "D",
-            "toi_proj": 24.1,
-            "p_points": [
-              0.4467,
-              0.118,
-              0.0213
-            ],
-            "p_goals": [
-              0.144,
-              0.0107,
-              0.0005
-            ],
-            "exp_goals": 0.155,
-            "exp_points": 0.589,
-            "odds": null
-          },
-          {
-            "id": 8483491,
-            "name": "I. Miroshnichenko",
-            "team": "WSH",
-            "pos": "L",
-            "toi_proj": 10.0,
-            "p_points": [
-              0.4116,
-              0.0985,
-              0.016
-            ],
-            "p_goals": [
-              0.1933,
-              0.0197,
-              0.0013
-            ],
-            "exp_goals": 0.214,
-            "exp_points": 0.528,
-            "odds": null
-          }
-        ]
-      },
-      "away": {
-        "team": "VAN",
-        "dressed": 18,
-        "goals_mean": 2.73,
-        "exp_goals": 2.634,
-        "exp_points": 7.102,
-        "unassigned": 0.035,
-        "top": [
-          {
-            "id": 8478444,
-            "name": "B. Boeser",
-            "team": "VAN",
-            "pos": "R",
-            "toi_proj": 20.8,
-            "p_points": [
-              0.583,
-              0.2244,
-              0.064
-            ],
-            "p_goals": [
-              0.2328,
-              0.0304,
-              0.0028
-            ],
-            "exp_goals": 0.266,
-            "exp_points": 0.889,
-            "odds": null
-          },
-          {
-            "id": 8479425,
-            "name": "F. Hronek",
-            "team": "VAN",
-            "pos": "D",
-            "toi_proj": 28.9,
-            "p_points": [
-              0.4644,
-              0.1338,
-              0.0279
-            ],
-            "p_goals": [
-              0.0871,
-              0.004,
-              0.0001
-            ],
-            "exp_goals": 0.091,
-            "exp_points": 0.631,
-            "odds": null
-          },
-          {
-            "id": 8478498,
-            "name": "J. DeBrusk",
-            "team": "VAN",
-            "pos": "L",
-            "toi_proj": 17.9,
-            "p_points": [
-              0.4455,
-              0.122,
-              0.0241
-            ],
-            "p_goals": [
-              0.2827,
-              0.0458,
-              0.0052
-            ],
-            "exp_goals": 0.334,
-            "exp_points": 0.596,
-            "odds": null
-          },
-          {
-            "id": 8483476,
-            "name": "J. Lekkerimäki",
-            "team": "VAN",
-            "pos": "R",
-            "toi_proj": 15.9,
-            "p_points": [
-              0.4312,
-              0.1136,
-              0.0215
-            ],
-            "p_goals": [
-              0.1873,
-              0.0193,
-              0.0014
-            ],
-            "exp_goals": 0.208,
-            "exp_points": 0.57,
-            "odds": null
-          },
-          {
-            "id": 8482079,
-            "name": "M. Rossi",
-            "team": "VAN",
-            "pos": "C",
-            "toi_proj": 19.4,
-            "p_points": [
-              0.4092,
-              0.1012,
-              0.0179
-            ],
-            "p_goals": [
-              0.2144,
-              0.0256,
-              0.0021
-            ],
-            "exp_goals": 0.242,
-            "exp_points": 0.531,
-            "odds": null
-          },
-          {
-            "id": 8481024,
-            "name": "L. Karlsson",
-            "team": "VAN",
-            "pos": "C",
-            "toi_proj": 14.8,
-            "p_points": [
-              0.3401,
-              0.0678,
-              0.0096
-            ],
-            "p_goals": [
-              0.1894,
-              0.0198,
-              0.0014
-            ],
-            "exp_goals": 0.211,
-            "exp_points": 0.419,
-            "odds": null
-          },
-          {
-            "id": 8483499,
-            "name": "L. Ohgren",
-            "team": "VAN",
-            "pos": "L",
-            "toi_proj": 15.5,
-            "p_points": [
-              0.3326,
-              0.0647,
-              0.0089
-            ],
-            "p_goals": [
-              0.1813,
-              0.0181,
-              0.0012
-            ],
-            "exp_goals": 0.201,
-            "exp_points": 0.407,
-            "odds": null
-          },
-          {
-            "id": 8484798,
-            "name": "Z. Buium",
-            "team": "VAN",
-            "pos": "D",
-            "toi_proj": 25.7,
-            "p_points": [
-              0.3183,
-              0.0589,
-              0.0077
-            ],
-            "p_goals": [
-              0.0925,
-              0.0046,
-              0.0002
-            ],
-            "exp_goals": 0.097,
-            "exp_points": 0.386,
-            "odds": null
-          },
-          {
-            "id": 8484901,
-            "name": "J. Quillan",
-            "team": "VAN",
-            "pos": "C",
-            "toi_proj": 12.2,
-            "p_points": [
-              0.3086,
-              0.0551,
-              0.0069
-            ],
-            "p_goals": [
-              0.1043,
-              0.0058,
-              0.0002
-            ],
-            "exp_goals": 0.11,
-            "exp_points": 0.371,
-            "odds": null
-          },
-          {
-            "id": 8482055,
-            "name": "D. O'Connor",
-            "team": "VAN",
-            "pos": "L",
-            "toi_proj": 16.7,
-            "p_points": [
-              0.2838,
-              0.0461,
-              0.0053
-            ],
-            "p_goals": [
-              0.1616,
-              0.0143,
-              0.0009
-            ],
-            "exp_goals": 0.177,
-            "exp_points": 0.336,
-            "odds": null
-          },
-          {
-            "id": 8484406,
-            "name": "T. Mueller",
-            "team": "VAN",
-            "pos": "C",
-            "toi_proj": 14.7,
-            "p_points": [
-              0.2795,
-              0.0447,
-              0.005
-            ],
-            "p_goals": [
-              0.138,
-              0.0103,
-              0.0005
-            ],
-            "exp_goals": 0.149,
-            "exp_points": 0.33,
-            "odds": null
-          },
-          {
-            "id": 8481032,
-            "name": "P. Cotter",
-            "team": "VAN",
-            "pos": "L",
-            "toi_proj": 13.5,
-            "p_points": [
-              0.2743,
-              0.0429,
-              0.0047
-            ],
-            "p_goals": [
-              0.139,
-              0.0105,
-              0.0005
-            ],
-            "exp_goals": 0.15,
-            "exp_points": 0.322,
-            "odds": null
-          },
-          {
-            "id": 8481133,
-            "name": "C. Reinhardt",
-            "team": "VAN",
-            "pos": "L",
-            "toi_proj": 11.3,
-            "p_points": [
-              0.2697,
-              0.0414,
-              0.0044
-            ],
-            "p_goals": [
-              0.1251,
-              0.0084,
-              0.0004
-            ],
-            "exp_goals": 0.134,
-            "exp_points": 0.316,
-            "odds": null
-          }
-        ]
-      }
-    },
-    "form": {
-      "home": {
-        "seq": [
-          "V",
-          "H",
-          "V",
-          "H",
-          "H",
-          "H",
-          "H",
-          "H",
-          "V",
-          "V"
-        ],
-        "last10": "4-6-0",
-        "streak": "V1",
-        "gf": 36,
-        "ga": 42,
-        "xgf_pct": 0.538
-      },
-      "away": {
-        "seq": [
-          "J",
-          "H",
-          "H",
-          "H",
-          "V",
-          "H",
-          "V",
-          "V",
-          "H",
-          "H"
-        ],
-        "last10": "3-6-1",
-        "streak": "J1",
-        "gf": 24,
-        "ga": 41,
-        "xgf_pct": 0.415
-      }
-    },
-    "season_compare": {
-      "home": {
-        "now": {
-          "gp": 24,
-          "pts_pct": 0.5,
-          "gf_pg": 3.54,
-          "ga_pg": 3.75,
-          "xgf_pct": 0.514,
-          "pp": 0.202,
-          "pk": 0.787
-        },
-        "last": {
-          "gp": 82,
-          "pts_pct": 0.579,
-          "gf_pg": 3.18,
-          "ga_pg": 2.9,
-          "xgf_pct": 0.492,
-          "pp": 0.159,
-          "pk": 0.818
-        }
-      },
-      "away": {
-        "now": {
-          "gp": 29,
-          "pts_pct": 0.241,
-          "gf_pg": 2.72,
-          "ga_pg": 4.41,
-          "xgf_pct": 0.409,
-          "pp": 0.203,
-          "pk": 0.655
-        },
-        "last": {
-          "gp": 82,
-          "pts_pct": 0.354,
-          "gf_pg": 2.56,
-          "ga_pg": 3.83,
-          "xgf_pct": 0.453,
-          "pp": 0.204,
-          "pk": 0.756
-        }
-      }
-    },
-    "h2h": {
-      "summary": "VAN 2–0 viimeisissä 2 kohtaamisessa",
-      "games": [
-        {
-          "date": "2026-01-21",
-          "home": "VAN",
-          "away": "WSH",
-          "score": "4-3",
-          "xg": "2.5-3.6"
-        },
-        {
-          "date": "2025-10-19",
-          "home": "WSH",
-          "away": "VAN",
-          "score": "3-4",
-          "xg": "4.6-2.7"
-        }
-      ]
-    }
-  },
-  {
-    "id": 2026020437,
-    "start_utc": "2026-12-02T00:30:00Z",
-    "nhl_date": "2026-12-01",
-    "state": "upcoming",
-    "home": {
-      "id": 1,
-      "abbr": "NJD",
-      "name": "New Jersey Devils",
-      "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-      "logo_dark": "https://assets.nhle.com/logos/nhl/svg/NJD_dark.svg"
-    },
-    "away": {
-      "id": 28,
-      "abbr": "SJS",
-      "name": "San Jose Sharks",
-      "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-      "logo_dark": "https://assets.nhle.com/logos/nhl/svg/SJS_dark.svg"
-    },
-    "prob": {
-      "home_win": 0.7066,
-      "away_win": 0.2934,
-      "reg_home": 0.5877,
-      "reg_draw": 0.2149,
-      "reg_away": 0.1974,
-      "confidence": "normal"
-    },
-    "xg": {
-      "home": 3.76,
-      "away": 2.35
-    },
-    "score": {
-      "most_likely": {
-        "home": 4,
-        "away": 1,
-        "p": 0.0694
-      },
-      "top": [
-        {
-          "home": 4,
-          "away": 1,
-          "p": 0.0694
-        },
-        {
-          "home": 5,
-          "away": 2,
-          "p": 0.067
-        },
-        {
-          "home": 3,
-          "away": 2,
-          "p": 0.0634
-        },
-        {
-          "home": 4,
-          "away": 3,
-          "p": 0.056
-        },
-        {
-          "home": 2,
-          "away": 3,
-          "p": 0.0468
-        }
-      ],
-      "matrix": [
-        [
-          0.0,
-          0.0045,
-          0.0036,
-          0.0089,
-          0.0028,
-          0.0014,
-          0.0006,
-          0.0001
-        ],
-        [
-          0.005,
-          0.0,
-          0.0234,
-          0.0131,
-          0.0242,
-          0.0043,
-          0.0009,
-          0.0004
-        ],
-        [
-          0.0073,
-          0.0337,
-          0.0,
-          0.0468,
-          0.0183,
-          0.0225,
-          0.0031,
-          0.0017
-        ],
-        [
-          0.026,
-          0.0273,
-          0.0634,
-          0.0,
-          0.0401,
-          0.014,
-          0.0128,
-          0.0017
-        ],
-        [
-          0.0187,
-          0.0694,
-          0.0344,
-          0.056,
-          0.0,
-          0.0208,
-          0.0067,
-          0.0043
-        ],
-        [
-          0.0141,
-          0.0302,
-          0.067,
-          0.0228,
-          0.0298,
-          0.0,
-          0.0075,
-          0.0024
-        ],
-        [
-          0.0089,
-          0.0182,
-          0.0216,
-          0.0387,
-          0.0103,
-          0.0091,
-          0.0,
-          0.002
-        ],
-        [
-          0.009,
-          0.0171,
-          0.0215,
-          0.0154,
-          0.0181,
-          0.0087,
-          0.004,
-          0.0014
-        ]
-      ],
-      "total": {
-        "mean": 6.55,
-        "over": {
-          "5.5": 0.6062,
-          "6.5": 0.5094
-        }
-      },
-      "spread": {
-        "home_-1.5": 0.5067,
-        "away_+1.5": 0.4933,
-        "away_-1.5": 0.1485,
-        "home_+1.5": 0.8515
-      }
-    },
-    "periods": [
-      {
-        "n": 1,
-        "xg_home": 1.26,
-        "xg_away": 0.72,
-        "p_home_wins_period": 0.4813,
-        "p_away_wins_period": 0.2207,
-        "p_draw": 0.298
-      },
-      {
-        "n": 2,
-        "xg_home": 1.34,
-        "xg_away": 0.87,
-        "p_home_wins_period": 0.468,
-        "p_away_wins_period": 0.2478,
-        "p_draw": 0.2842
-      },
-      {
-        "n": 3,
-        "xg_home": 1.16,
-        "xg_away": 0.76,
-        "p_home_wins_period": 0.4303,
-        "p_away_wins_period": 0.2391,
-        "p_draw": 0.3306
-      }
-    ],
-    "factors": [
-      {
-        "key": "base",
-        "label": "Joukkuevahvuus",
-        "home": 3.5610811443220634,
-        "away": 2.3660633427163607,
-        "unit": "goals"
-      },
-      {
-        "key": "home_ice",
-        "label": "Kotietu",
-        "home": 1.056788945820485,
-        "away": 1.0,
-        "unit": "mult"
-      },
-      {
-        "key": "rest",
-        "label": "Lepo / back-to-back",
-        "home": 1.0,
-        "away": 1.0,
-        "unit": "mult"
-      },
-      {
-        "key": "goalie",
-        "label": "Maalivahti",
-        "home": 0.9985895270992688,
-        "away": 0.9946996875991083,
-        "unit": "mult"
-      }
-    ],
-    "goalies": {
-      "home": {
-        "id": 8476945,
-        "name": "C. Hellebuyck",
-        "status": "projected",
-        "gsax_per60": 0.07,
-        "p_start": 0.7,
-        "mult": 0.9946996875991083
-      },
-      "away": {
-        "id": 8482137,
-        "name": "Y. Askarov",
-        "status": "projected",
-        "gsax_per60": 0.03,
-        "p_start": 0.7,
-        "mult": 0.9985895270992688
-      }
-    },
-    "odds": {
-      "fetched_at": "2026-12-01T10:09:10Z",
-      "markets": [
-        {
-          "key": "h2h",
-          "line": null,
-          "ref": "pinnacle",
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": 0.7066,
-              "p_market": 0.6991,
-              "best": {
-                "book": "pinnacle",
-                "price": 1.39
-              },
-              "veikkaus": {
-                "price": 1.35,
-                "ev": -0.0461,
-                "value": false,
-                "stake": null
-              },
-              "edge": 0.0075,
-              "ev": -0.0178,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": 0.2934,
-              "p_market": 0.3009,
-              "best": {
-                "book": "pinnacle",
-                "price": 3.23
-              },
-              "veikkaus": {
-                "price": 3.15,
-                "ev": -0.0758,
-                "value": false,
-                "stake": null
-              },
-              "edge": -0.0075,
-              "ev": -0.0523,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "veikkaus_fi",
-              "prices": [
-                1.35,
-                3.15
-              ],
-              "vig": 0.0582,
-              "valid": true
-            },
-            {
-              "book": "pinnacle",
-              "prices": [
-                1.39,
-                3.23
-              ],
-              "vig": 0.029,
-              "valid": true
-            },
-            {
-              "book": "betsson",
-              "prices": [
-                1.37,
-                3.1
-              ],
-              "vig": 0.0525,
-              "valid": true
-            },
-            {
-              "book": "nordicbet",
-              "prices": [
-                1.37,
-                3.1
-              ],
-              "vig": 0.0525,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "1x2",
-          "line": null,
-          "ref": "median",
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": 0.5877,
-              "p_market": 0.5983,
-              "best": {
-                "book": "marathonbet",
-                "price": 1.67
-              },
-              "veikkaus": null,
-              "edge": -0.0106,
-              "ev": -0.0185,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "draw",
-              "p_model": 0.2149,
-              "p_market": 0.1864,
-              "best": {
-                "book": "unibet_fi",
-                "price": 5.2
-              },
-              "veikkaus": null,
-              "edge": 0.0285,
-              "ev": 0.1175,
-              "value": true,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": 0.1974,
-              "p_market": 0.2154,
-              "best": {
-                "book": "unibet_fi",
-                "price": 4.5
-              },
-              "veikkaus": null,
-              "edge": -0.018,
-              "ev": -0.1117,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "unibet_fi",
-              "prices": [
-                1.62,
-                5.2,
-                4.5
-              ],
-              "vig": 0.0318,
-              "valid": true
-            },
-            {
-              "book": "leovegas_fi",
-              "prices": [
-                1.62,
-                5.2,
-                4.5
-              ],
-              "vig": 0.0318,
-              "valid": true
-            },
-            {
-              "book": "coolbet",
-              "prices": [
-                1.65,
-                4.8,
-                4.3
-              ],
-              "vig": 0.047,
-              "valid": true
-            },
-            {
-              "book": "unibet_se",
-              "prices": [
-                1.62,
-                5.2,
-                4.5
-              ],
-              "vig": 0.0318,
-              "valid": true
-            },
-            {
-              "book": "marathonbet",
-              "prices": [
-                1.67,
-                4.75,
-                4.25
-              ],
-              "vig": 0.0446,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "totals",
-          "line": 6.5,
-          "ref": "pinnacle",
-          "outcomes": [
-            {
-              "key": "over",
-              "p_model": 0.5094,
-              "p_market": 0.5013,
-              "best": {
-                "book": "leovegas_fi",
-                "price": 2.15
-              },
-              "veikkaus": null,
-              "edge": 0.0081,
-              "ev": 0.0953,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "under",
-              "p_model": 0.4906,
-              "p_market": 0.4987,
-              "best": {
-                "book": "pinnacle",
-                "price": 1.94
-              },
-              "veikkaus": null,
-              "edge": -0.0081,
-              "ev": -0.0483,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "leovegas_fi",
-              "prices": [
-                2.15,
-                1.7
-              ],
-              "vig": 0.0534,
-              "valid": true
-            },
-            {
-              "book": "pinnacle",
-              "prices": [
-                1.93,
-                1.94
-              ],
-              "vig": 0.0336,
-              "valid": true
-            },
-            {
-              "book": "coolbet",
-              "prices": [
-                2.15,
-                1.71
-              ],
-              "vig": 0.0499,
-              "valid": true
-            },
-            {
-              "book": "marathonbet",
-              "prices": [
-                2.1,
-                1.73
-              ],
-              "vig": 0.0542,
-              "valid": true
-            }
-          ]
-        },
-        {
-          "key": "spreads",
-          "line": -1.5,
-          "ref": "pinnacle",
-          "outcomes": [
-            {
-              "key": "home",
-              "p_model": 0.5067,
-              "p_market": 0.4833,
-              "best": {
-                "book": "coolbet",
-                "price": 2.03
-              },
-              "veikkaus": null,
-              "edge": 0.0234,
-              "ev": 0.0286,
-              "value": false,
-              "flag": null
-            },
-            {
-              "key": "away",
-              "p_model": 0.4933,
-              "p_market": 0.5167,
-              "best": {
-                "book": "pinnacle",
-                "price": 1.88
-              },
-              "veikkaus": null,
-              "edge": -0.0234,
-              "ev": -0.0726,
-              "value": false,
-              "flag": null
-            }
-          ],
-          "books": [
-            {
-              "book": "leovegas_fi",
-              "prices": [
-                1.93,
-                1.87
-              ],
-              "vig": 0.0529,
-              "valid": true
-            },
-            {
-              "book": "pinnacle",
-              "prices": [
-                2.01,
-                1.88
-              ],
-              "vig": 0.0294,
-              "valid": true
-            },
-            {
-              "book": "betsson",
-              "prices": [
-                1.98,
-                1.82
-              ],
-              "vig": 0.0545,
-              "valid": true
-            },
-            {
-              "book": "coolbet",
-              "prices": [
-                2.03,
-                1.83
-              ],
-              "vig": 0.0391,
-              "valid": true
-            },
-            {
-              "book": "nordicbet",
-              "prices": [
-                1.98,
-                1.82
-              ],
-              "vig": 0.0545,
-              "valid": true
-            },
-            {
-              "book": "unibet_se",
-              "prices": [
-                1.93,
-                1.87
-              ],
-              "vig": 0.0529,
-              "valid": true
-            },
-            {
-              "book": "marathonbet",
-              "prices": [
-                1.94,
-                1.87
-              ],
-              "vig": 0.0502,
-              "valid": true
-            }
-          ]
-        }
-      ],
-      "picks": [
-        {
-          "market": "1x2",
-          "line": null,
-          "outcome": "draw",
-          "book": "unibet_fi",
-          "price": 5.2,
-          "p_model": 0.2149,
-          "p_market": 0.1864,
-          "edge": 0.0285,
-          "ev": 0.1175,
-          "flag": null,
-          "stake": 0.0026,
-          "veikkaus": null
-        }
-      ]
-    },
-    "lineup_changes": [
-      {
-        "team": "NJD",
-        "player": "Anthony Mantha",
-        "player_id": 8477511,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-17",
-        "impact_attack": -0.023,
-        "impact_defense": 0.006
-      },
-      {
-        "team": "NJD",
-        "player": "A. Silaev",
-        "player_id": 8484987,
-        "kind": "returning",
-        "source": "nhl",
-        "detail": "Palaa kokoonpanoon",
-        "since": "2026-11-28",
-        "impact_attack": 0.005,
-        "impact_defense": -0.019
-      },
-      {
-        "team": "NJD",
-        "player": "Brenden Dillon",
-        "player_id": 8475455,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Pelikielto",
-        "since": "2026-11-26",
-        "impact_attack": -0.005,
-        "impact_defense": 0.014
-      },
-      {
-        "team": "NJD",
-        "player": "S. Noesen",
-        "player_id": 8476474,
-        "kind": "returning",
-        "source": "nhl",
-        "detail": "Palaa kokoonpanoon",
-        "since": "2026-11-28",
-        "impact_attack": 0.014,
-        "impact_defense": -0.005
-      },
-      {
-        "team": "NJD",
-        "player": "D. Mercer",
-        "player_id": 8482110,
-        "kind": "traded_away",
-        "source": "nhl",
-        "detail": "Siirtynyt joukkueeseen WPG",
-        "since": "2026-10-25",
-        "impact_attack": -0.012,
-        "impact_defense": 0.004
-      },
-      {
-        "team": "NJD",
-        "player": "Johnathan Kovacevic",
-        "player_id": 8480192,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-17",
-        "impact_attack": -0.003,
-        "impact_defense": 0.011
-      },
-      {
-        "team": "SJS",
-        "player": "Kiefer Sherwood",
-        "player_id": 8480748,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-23",
-        "impact_attack": -0.027,
-        "impact_defense": 0.01
-      },
-      {
-        "team": "SJS",
-        "player": "L. Cagnoni",
-        "player_id": 8484152,
-        "kind": "returning",
-        "source": "nhl",
-        "detail": "Palaa kokoonpanoon",
-        "since": "2026-11-28",
-        "impact_attack": 0.014,
-        "impact_defense": -0.019
-      },
-      {
-        "team": "SJS",
-        "player": "Jacob Trouba",
-        "player_id": 8476885,
-        "kind": "doubtful",
-        "source": "espn",
-        "detail": "Päivittäin arvioitava",
-        "since": "2026-11-30",
-        "impact_attack": -0.01,
-        "impact_defense": 0.012
-      },
-      {
-        "team": "SJS",
-        "player": "E. Pohlkamp",
-        "player_id": 8484421,
-        "kind": "out",
-        "source": "päätelty",
-        "detail": "Puuttui kahdesta viime ottelusta",
-        "since": "2026-11-27",
-        "impact_attack": -0.009,
-        "impact_defense": 0.012
-      },
-      {
-        "team": "SJS",
-        "player": "Igor Chernyshov",
-        "player_id": 8484994,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-15",
-        "impact_attack": -0.01,
-        "impact_defense": 0.003
-      },
-      {
-        "team": "SJS",
-        "player": "Quentin Musty",
-        "player_id": null,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-15",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
-      },
-      {
-        "team": "SJS",
-        "player": "Kyle Keyser",
-        "player_id": null,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-09-28",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
-      }
-    ],
-    "insights": [
-      {
-        "id": "key_absence",
-        "team": "NJD",
-        "severity": 3,
-        "text": "New Jerseyn Anthony Mantha poissa: maaliodotus −2 %."
-      },
-      {
-        "id": "key_absence",
-        "team": "SJS",
-        "severity": 3,
-        "text": "San Josen Kiefer Sherwood poissa: maaliodotus −3 %."
-      },
-      {
-        "id": "streak",
-        "team": "NJD",
-        "severity": 2,
-        "text": "New Jersey on voittanut 4 peräkkäin."
-      },
-      {
-        "id": "period_matchup",
-        "team": "NJD",
-        "severity": 1,
-        "text": "San Josen heikoin erä (1.) on New Jerseyn vahvin."
-      },
-      {
-        "id": "period_weakness",
-        "team": "SJS",
-        "severity": 1,
-        "text": "1. erässä vastustajat luovat San Josen vastaan enemmän (xG-osuus 42 %)."
-      },
-      {
-        "id": "form_vs_season",
-        "team": "SJS",
-        "severity": 1,
-        "text": "San Josen peli on parantunut: xG-osuus viime 10 ottelussa 48 % (kausi 43 %)."
-      }
-    ],
-    "players": {
-      "lineup": "projected",
-      "home": {
-        "team": "NJD",
-        "dressed": 18,
-        "goals_mean": 3.939,
-        "exp_goals": 3.801,
-        "exp_points": 10.248,
-        "unassigned": 0.035,
-        "top": [
-          {
-            "id": 8481559,
-            "name": "J. Hughes",
-            "team": "NJD",
-            "pos": "C",
-            "toi_proj": 20.4,
-            "p_points": [
-              0.7372,
-              0.387,
-              0.1498
-            ],
-            "p_goals": [
-              0.3835,
-              0.0846,
-              0.0126
-            ],
-            "exp_goals": 0.482,
-            "exp_points": 1.331,
-            "odds": null
-          },
-          {
-            "id": 8479407,
-            "name": "J. Bratt",
-            "team": "NJD",
-            "pos": "L",
-            "toi_proj": 16.9,
-            "p_points": [
-              0.5711,
-              0.2075,
-              0.0528
-            ],
-            "p_goals": [
-              0.2059,
-              0.0226,
-              0.0016
-            ],
-            "exp_goals": 0.23,
-            "exp_points": 0.843,
-            "odds": null
-          },
-          {
-            "id": 8477015,
-            "name": "C. Brown",
-            "team": "NJD",
-            "pos": "R",
-            "toi_proj": 17.8,
-            "p_points": [
-              0.5558,
-              0.1947,
-              0.0477
-            ],
-            "p_goals": [
-              0.3102,
-              0.0536,
-              0.0062
-            ],
-            "exp_goals": 0.371,
-            "exp_points": 0.808,
-            "odds": null
-          },
-          {
-            "id": 8480002,
-            "name": "N. Hischier",
-            "team": "NJD",
-            "pos": "C",
-            "toi_proj": 17.7,
-            "p_points": [
-              0.5237,
-              0.1697,
-              0.0382
-            ],
-            "p_goals": [
-              0.2843,
-              0.0445,
-              0.0046
-            ],
-            "exp_goals": 0.334,
-            "exp_points": 0.739,
-            "odds": null
-          },
-          {
-            "id": 8478414,
-            "name": "T. Meier",
-            "team": "NJD",
-            "pos": "R",
-            "toi_proj": 17.5,
-            "p_points": [
-              0.5068,
-              0.1574,
-              0.0338
-            ],
-            "p_goals": [
-              0.3231,
-              0.0584,
-              0.0071
-            ],
-            "exp_goals": 0.389,
-            "exp_points": 0.704,
-            "odds": null
-          },
-          {
-            "id": 8481721,
-            "name": "A. Gritsyuk",
-            "team": "NJD",
-            "pos": "R",
-            "toi_proj": 16.0,
-            "p_points": [
-              0.4993,
-              0.1522,
-              0.032
-            ],
-            "p_goals": [
-              0.2516,
-              0.0343,
-              0.0031
-            ],
-            "exp_goals": 0.289,
-            "exp_points": 0.689,
-            "odds": null
-          },
-          {
-            "id": 8482684,
-            "name": "L. Hughes",
-            "team": "NJD",
-            "pos": "D",
-            "toi_proj": 24.8,
-            "p_points": [
-              0.4762,
-              0.1367,
-              0.027
-            ],
-            "p_goals": [
-              0.2078,
-              0.023,
-              0.0017
-            ],
-            "exp_goals": 0.233,
-            "exp_points": 0.644,
-            "odds": null
-          },
-          {
-            "id": 8482146,
-            "name": "L. Evangelista",
-            "team": "NJD",
-            "pos": "R",
-            "toi_proj": 16.3,
-            "p_points": [
-              0.4583,
-              0.1255,
-              0.0235
-            ],
-            "p_goals": [
-              0.2236,
-              0.0268,
-              0.0021
-            ],
-            "exp_goals": 0.253,
-            "exp_points": 0.611,
-            "odds": null
-          },
-          {
-            "id": 8476462,
-            "name": "D. Hamilton",
-            "team": "NJD",
-            "pos": "D",
-            "toi_proj": 20.9,
-            "p_points": [
-              0.4317,
-              0.1098,
-              0.019
-            ],
-            "p_goals": [
-              0.1153,
-              0.0068,
-              0.0003
-            ],
-            "exp_goals": 0.122,
-            "exp_points": 0.563,
-            "odds": null
-          },
-          {
-            "id": 8478542,
-            "name": "E. Rodrigues",
-            "team": "NJD",
-            "pos": "C",
-            "toi_proj": 15.7,
-            "p_points": [
-              0.4155,
-              0.1009,
-              0.0167
-            ],
-            "p_goals": [
-              0.2202,
-              0.026,
-              0.002
-            ],
-            "exp_goals": 0.248,
-            "exp_points": 0.535,
-            "odds": null
-          },
-          {
-            "id": 8480003,
-            "name": "J. Boqvist",
-            "team": "NJD",
-            "pos": "C",
-            "toi_proj": 10.5,
-            "p_points": [
-              0.3294,
-              0.0609,
-              0.0075
-            ],
-            "p_goals": [
-              0.1733,
-              0.0158,
-              0.0009
-            ],
-            "exp_goals": 0.19,
-            "exp_points": 0.399,
-            "odds": null
-          }
-        ]
-      },
-      "away": {
-        "team": "SJS",
-        "dressed": 18,
-        "goals_mean": 2.534,
-        "exp_goals": 2.446,
-        "exp_points": 6.593,
-        "unassigned": 0.035,
-        "top": [
-          {
-            "id": 8484801,
-            "name": "M. Celebrini",
-            "team": "SJS",
-            "pos": "C",
-            "toi_proj": 20.4,
-            "p_points": [
-              0.6068,
-              0.2467,
-              0.0737
-            ],
-            "p_goals": [
-              0.2879,
-              0.0473,
-              0.0053
-            ],
-            "exp_goals": 0.341,
-            "exp_points": 0.947,
-            "odds": null
-          },
-          {
-            "id": 8486103,
-            "name": "I. Stenberg",
-            "team": "SJS",
-            "pos": "L",
-            "toi_proj": 17.1,
-            "p_points": [
-              0.405,
-              0.0987,
-              0.0168
-            ],
-            "p_goals": [
-              0.2159,
-              0.0258,
-              0.0021
-            ],
-            "exp_goals": 0.244,
-            "exp_points": 0.523,
-            "odds": null
-          },
-          {
-            "id": 8484227,
-            "name": "W. Smith",
-            "team": "SJS",
-            "pos": "C",
-            "toi_proj": 15.2,
-            "p_points": [
-              0.3834,
-              0.0875,
-              0.0139
-            ],
-            "p_goals": [
-              0.1807,
-              0.0178,
-              0.0012
-            ],
-            "exp_goals": 0.2,
-            "exp_points": 0.487,
-            "odds": null
-          },
-          {
-            "id": 8475200,
-            "name": "D. Orlov",
-            "team": "SJS",
-            "pos": "D",
-            "toi_proj": 19.0,
-            "p_points": [
-              0.3826,
-              0.0872,
-              0.0138
-            ],
-            "p_goals": [
-              0.0655,
-              0.0022,
-              0.0001
-            ],
-            "exp_goals": 0.068,
-            "exp_points": 0.485,
-            "odds": null
-          },
-          {
-            "id": 8485402,
-            "name": "M. Misa",
-            "team": "SJS",
-            "pos": "C",
-            "toi_proj": 14.3,
-            "p_points": [
-              0.3557,
-              0.0744,
-              0.0108
-            ],
-            "p_goals": [
-              0.156,
-              0.0132,
-              0.0007
-            ],
-            "exp_goals": 0.17,
-            "exp_points": 0.442,
-            "odds": null
-          },
-          {
-            "id": 8478975,
-            "name": "M. Marchment",
-            "team": "SJS",
-            "pos": "L",
-            "toi_proj": 14.5,
-            "p_points": [
-              0.3485,
-              0.0712,
-              0.0101
-            ],
-            "p_goals": [
-              0.1613,
-              0.0141,
-              0.0008
-            ],
-            "exp_goals": 0.176,
-            "exp_points": 0.431,
-            "odds": null
-          },
-          {
-            "id": 8475726,
-            "name": "T. Toffoli",
-            "team": "SJS",
-            "pos": "C",
-            "toi_proj": 12.8,
-            "p_points": [
-              0.3465,
-              0.0703,
-              0.0099
-            ],
-            "p_goals": [
-              0.154,
-              0.0128,
-              0.0007
-            ],
-            "exp_goals": 0.168,
-            "exp_points": 0.428,
-            "odds": null
-          },
-          {
-            "id": 8477505,
-            "name": "A. Wennberg",
-            "team": "SJS",
-            "pos": "C",
-            "toi_proj": 18.2,
-            "p_points": [
-              0.3445,
-              0.0694,
-              0.0097
-            ],
-            "p_goals": [
-              0.1487,
-              0.0119,
-              0.0006
-            ],
-            "exp_goals": 0.161,
-            "exp_points": 0.425,
-            "odds": null
-          },
-          {
-            "id": 8478874,
-            "name": "A. Gaudette",
-            "team": "SJS",
-            "pos": "R",
-            "toi_proj": 14.6,
-            "p_points": [
-              0.3337,
-              0.0648,
-              0.0087
-            ],
-            "p_goals": [
-              0.1822,
-              0.0181,
-              0.0012
-            ],
-            "exp_goals": 0.202,
-            "exp_points": 0.408,
-            "odds": null
-          },
-          {
-            "id": 8484911,
-            "name": "C. Graf",
-            "team": "SJS",
-            "pos": "R",
-            "toi_proj": 16.1,
-            "p_points": [
-              0.3019,
-              0.0523,
-              0.0062
-            ],
-            "p_goals": [
-              0.1396,
-              0.0105,
-              0.0005
-            ],
-            "exp_goals": 0.151,
-            "exp_points": 0.361,
-            "odds": null
-          },
-          {
-            "id": 8482859,
-            "name": "Z. Ostapchuk",
-            "team": "SJS",
-            "pos": "C",
-            "toi_proj": 11.5,
-            "p_points": [
-              0.1859,
-              0.0189,
-              0.0013
-            ],
-            "p_goals": [
-              0.1173,
-              0.0073,
-              0.0003
-            ],
-            "exp_goals": 0.125,
-            "exp_points": 0.206,
-            "odds": null
-          }
-        ]
-      }
-    },
-    "form": {
-      "home": {
-        "seq": [
-          "V",
-          "V",
-          "V",
-          "V",
-          "H",
-          "H",
-          "V",
-          "V",
-          "H",
-          "V"
-        ],
-        "last10": "7-3-0",
-        "streak": "V4",
-        "gf": 38,
-        "ga": 30,
-        "xgf_pct": 0.544
-      },
-      "away": {
-        "seq": [
-          "H",
-          "V",
-          "H",
-          "H",
-          "V",
-          "H",
-          "V",
-          "V",
-          "J",
-          "V"
-        ],
-        "last10": "5-4-1",
-        "streak": "H1",
-        "gf": 28,
-        "ga": 38,
-        "xgf_pct": 0.484
-      }
-    },
-    "season_compare": {
-      "home": {
-        "now": {
-          "gp": 27,
-          "pts_pct": 0.704,
-          "gf_pg": 3.67,
-          "ga_pg": 3.0,
-          "xgf_pct": 0.565,
-          "pp": 0.174,
-          "pk": 0.704
-        },
-        "last": {
-          "gp": 82,
-          "pts_pct": 0.53,
-          "gf_pg": 2.76,
-          "ga_pg": 3.09,
-          "xgf_pct": 0.51,
-          "pp": 0.218,
-          "pk": 0.802
-        }
-      },
-      "away": {
-        "now": {
-          "gp": 29,
-          "pts_pct": 0.448,
-          "gf_pg": 2.59,
-          "ga_pg": 3.66,
-          "xgf_pct": 0.434,
-          "pp": 0.159,
-          "pk": 0.766
-        },
-        "last": {
-          "gp": 82,
-          "pts_pct": 0.524,
-          "gf_pg": 3.04,
-          "ga_pg": 3.54,
-          "xgf_pct": 0.472,
-          "pp": 0.199,
-          "pk": 0.772
-        }
-      }
-    },
-    "h2h": {
-      "summary": "Tasan 1–1 viimeisissä 2 kohtaamisessa",
-      "games": [
-        {
-          "date": "2025-10-30",
-          "home": "SJS",
-          "away": "NJD",
-          "score": "5-2",
-          "xg": "2.6-2.2"
-        },
-        {
-          "date": "2025-10-24",
-          "home": "NJD",
-          "away": "SJS",
-          "score": "3-1",
-          "xg": "3.5-2.2"
-        }
-      ]
-    }
-  },
-  {
     "id": 2026020440,
     "start_utc": "2026-12-02T01:00:00Z",
     "nhl_date": "2026-12-01",
-    "state": "upcoming",
+    "state": "started",
     "home": {
       "id": 6,
       "abbr": "BOS",
@@ -6996,7 +1416,7 @@
     "id": 2026020441,
     "start_utc": "2026-12-02T01:00:00Z",
     "nhl_date": "2026-12-01",
-    "state": "upcoming",
+    "state": "started",
     "home": {
       "id": 22,
       "abbr": "EDM",
@@ -8477,7 +2897,7 @@
     "id": 2026020442,
     "start_utc": "2026-12-02T02:40:00Z",
     "nhl_date": "2026-12-01",
-    "state": "upcoming",
+    "state": "started",
     "home": {
       "id": 55,
       "abbr": "SEA",
@@ -9965,7 +4385,7 @@
     "id": 2026020443,
     "start_utc": "2026-12-02T03:00:00Z",
     "nhl_date": "2026-12-01",
-    "state": "upcoming",
+    "state": "started",
     "home": {
       "id": 24,
       "abbr": "ANA",
@@ -11423,7 +5843,7 @@
     "id": 2026020444,
     "start_utc": "2026-12-02T03:00:00Z",
     "nhl_date": "2026-12-01",
-    "state": "upcoming",
+    "state": "started",
     "home": {
       "id": 26,
       "abbr": "LAK",
@@ -12878,18 +7298,18 @@
       "most_likely": {
         "home": 2,
         "away": 3,
-        "p": 0.07
+        "p": 0.0699
       },
       "top": [
         {
           "home": 2,
           "away": 3,
-          "p": 0.07
+          "p": 0.0699
         },
         {
           "home": 3,
           "away": 2,
-          "p": 0.0661
+          "p": 0.066
         },
         {
           "home": 1,
@@ -12910,8 +7330,8 @@
       "matrix": [
         [
           0.0,
-          0.0096,
-          0.0101,
+          0.0095,
+          0.0103,
           0.0242,
           0.01,
           0.0062,
@@ -12921,8 +7341,8 @@
         [
           0.0072,
           0.0,
-          0.0382,
-          0.0289,
+          0.0381,
+          0.029,
           0.0594,
           0.0166,
           0.0074,
@@ -12930,18 +7350,18 @@
         ],
         [
           0.0091,
-          0.0378,
+          0.0376,
           0.0,
-          0.07,
-          0.033,
+          0.0699,
+          0.0331,
           0.045,
           0.0106,
           0.0084
         ],
         [
           0.0208,
-          0.0281,
-          0.0661,
+          0.0283,
+          0.066,
           0.0,
           0.0543,
           0.0208,
@@ -12951,7 +7371,7 @@
         [
           0.0068,
           0.0401,
-          0.0283,
+          0.0284,
           0.0537,
           0.0,
           0.0254,
@@ -12974,7 +7394,7 @@
           0.0059,
           0.0182,
           0.0055,
-          0.0074,
+          0.0073,
           0.0,
           0.0015
         ],
@@ -12984,7 +7404,7 @@
           0.0025,
           0.0039,
           0.0065,
-          0.0037,
+          0.0038,
           0.0018,
           0.0005
         ]
@@ -12992,15 +7412,15 @@
       "total": {
         "mean": 6.05,
         "over": {
-          "5.5": 0.5235,
+          "5.5": 0.5237,
           "6.5": 0.431
         }
       },
       "spread": {
-        "home_-1.5": 0.2557,
-        "away_+1.5": 0.7443,
-        "away_-1.5": 0.3435,
-        "home_+1.5": 0.6565
+        "home_-1.5": 0.2561,
+        "away_+1.5": 0.7439,
+        "away_-1.5": 0.3439,
+        "home_+1.5": 0.6561
       }
     },
     "periods": [
@@ -13103,17 +7523,6 @@
       },
       {
         "team": "MTL",
-        "player": "Zack Bolduc",
-        "player_id": 8482737,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-11-30",
-        "impact_attack": -0.035,
-        "impact_defense": 0.011
-      },
-      {
-        "team": "MTL",
         "player": "Josh Anderson",
         "player_id": 8476981,
         "kind": "out",
@@ -13122,17 +7531,6 @@
         "since": "2026-11-15",
         "impact_attack": -0.032,
         "impact_defense": 0.007
-      },
-      {
-        "team": "MTL",
-        "player": "Kaiden Guhle",
-        "player_id": 8482087,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-12-01",
-        "impact_attack": -0.015,
-        "impact_defense": 0.029
       },
       {
         "team": "MTL",
@@ -13147,17 +7545,6 @@
       },
       {
         "team": "MTL",
-        "player": "Chris Kreider",
-        "player_id": 8475184,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-15",
-        "impact_attack": -0.021,
-        "impact_defense": 0.007
-      },
-      {
-        "team": "MTL",
         "player": "D. Reinbacher",
         "player_id": 8484220,
         "kind": "returning",
@@ -13168,15 +7555,59 @@
         "impact_defense": -0.018
       },
       {
-        "team": "TBL",
-        "player": "Nikita Kucherov",
-        "player_id": 8476453,
+        "team": "MTL",
+        "player": "Zack Bolduc",
+        "player_id": 8482737,
         "kind": "doubtful",
         "source": "espn",
         "detail": "Päivittäin arvioitava",
-        "since": "2026-11-29",
-        "impact_attack": -0.042,
-        "impact_defense": 0.009
+        "since": "2026-12-01",
+        "impact_attack": -0.016,
+        "impact_defense": 0.005
+      },
+      {
+        "team": "MTL",
+        "player": "Mike Matheson",
+        "player_id": 8476875,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-11-24",
+        "impact_attack": -0.013,
+        "impact_defense": 0.01
+      },
+      {
+        "team": "MTL",
+        "player": "Kaiden Guhle",
+        "player_id": 8482087,
+        "kind": "doubtful",
+        "source": "espn",
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-01",
+        "impact_attack": -0.006,
+        "impact_defense": 0.011
+      },
+      {
+        "team": "TBL",
+        "player": "Brandon Hagel",
+        "player_id": 8479542,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Poissa",
+        "since": "2026-12-01",
+        "impact_attack": -0.085,
+        "impact_defense": 0.014
+      },
+      {
+        "team": "TBL",
+        "player": "Nikita Kucherov",
+        "player_id": 8476453,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Poissa",
+        "since": "2026-12-01",
+        "impact_attack": -0.083,
+        "impact_defense": 0.017
       },
       {
         "team": "TBL",
@@ -13191,14 +7622,25 @@
       },
       {
         "team": "TBL",
-        "player": "Brandon Hagel",
-        "player_id": 8479542,
-        "kind": "doubtful",
+        "player": "Erik Cernak",
+        "player_id": 8478416,
+        "kind": "out",
         "source": "espn",
-        "detail": "Päivittäin arvioitava",
-        "since": "2026-11-29",
-        "impact_attack": -0.032,
-        "impact_defense": 0.005
+        "detail": "Poissa",
+        "since": "2026-12-01",
+        "impact_attack": -0.016,
+        "impact_defense": 0.022
+      },
+      {
+        "team": "TBL",
+        "player": "Victor Hedman",
+        "player_id": 8475167,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Poissa",
+        "since": "2026-12-01",
+        "impact_attack": -0.014,
+        "impact_defense": 0.022
       },
       {
         "team": "TBL",
@@ -13232,28 +7674,6 @@
         "since": "2026-11-28",
         "impact_attack": 0.009,
         "impact_defense": -0.012
-      },
-      {
-        "team": "TBL",
-        "player": "Victor Hedman",
-        "player_id": 8475167,
-        "kind": "doubtful",
-        "source": "espn",
-        "detail": "Päivittäin arvioitava",
-        "since": "2026-11-29",
-        "impact_attack": -0.006,
-        "impact_defense": 0.009
-      },
-      {
-        "team": "TBL",
-        "player": "Erik Cernak",
-        "player_id": 8478416,
-        "kind": "doubtful",
-        "source": "espn",
-        "detail": "Päivittäin arvioitava",
-        "since": "2026-11-29",
-        "impact_attack": -0.005,
-        "impact_defense": 0.007
       }
     ],
     "insights": [
@@ -13261,13 +7681,13 @@
         "id": "key_absence",
         "team": "MTL",
         "severity": 3,
-        "text": "Montréalin Zack Bolduc poissa: maaliodotus −4 %."
+        "text": "Montréalin Josh Anderson poissa: maaliodotus −3 %."
       },
       {
         "id": "key_absence",
         "team": "TBL",
         "severity": 3,
-        "text": "Tampa Bayn Nikita Kucherov epävarma: maaliodotus −4 %."
+        "text": "Tampa Bayn Brandon Hagel poissa: maaliodotus −8 %."
       },
       {
         "id": "return_or_trade",
@@ -13299,9 +7719,9 @@
       "home": {
         "team": "MTL",
         "dressed": 18,
-        "goals_mean": 2.819,
-        "exp_goals": 2.72,
-        "exp_points": 7.334,
+        "goals_mean": 2.82,
+        "exp_goals": 2.721,
+        "exp_points": 7.335,
         "unassigned": 0.035,
         "top": [
           {
@@ -13316,7 +7736,7 @@
               0.0415
             ],
             "p_goals": [
-              0.2675,
+              0.2676,
               0.0397,
               0.0039
             ],
@@ -13331,7 +7751,7 @@
             "pos": "D",
             "toi_proj": 26.3,
             "p_points": [
-              0.5127,
+              0.5128,
               0.1642,
               0.0367
             ],
@@ -13341,7 +7761,7 @@
               0.0004
             ],
             "exp_goals": 0.14,
-            "exp_points": 0.72,
+            "exp_points": 0.721,
             "odds": null
           },
           {
@@ -13352,7 +7772,7 @@
             "toi_proj": 18.4,
             "p_points": [
               0.4814,
-              0.1422,
+              0.1423,
               0.0291
             ],
             "p_goals": [
@@ -13392,11 +7812,11 @@
             "toi_proj": 18.4,
             "p_points": [
               0.4473,
-              0.1206,
+              0.1207,
               0.0224
             ],
             "p_goals": [
-              0.1885,
+              0.1886,
               0.0191,
               0.0013
             ],
@@ -13431,8 +7851,8 @@
             "pos": "C",
             "toi_proj": 17.5,
             "p_points": [
-              0.368,
-              0.0785,
+              0.3681,
+              0.0786,
               0.0114
             ],
             "p_goals": [
@@ -13451,7 +7871,7 @@
             "pos": "C",
             "toi_proj": 16.5,
             "p_points": [
-              0.3263,
+              0.3264,
               0.0606,
               0.0076
             ],
@@ -13472,7 +7892,7 @@
             "toi_proj": 22.0,
             "p_points": [
               0.2996,
-              0.0504,
+              0.0505,
               0.0057
             ],
             "p_goals": [
@@ -13500,7 +7920,7 @@
               0.01,
               0.0005
             ],
-            "exp_goals": 0.148,
+            "exp_goals": 0.149,
             "exp_points": 0.341,
             "odds": null
           },
@@ -13511,7 +7931,7 @@
             "pos": "L",
             "toi_proj": 14.3,
             "p_points": [
-              0.2657,
+              0.2658,
               0.0391,
               0.0038
             ],
@@ -13528,32 +7948,12 @@
       },
       "away": {
         "team": "TBL",
-        "dressed": 18,
+        "dressed": 17,
         "goals_mean": 3.144,
         "exp_goals": 3.034,
-        "exp_points": 8.178,
+        "exp_points": 8.179,
         "unassigned": 0.035,
         "top": [
-          {
-            "id": 8476453,
-            "name": "N. Kucherov",
-            "team": "TBL",
-            "pos": "R",
-            "toi_proj": 18.7,
-            "p_points": [
-              0.6472,
-              0.2845,
-              0.0904
-            ],
-            "p_goals": [
-              0.2854,
-              0.0455,
-              0.0049
-            ],
-            "exp_goals": 0.336,
-            "exp_points": 1.048,
-            "odds": null
-          },
           {
             "id": 8477404,
             "name": "J. Guentzel",
@@ -13561,17 +7961,17 @@
             "pos": "C",
             "toi_proj": 20.5,
             "p_points": [
-              0.6349,
-              0.2716,
-              0.0836
+              0.6845,
+              0.3266,
+              0.114
             ],
             "p_goals": [
-              0.3533,
-              0.072,
-              0.0099
+              0.3875,
+              0.088,
+              0.0136
             ],
-            "exp_goals": 0.436,
-            "exp_points": 1.013,
+            "exp_goals": 0.491,
+            "exp_points": 1.162,
             "odds": null
           },
           {
@@ -13581,17 +7981,17 @@
             "pos": "C",
             "toi_proj": 18.3,
             "p_points": [
-              0.5448,
-              0.1891,
-              0.0461
+              0.5942,
+              0.2317,
+              0.0643
             ],
             "p_goals": [
-              0.247,
-              0.0335,
-              0.003
+              0.2731,
+              0.0415,
+              0.0042
             ],
-            "exp_goals": 0.284,
-            "exp_points": 0.79,
+            "exp_goals": 0.319,
+            "exp_points": 0.906,
             "odds": null
           },
           {
@@ -13601,17 +8001,17 @@
             "pos": "D",
             "toi_proj": 21.0,
             "p_points": [
-              0.5046,
-              0.1585,
-              0.0347
+              0.5529,
+              0.1957,
+              0.0487
             ],
             "p_goals": [
-              0.1699,
-              0.0154,
-              0.0009
+              0.189,
+              0.0192,
+              0.0013
             ],
-            "exp_goals": 0.186,
-            "exp_points": 0.704,
+            "exp_goals": 0.209,
+            "exp_points": 0.808,
             "odds": null
           },
           {
@@ -13621,17 +8021,17 @@
             "pos": "C",
             "toi_proj": 18.5,
             "p_points": [
-              0.4958,
-              0.1524,
-              0.0325
+              0.5439,
+              0.1884,
+              0.0458
             ],
             "p_goals": [
-              0.2588,
-              0.037,
-              0.0035
+              0.2859,
+              0.0457,
+              0.0049
             ],
-            "exp_goals": 0.3,
-            "exp_points": 0.687,
+            "exp_goals": 0.337,
+            "exp_points": 0.788,
             "odds": null
           },
           {
@@ -13641,17 +8041,17 @@
             "pos": "D",
             "toi_proj": 17.1,
             "p_points": [
-              0.3483,
-              0.0698,
-              0.0094
+              0.388,
+              0.0883,
+              0.0137
             ],
             "p_goals": [
-              0.0994,
-              0.0051,
+              0.1111,
+              0.0064,
               0.0002
             ],
-            "exp_goals": 0.105,
-            "exp_points": 0.429,
+            "exp_goals": 0.118,
+            "exp_points": 0.492,
             "odds": null
           },
           {
@@ -13661,17 +8061,17 @@
             "pos": "R",
             "toi_proj": 13.5,
             "p_points": [
-              0.3265,
-              0.0607,
-              0.0076
+              0.3644,
+              0.077,
+              0.011
             ],
             "p_goals": [
-              0.1835,
-              0.018,
-              0.0012
+              0.2039,
+              0.0225,
+              0.0016
             ],
-            "exp_goals": 0.203,
-            "exp_points": 0.396,
+            "exp_goals": 0.228,
+            "exp_points": 0.454,
             "odds": null
           },
           {
@@ -13681,17 +8081,17 @@
             "pos": "R",
             "toi_proj": 15.3,
             "p_points": [
-              0.3101,
-              0.0544,
-              0.0064
+              0.3468,
+              0.0691,
+              0.0093
             ],
             "p_goals": [
-              0.1802,
-              0.0174,
-              0.0011
+              0.2002,
+              0.0216,
+              0.0015
             ],
-            "exp_goals": 0.199,
-            "exp_points": 0.372,
+            "exp_goals": 0.223,
+            "exp_points": 0.426,
             "odds": null
           },
           {
@@ -13701,17 +8101,17 @@
             "pos": "C",
             "toi_proj": 13.6,
             "p_points": [
-              0.2887,
-              0.0467,
-              0.0051
+              0.3234,
+              0.0595,
+              0.0074
             ],
             "p_goals": [
-              0.1401,
-              0.0103,
-              0.0005
+              0.1562,
+              0.0129,
+              0.0007
             ],
-            "exp_goals": 0.151,
-            "exp_points": 0.341,
+            "exp_goals": 0.17,
+            "exp_points": 0.391,
             "odds": null
           },
           {
@@ -13721,17 +8121,37 @@
             "pos": "C",
             "toi_proj": 13.4,
             "p_points": [
-              0.2823,
-              0.0445,
-              0.0047
+              0.3165,
+              0.0568,
+              0.0068
             ],
             "p_goals": [
-              0.1319,
-              0.0091,
-              0.0004
+              0.1471,
+              0.0114,
+              0.0006
             ],
-            "exp_goals": 0.141,
-            "exp_points": 0.332,
+            "exp_goals": 0.159,
+            "exp_points": 0.381,
+            "odds": null
+          },
+          {
+            "id": 8474151,
+            "name": "R. McDonagh",
+            "team": "TBL",
+            "pos": "D",
+            "toi_proj": 19.6,
+            "p_points": [
+              0.2954,
+              0.049,
+              0.0054
+            ],
+            "p_goals": [
+              0.0874,
+              0.0039,
+              0.0001
+            ],
+            "exp_goals": 0.091,
+            "exp_points": 0.35,
             "odds": null
           },
           {
@@ -13741,17 +8161,37 @@
             "pos": "C",
             "toi_proj": 13.1,
             "p_points": [
-              0.2558,
-              0.0361,
-              0.0034
+              0.2874,
+              0.0462,
+              0.005
             ],
             "p_goals": [
-              0.1176,
-              0.0072,
-              0.0003
+              0.1313,
+              0.009,
+              0.0004
             ],
-            "exp_goals": 0.125,
-            "exp_points": 0.296,
+            "exp_goals": 0.141,
+            "exp_points": 0.339,
+            "odds": null
+          },
+          {
+            "id": 8477149,
+            "name": "S. Sabourin",
+            "team": "TBL",
+            "pos": "R",
+            "toi_proj": 9.9,
+            "p_points": [
+              0.2764,
+              0.0425,
+              0.0044
+            ],
+            "p_goals": [
+              0.1301,
+              0.0089,
+              0.0004
+            ],
+            "exp_goals": 0.139,
+            "exp_points": 0.324,
             "odds": null
           }
         ]
@@ -13936,13 +8376,13 @@
       "most_likely": {
         "home": 3,
         "away": 2,
-        "p": 0.06
+        "p": 0.0599
       },
       "top": [
         {
           "home": 3,
           "away": 2,
-          "p": 0.06
+          "p": 0.0599
         },
         {
           "home": 4,
@@ -13952,12 +8392,12 @@
         {
           "home": 2,
           "away": 3,
-          "p": 0.0584
+          "p": 0.0583
         },
         {
           "home": 3,
           "away": 4,
-          "p": 0.0553
+          "p": 0.0552
         },
         {
           "home": 4,
@@ -13988,28 +8428,28 @@
         ],
         [
           0.0054,
-          0.0306,
+          0.0305,
           0.0,
-          0.0584,
-          0.0283,
+          0.0583,
+          0.0284,
           0.0429,
           0.0078,
           0.0058
         ],
         [
           0.0192,
-          0.0231,
-          0.06,
+          0.0232,
+          0.0599,
           0.0,
-          0.0553,
-          0.0223,
+          0.0552,
+          0.0224,
           0.0252,
           0.0056
         ],
         [
           0.0086,
           0.0497,
-          0.0328,
+          0.0329,
           0.0595,
           0.0,
           0.0289,
@@ -14050,15 +8490,15 @@
       "total": {
         "mean": 6.54,
         "over": {
-          "5.5": 0.6088,
+          "5.5": 0.609,
           "6.5": 0.5155
         }
       },
       "spread": {
-        "home_-1.5": 0.3321,
-        "away_+1.5": 0.6679,
-        "away_-1.5": 0.2768,
-        "home_+1.5": 0.7232
+        "home_-1.5": 0.3322,
+        "away_+1.5": 0.6678,
+        "away_-1.5": 0.277,
+        "home_+1.5": 0.723
       }
     },
     "periods": [
@@ -14092,7 +8532,7 @@
         "key": "base",
         "label": "Joukkuevahvuus",
         "home": 2.9536682176428757,
-        "away": 2.912139949440945,
+        "away": 2.9121399494409452,
         "unit": "goals"
       },
       {
@@ -14144,7 +8584,7 @@
         "kind": "out",
         "source": "espn",
         "detail": "Loukkaantumislista",
-        "since": "2026-11-27",
+        "since": "2026-12-01",
         "impact_attack": -0.06,
         "impact_defense": 0.013
       },
@@ -14166,7 +8606,7 @@
         "kind": "out",
         "source": "espn",
         "detail": "Loukkaantumislista",
-        "since": "2026-11-24",
+        "since": "2026-12-01",
         "impact_attack": -0.01,
         "impact_defense": 0.025
       },
@@ -14191,28 +8631,6 @@
         "since": "2026-10-10",
         "impact_attack": -0.003,
         "impact_defense": 0.001
-      },
-      {
-        "team": "STL",
-        "player": "Torey Krug",
-        "player_id": null,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-10-13",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
-      },
-      {
-        "team": "STL",
-        "player": "Tyler Tucker",
-        "player_id": null,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-09-30",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
       },
       {
         "team": "PIT",
@@ -14326,7 +8744,7 @@
         "dressed": 18,
         "goals_mean": 3.33,
         "exp_goals": 3.214,
-        "exp_points": 8.664,
+        "exp_points": 8.665,
         "unassigned": 0.035,
         "top": [
           {
@@ -14376,7 +8794,7 @@
             "pos": "L",
             "toi_proj": 17.4,
             "p_points": [
-              0.5364,
+              0.5365,
               0.1807,
               0.0426
             ],
@@ -14416,7 +8834,7 @@
             "pos": "L",
             "toi_proj": 17.1,
             "p_points": [
-              0.4281,
+              0.4282,
               0.1086,
               0.0189
             ],
@@ -14442,7 +8860,7 @@
             ],
             "p_goals": [
               0.1199,
-              0.0074,
+              0.0075,
               0.0003
             ],
             "exp_goals": 0.128,
@@ -14496,12 +8914,12 @@
             "pos": "D",
             "toi_proj": 17.4,
             "p_points": [
-              0.3742,
-              0.0808,
+              0.3743,
+              0.0809,
               0.0118
             ],
             "p_goals": [
-              0.1039,
+              0.104,
               0.0056,
               0.0002
             ],
@@ -14545,7 +8963,7 @@
               0.0291,
               0.0024
             ],
-            "exp_goals": 0.263,
+            "exp_goals": 0.264,
             "exp_points": 0.46,
             "odds": null
           },
@@ -14574,7 +8992,7 @@
       "away": {
         "team": "PIT",
         "dressed": 18,
-        "goals_mean": 3.123,
+        "goals_mean": 3.124,
         "exp_goals": 3.014,
         "exp_points": 8.126,
         "unassigned": 0.035,
@@ -14588,7 +9006,7 @@
             "p_points": [
               0.5764,
               0.2154,
-              0.0574
+              0.0575
             ],
             "p_goals": [
               0.2735,
@@ -14666,12 +9084,12 @@
             "pos": "C",
             "toi_proj": 17.6,
             "p_points": [
-              0.4481,
+              0.4482,
               0.1214,
               0.0228
             ],
             "p_goals": [
-              0.2476,
+              0.2477,
               0.0338,
               0.0031
             ],
@@ -14686,7 +9104,7 @@
             "pos": "C",
             "toi_proj": 17.7,
             "p_points": [
-              0.4384,
+              0.4385,
               0.1156,
               0.0211
             ],
@@ -14746,7 +9164,7 @@
             "pos": "D",
             "toi_proj": 20.5,
             "p_points": [
-              0.3328,
+              0.3329,
               0.0634,
               0.0082
             ],
@@ -14987,7 +9405,7 @@
         {
           "home": 4,
           "away": 3,
-          "p": 0.0539
+          "p": 0.0537
         },
         {
           "home": 4,
@@ -15009,8 +9427,8 @@
         [
           0.0071,
           0.0,
-          0.0327,
-          0.0191,
+          0.0326,
+          0.0192,
           0.0337,
           0.0097,
           0.005,
@@ -15040,7 +9458,7 @@
           0.01,
           0.0531,
           0.035,
-          0.0539,
+          0.0537,
           0.0,
           0.029,
           0.0085,
@@ -15050,7 +9468,7 @@
           0.0069,
           0.0185,
           0.055,
-          0.025,
+          0.0252,
           0.0278,
           0.0,
           0.0101,
@@ -15085,10 +9503,10 @@
         }
       },
       "spread": {
-        "home_-1.5": 0.3755,
-        "away_+1.5": 0.6245,
-        "away_-1.5": 0.2402,
-        "home_+1.5": 0.7598
+        "home_-1.5": 0.3757,
+        "away_+1.5": 0.6243,
+        "away_-1.5": 0.2403,
+        "home_+1.5": 0.7597
       }
     },
     "periods": [
@@ -15169,17 +9587,6 @@
     "lineup_changes": [
       {
         "team": "UTA",
-        "player": "Logan Cooley",
-        "player_id": 8483431,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-11-30",
-        "impact_attack": -0.072,
-        "impact_defense": 0.013
-      },
-      {
-        "team": "UTA",
         "player": "Y. Borikov",
         "player_id": 8485594,
         "kind": "returning",
@@ -15213,14 +9620,14 @@
       },
       {
         "team": "UTA",
-        "player": "Daniil But",
-        "player_id": 8484388,
-        "kind": "out",
+        "player": "Logan Cooley",
+        "player_id": 8483431,
+        "kind": "doubtful",
         "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-11-30",
-        "impact_attack": -0.022,
-        "impact_defense": 0.007
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-01",
+        "impact_attack": -0.029,
+        "impact_defense": 0.005
       },
       {
         "team": "UTA",
@@ -15235,17 +9642,6 @@
       },
       {
         "team": "UTA",
-        "player": "Nate Schmidt",
-        "player_id": 8477220,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-11-12",
-        "impact_attack": -0.007,
-        "impact_defense": 0.016
-      },
-      {
-        "team": "UTA",
         "player": "G. Biber",
         "player_id": 8485010,
         "kind": "returning",
@@ -15256,15 +9652,26 @@
         "impact_defense": -0.016
       },
       {
-        "team": "WPG",
-        "player": "Dylan DeMelo",
-        "player_id": 8476331,
+        "team": "UTA",
+        "player": "Michael Carcone",
+        "player_id": 8479619,
         "kind": "out",
         "source": "espn",
         "detail": "Loukkaantumislista",
-        "since": "2026-11-19",
-        "impact_attack": -0.013,
-        "impact_defense": 0.02
+        "since": "2026-11-25",
+        "impact_attack": -0.014,
+        "impact_defense": 0.005
+      },
+      {
+        "team": "UTA",
+        "player": "Daniil But",
+        "player_id": 8484388,
+        "kind": "doubtful",
+        "source": "espn",
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-01",
+        "impact_attack": -0.008,
+        "impact_defense": 0.002
       },
       {
         "team": "WPG",
@@ -15287,17 +9694,6 @@
         "since": "2026-10-23",
         "impact_attack": -0.003,
         "impact_defense": 0.002
-      },
-      {
-        "team": "WPG",
-        "player": "Nick Bjugstad",
-        "player_id": null,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-10-23",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
       }
     ],
     "insights": [
@@ -15305,7 +9701,7 @@
         "id": "key_absence",
         "team": "UTA",
         "severity": 3,
-        "text": "Utahin Logan Cooley poissa: maaliodotus −7 %."
+        "text": "Utahin Mikhail Sergachev poissa: maaliodotus −5 %."
       },
       {
         "id": "return_or_trade",
@@ -15345,7 +9741,7 @@
             "p_points": [
               0.6869,
               0.3256,
-              0.1126
+              0.1127
             ],
             "p_goals": [
               0.266,
@@ -15364,7 +9760,7 @@
             "toi_proj": 18.5,
             "p_points": [
               0.5828,
-              0.2189,
+              0.219,
               0.0582
             ],
             "p_goals": [
@@ -15508,7 +9904,7 @@
               0.0102
             ],
             "p_goals": [
-              0.1044,
+              0.1045,
               0.0056,
               0.0002
             ],
@@ -15581,7 +9977,7 @@
       "away": {
         "team": "WPG",
         "dressed": 18,
-        "goals_mean": 2.953,
+        "goals_mean": 2.954,
         "exp_goals": 2.85,
         "exp_points": 7.684,
         "unassigned": 0.035,
@@ -15673,7 +10069,7 @@
             "pos": "D",
             "toi_proj": 24.2,
             "p_points": [
-              0.4465,
+              0.4466,
               0.1211,
               0.0231
             ],
@@ -15683,7 +10079,7 @@
               0.0003
             ],
             "exp_goals": 0.12,
-            "exp_points": 0.594,
+            "exp_points": 0.595,
             "odds": null
           },
           {
@@ -15742,7 +10138,7 @@
               0.0054,
               0.0002
             ],
-            "exp_goals": 0.107,
+            "exp_goals": 0.108,
             "exp_points": 0.373,
             "odds": null
           },
