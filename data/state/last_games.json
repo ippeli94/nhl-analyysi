@@ -190,21 +190,21 @@
         "key": "base",
         "label": "Joukkuevahvuus",
         "home": 3.1770155818069954,
-        "away": 2.5848961227685203,
+        "away": 2.5848961227685194,
         "unit": "goals"
       },
       {
         "key": "home_ice",
         "label": "Kotietu",
-        "home": 1.055388825765855,
+        "home": 1.0553888257658548,
         "away": 1.0,
         "unit": "mult"
       },
       {
         "key": "rest",
         "label": "Lepo / back-to-back",
-        "home": 0.9671488895523667,
-        "away": 0.9671488895523667,
+        "home": 0.9671488895523669,
+        "away": 0.9671488895523669,
         "unit": "mult"
       },
       {
@@ -692,7 +692,7 @@
         "kind": "out",
         "source": "espn",
         "detail": "Poissa",
-        "since": "2026-11-24",
+        "since": "2026-12-04",
         "impact_attack": -0.008,
         "impact_defense": 0.016
       },
@@ -706,6 +706,17 @@
         "since": "2026-12-03",
         "impact_attack": 0.014,
         "impact_defense": -0.004
+      },
+      {
+        "team": "NYI",
+        "player": "Alexander Romanov",
+        "player_id": 8481014,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-10-19",
+        "impact_attack": 0.0,
+        "impact_defense": 0.002
       },
       {
         "team": "SJS",
@@ -1557,22 +1568,22 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 3.1421005351307687,
-        "away": 2.3496947081601522,
+        "home": 3.142100535130768,
+        "away": 2.3496947081601505,
         "unit": "goals"
       },
       {
         "key": "home_ice",
         "label": "Kotietu",
-        "home": 1.055388825765855,
+        "home": 1.0553888257658548,
         "away": 1.0,
         "unit": "mult"
       },
       {
         "key": "rest",
         "label": "Lepo / back-to-back",
-        "home": 1.0251761369197987,
-        "away": 0.9433977779254809,
+        "home": 1.0251761369197991,
+        "away": 0.9433977779254807,
         "unit": "mult"
       },
       {
@@ -2078,6 +2089,39 @@
       ]
     },
     "lineup_changes": [
+      {
+        "team": "STL",
+        "player": "Dillon Dube",
+        "player_id": 8479346,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-10-10",
+        "impact_attack": -0.003,
+        "impact_defense": 0.001
+      },
+      {
+        "team": "STL",
+        "player": "Torey Krug",
+        "player_id": null,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-10-13",
+        "impact_attack": 0.0,
+        "impact_defense": 0.0
+      },
+      {
+        "team": "STL",
+        "player": "Tyler Tucker",
+        "player_id": null,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-09-30",
+        "impact_attack": 0.0,
+        "impact_defense": 0.0
+      },
       {
         "team": "CHI",
         "player": "Patrick Kane",
@@ -2950,22 +2994,22 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.4965424547582935,
-        "away": 3.546499710885131,
+        "home": 2.4965424547582913,
+        "away": 3.546499710885132,
         "unit": "goals"
       },
       {
         "key": "home_ice",
         "label": "Kotietu",
-        "home": 1.055388825765855,
+        "home": 1.0553888257658548,
         "away": 1.0,
         "unit": "mult"
       },
       {
         "key": "rest",
         "label": "Lepo / back-to-back",
-        "home": 1.0251761369197987,
-        "away": 0.9433977779254809,
+        "home": 1.0251761369197991,
+        "away": 0.9433977779254807,
         "unit": "mult"
       },
       {
@@ -3492,6 +3536,17 @@
       },
       {
         "team": "VAN",
+        "player": "Brendan Gallagher",
+        "player_id": 8475848,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-11-21",
+        "impact_attack": -0.022,
+        "impact_defense": 0.005
+      },
+      {
+        "team": "VAN",
         "player": "C. Reinhardt",
         "player_id": 8481133,
         "kind": "acquired",
@@ -3535,17 +3590,6 @@
         "impact_defense": 0.005
       },
       {
-        "team": "VAN",
-        "player": "Elias Pettersson",
-        "player_id": null,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-12-03",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
-      },
-      {
         "team": "BUF",
         "player": "Noah Ostlund",
         "player_id": 8483500,
@@ -3577,6 +3621,17 @@
         "since": "2026-11-27",
         "impact_attack": -0.01,
         "impact_defense": 0.005
+      },
+      {
+        "team": "BUF",
+        "player": "Matt Grzelcyk",
+        "player_id": 8476891,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-10-13",
+        "impact_attack": 0.0,
+        "impact_defense": 0.001
       }
     ],
     "insights": [
@@ -4432,22 +4487,22 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 3.266860280413158,
-        "away": 2.8864158366859223,
+        "home": 3.266860280413159,
+        "away": 2.886415836685921,
         "unit": "goals"
       },
       {
         "key": "home_ice",
         "label": "Kotietu",
-        "home": 1.055388825765855,
+        "home": 1.0553888257658548,
         "away": 1.0,
         "unit": "mult"
       },
       {
         "key": "rest",
         "label": "Lepo / back-to-back",
-        "home": 1.0251761369197987,
-        "away": 0.9433977779254809,
+        "home": 1.0251761369197991,
+        "away": 0.9433977779254807,
         "unit": "mult"
       },
       {
@@ -4975,6 +5030,17 @@
         "since": "2026-12-03",
         "impact_attack": 0.032,
         "impact_defense": -0.009
+      },
+      {
+        "team": "SEA",
+        "player": "Jared McCann",
+        "player_id": 8477955,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-10-25",
+        "impact_attack": -0.019,
+        "impact_defense": 0.004
       },
       {
         "team": "SEA",
@@ -5855,14 +5921,14 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.7265330322703143,
-        "away": 2.543713625534448,
+        "home": 2.726533032270314,
+        "away": 2.5437136255344472,
         "unit": "goals"
       },
       {
         "key": "home_ice",
         "label": "Kotietu",
-        "home": 1.055388825765855,
+        "home": 1.0553888257658548,
         "away": 1.0,
         "unit": "mult"
       },
@@ -5980,17 +6046,6 @@
       },
       {
         "team": "DET",
-        "player": "William Wallinder",
-        "player_id": 8482171,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-12-03",
-        "impact_attack": -0.012,
-        "impact_defense": 0.015
-      },
-      {
-        "team": "DET",
         "player": "Michael Rasmussen",
         "player_id": 8479992,
         "kind": "doubtful",
@@ -6004,12 +6059,23 @@
         "team": "DET",
         "player": "Mason Appleton",
         "player_id": 8478891,
-        "kind": "out",
+        "kind": "doubtful",
         "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-12-03",
-        "impact_attack": -0.005,
-        "impact_defense": 0.003
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-04",
+        "impact_attack": 0.003,
+        "impact_defense": -0.002
+      },
+      {
+        "team": "DET",
+        "player": "William Wallinder",
+        "player_id": 8482171,
+        "kind": "doubtful",
+        "source": "espn",
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-04",
+        "impact_attack": -0.001,
+        "impact_defense": 0.001
       },
       {
         "team": "DET",
@@ -6856,14 +6922,14 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.569945125218312,
-        "away": 2.8101365073702085,
+        "home": 2.569945125218311,
+        "away": 2.810136507370207,
         "unit": "goals"
       },
       {
         "key": "home_ice",
         "label": "Kotietu",
-        "home": 1.055388825765855,
+        "home": 1.0553888257658548,
         "away": 1.0,
         "unit": "mult"
       },
@@ -6948,6 +7014,17 @@
       },
       {
         "team": "MTL",
+        "player": "Chris Kreider",
+        "player_id": 8475184,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-11-15",
+        "impact_attack": -0.02,
+        "impact_defense": 0.006
+      },
+      {
+        "team": "MTL",
         "player": "J. Anderson",
         "player_id": 8476981,
         "kind": "returning",
@@ -6980,17 +7057,6 @@
         "impact_defense": 0.01
       },
       {
-        "team": "MTL",
-        "player": "Kaiden Guhle",
-        "player_id": 8482087,
-        "kind": "doubtful",
-        "source": "espn",
-        "detail": "Päivittäin arvioitava",
-        "since": "2026-12-03",
-        "impact_attack": -0.005,
-        "impact_defense": 0.01
-      },
-      {
         "team": "FLA",
         "player": "Garnet Hathaway",
         "player_id": 8477903,
@@ -7000,6 +7066,17 @@
         "since": "2026-11-28",
         "impact_attack": -0.007,
         "impact_defense": 0.007
+      },
+      {
+        "team": "FLA",
+        "player": "Jonah Gadjovich",
+        "player_id": null,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-11-19",
+        "impact_attack": 0.0,
+        "impact_defense": 0.0
       }
     ],
     "insights": [
@@ -7802,14 +7879,14 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.733724683472021,
-        "away": 2.463073913759392,
+        "home": 2.7337246834720195,
+        "away": 2.463073913759391,
         "unit": "goals"
       },
       {
         "key": "home_ice",
         "label": "Kotietu",
-        "home": 1.055388825765855,
+        "home": 1.0553888257658548,
         "away": 1.0,
         "unit": "mult"
       },
@@ -7861,17 +7938,6 @@
       },
       {
         "team": "CBJ",
-        "player": "Denton Mateychuk",
-        "player_id": 8483485,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-12-02",
-        "impact_attack": -0.022,
-        "impact_defense": 0.027
-      },
-      {
-        "team": "CBJ",
         "player": "S. Monahan",
         "player_id": 8477497,
         "kind": "returning",
@@ -7880,15 +7946,20 @@
         "since": "2026-12-03",
         "impact_attack": 0.011,
         "impact_defense": -0.004
+      },
+      {
+        "team": "CBJ",
+        "player": "Denton Mateychuk",
+        "player_id": 8483485,
+        "kind": "doubtful",
+        "source": "espn",
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-04",
+        "impact_attack": -0.007,
+        "impact_defense": 0.009
       }
     ],
     "insights": [
-      {
-        "id": "key_absence",
-        "team": "CBJ",
-        "severity": 3,
-        "text": "Columbusin Denton Mateychuk poissa: maaliodotus −2 %."
-      },
       {
         "id": "period_weakness",
         "team": "CBJ",
@@ -8703,14 +8774,14 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.6387212575862433,
-        "away": 3.1537870371093057,
+        "home": 2.6387212575862424,
+        "away": 3.153787037109305,
         "unit": "goals"
       },
       {
         "key": "home_ice",
         "label": "Kotietu",
-        "home": 1.055388825765855,
+        "home": 1.0553888257658548,
         "away": 1.0,
         "unit": "mult"
       },
@@ -8773,6 +8844,17 @@
       },
       {
         "team": "PIT",
+        "player": "Nick Robertson",
+        "player_id": 8481582,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-11-20",
+        "impact_attack": -0.027,
+        "impact_defense": 0.007
+      },
+      {
+        "team": "PIT",
         "player": "Connor Dewar",
         "player_id": 8480980,
         "kind": "doubtful",
@@ -8792,6 +8874,17 @@
         "since": "2026-11-02",
         "impact_attack": -0.004,
         "impact_defense": 0.002
+      },
+      {
+        "team": "PIT",
+        "player": "Ryan Graves",
+        "player_id": null,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-09-27",
+        "impact_attack": 0.0,
+        "impact_defense": 0.0
       },
       {
         "team": "NJD",
@@ -8817,6 +8910,17 @@
       },
       {
         "team": "NJD",
+        "player": "Anthony Mantha",
+        "player_id": 8477511,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-11-17",
+        "impact_attack": -0.021,
+        "impact_defense": 0.006
+      },
+      {
+        "team": "NJD",
         "player": "Amadeus Lombardi",
         "player_id": 8483695,
         "kind": "out",
@@ -8828,17 +8932,6 @@
       },
       {
         "team": "NJD",
-        "player": "Brenden Dillon",
-        "player_id": 8475455,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Pelikielto",
-        "since": "2026-11-26",
-        "impact_attack": -0.004,
-        "impact_defense": 0.012
-      },
-      {
-        "team": "NJD",
         "player": "D. Mercer",
         "player_id": 8482110,
         "kind": "traded_away",
@@ -8847,6 +8940,28 @@
         "since": "2026-10-25",
         "impact_attack": -0.011,
         "impact_defense": 0.004
+      },
+      {
+        "team": "NJD",
+        "player": "Johnathan Kovacevic",
+        "player_id": 8480192,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-11-17",
+        "impact_attack": -0.003,
+        "impact_defense": 0.01
+      },
+      {
+        "team": "NJD",
+        "player": "Brenden Dillon",
+        "player_id": 8475455,
+        "kind": "doubtful",
+        "source": "espn",
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-04",
+        "impact_attack": 0.0,
+        "impact_defense": 0.0
       }
     ],
     "insights": [
@@ -9716,14 +9831,14 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.4190229658621925,
+        "home": 2.4190229658621902,
         "away": 3.2368469396652113,
         "unit": "goals"
       },
       {
         "key": "home_ice",
         "label": "Kotietu",
-        "home": 1.055388825765855,
+        "home": 1.0553888257658548,
         "away": 1.0,
         "unit": "mult"
       },
@@ -9777,12 +9892,12 @@
         "team": "CGY",
         "player": "Brennan Othmann",
         "player_id": 8482747,
-        "kind": "out",
+        "kind": "doubtful",
         "source": "espn",
-        "detail": "Poissa",
+        "detail": "Päivittäin arvioitava",
         "since": "2026-12-04",
-        "impact_attack": -0.009,
-        "impact_defense": 0.002
+        "impact_attack": 0.006,
+        "impact_defense": -0.002
       },
       {
         "team": "CGY",
@@ -10615,14 +10730,14 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.5909701344335083,
-        "away": 2.681951494681996,
+        "home": 2.5909701344335065,
+        "away": 2.6819514946819947,
         "unit": "goals"
       },
       {
         "key": "home_ice",
         "label": "Kotietu",
-        "home": 1.055388825765855,
+        "home": 1.0553888257658548,
         "away": 1.0,
         "unit": "mult"
       },
@@ -11587,14 +11702,14 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.4890273561243648,
-        "away": 3.1537748560011933,
+        "home": 2.489027356124364,
+        "away": 3.1537748560011925,
         "unit": "goals"
       },
       {
         "key": "home_ice",
         "label": "Kotietu",
-        "home": 1.055388825765855,
+        "home": 1.0553888257658548,
         "away": 1.0,
         "unit": "mult"
       },
@@ -11635,17 +11750,6 @@
     "lineup_changes": [
       {
         "team": "NYR",
-        "player": "Pavel Dorofeyev",
-        "player_id": 8481604,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-12-03",
-        "impact_attack": -0.053,
-        "impact_defense": 0.01
-      },
-      {
-        "team": "NYR",
         "player": "Gabe Perreault",
         "player_id": 8484210,
         "kind": "out",
@@ -11654,6 +11758,17 @@
         "since": "2026-11-26",
         "impact_attack": -0.041,
         "impact_defense": 0.011
+      },
+      {
+        "team": "NYR",
+        "player": "Oliver Bjorkstrand",
+        "player_id": 8477416,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-11-21",
+        "impact_attack": -0.031,
+        "impact_defense": 0.007
       },
       {
         "team": "NYR",
@@ -11668,6 +11783,17 @@
       },
       {
         "team": "NYR",
+        "player": "Pavel Dorofeyev",
+        "player_id": 8481604,
+        "kind": "doubtful",
+        "source": "espn",
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-04",
+        "impact_attack": -0.016,
+        "impact_defense": 0.003
+      },
+      {
+        "team": "NYR",
         "player": "Alberts Smits",
         "player_id": 8485957,
         "kind": "out",
@@ -11679,18 +11805,29 @@
       },
       {
         "team": "NYR",
-        "player": "Aidan Thompson",
+        "player": "Joe Veleno",
+        "player_id": 8480813,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-11-20",
+        "impact_attack": -0.001,
+        "impact_defense": 0.001
+      },
+      {
+        "team": "NYR",
+        "player": "Igor Shesterkin",
         "player_id": null,
         "kind": "out",
         "source": "espn",
         "detail": "Loukkaantumislista",
-        "since": "2026-09-29",
+        "since": "2026-10-11",
         "impact_attack": 0.0,
         "impact_defense": 0.0
       },
       {
         "team": "NYR",
-        "player": "Adam Sykora",
+        "player": "Aidan Thompson",
         "player_id": null,
         "kind": "out",
         "source": "espn",
@@ -11723,17 +11860,6 @@
       },
       {
         "team": "COL",
-        "player": "Fedor Svechkov",
-        "player_id": 8482768,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-12-03",
-        "impact_attack": -0.021,
-        "impact_defense": 0.009
-      },
-      {
-        "team": "COL",
         "player": "M. Reilly",
         "player_id": 8476422,
         "kind": "acquired",
@@ -11742,6 +11868,28 @@
         "since": "2026-11-19",
         "impact_attack": 0.006,
         "impact_defense": -0.016
+      },
+      {
+        "team": "COL",
+        "player": "Fedor Svechkov",
+        "player_id": 8482768,
+        "kind": "doubtful",
+        "source": "espn",
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-04",
+        "impact_attack": -0.01,
+        "impact_defense": 0.004
+      },
+      {
+        "team": "COL",
+        "player": "Josh Manson",
+        "player_id": 8476312,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-11-09",
+        "impact_attack": -0.005,
+        "impact_defense": 0.009
       },
       {
         "team": "COL",
@@ -11760,7 +11908,7 @@
         "id": "key_absence",
         "team": "NYR",
         "severity": 3,
-        "text": "NY Rangersin Pavel Dorofeyev poissa: maaliodotus −5 %."
+        "text": "NY Rangersin Gabe Perreault poissa: maaliodotus −4 %."
       },
       {
         "id": "key_absence",
@@ -12568,14 +12716,14 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 3.6874303594052997,
-        "away": 2.2706070753181367,
+        "home": 3.6874303594053006,
+        "away": 2.2706070753181358,
         "unit": "goals"
       },
       {
         "key": "home_ice",
         "label": "Kotietu",
-        "home": 1.055388825765855,
+        "home": 1.0553888257658548,
         "away": 1.0,
         "unit": "mult"
       },
@@ -12618,23 +12766,23 @@
         "team": "CAR",
         "player": "Andrei Svechnikov",
         "player_id": 8480830,
-        "kind": "out",
+        "kind": "doubtful",
         "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-12-03",
-        "impact_attack": -0.059,
-        "impact_defense": 0.014
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-04",
+        "impact_attack": -0.028,
+        "impact_defense": 0.006
       },
       {
         "team": "CAR",
         "player": "Nikolaj Ehlers",
         "player_id": 8477940,
-        "kind": "out",
+        "kind": "doubtful",
         "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-12-03",
-        "impact_attack": -0.042,
-        "impact_defense": 0.01
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-04",
+        "impact_attack": -0.014,
+        "impact_defense": 0.003
       },
       {
         "team": "CAR",
@@ -12682,6 +12830,28 @@
       },
       {
         "team": "TOR",
+        "player": "Miles Wood",
+        "player_id": null,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-10-29",
+        "impact_attack": 0.0,
+        "impact_defense": 0.0
+      },
+      {
+        "team": "TOR",
+        "player": "Max Domi",
+        "player_id": null,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-09-30",
+        "impact_attack": 0.0,
+        "impact_defense": 0.0
+      },
+      {
+        "team": "TOR",
         "player": "Cade Webber",
         "player_id": null,
         "kind": "out",
@@ -12719,7 +12889,7 @@
         "id": "key_absence",
         "team": "CAR",
         "severity": 3,
-        "text": "Carolinan Andrei Svechnikov poissa: maaliodotus −6 %."
+        "text": "Carolinan Andrei Svechnikov epävarma: maaliodotus −3 %."
       },
       {
         "id": "period_strength",
@@ -13548,14 +13718,14 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 3.0738664673306815,
-        "away": 2.637129473573357,
+        "home": 3.073866467330681,
+        "away": 2.637129473573356,
         "unit": "goals"
       },
       {
         "key": "home_ice",
         "label": "Kotietu",
-        "home": 1.055388825765855,
+        "home": 1.0553888257658548,
         "away": 1.0,
         "unit": "mult"
       },
@@ -13596,6 +13766,17 @@
     "lineup_changes": [
       {
         "team": "VGK",
+        "player": "Mark Stone",
+        "player_id": 8475913,
+        "kind": "doubtful",
+        "source": "espn",
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-04",
+        "impact_attack": -0.023,
+        "impact_defense": 0.006
+      },
+      {
+        "team": "VGK",
         "player": "R. Lavoie",
         "player_id": 8481534,
         "kind": "returning",
@@ -13607,6 +13788,17 @@
       },
       {
         "team": "WPG",
+        "player": "Dylan DeMelo",
+        "player_id": 8476331,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-11-19",
+        "impact_attack": -0.012,
+        "impact_defense": 0.019
+      },
+      {
+        "team": "WPG",
         "player": "Isak Rosen",
         "player_id": 8482765,
         "kind": "out",
@@ -13615,9 +13807,37 @@
         "since": "2026-11-17",
         "impact_attack": -0.009,
         "impact_defense": 0.005
+      },
+      {
+        "team": "WPG",
+        "player": "Vladislav Namestnikov",
+        "player_id": 8476480,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-10-23",
+        "impact_attack": -0.003,
+        "impact_defense": 0.001
+      },
+      {
+        "team": "WPG",
+        "player": "Nick Bjugstad",
+        "player_id": null,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-10-23",
+        "impact_attack": 0.0,
+        "impact_defense": 0.0
       }
     ],
     "insights": [
+      {
+        "id": "key_absence",
+        "team": "VGK",
+        "severity": 3,
+        "text": "Vegasin Mark Stone epävarma: maaliodotus −2 %."
+      },
       {
         "id": "pp_vs_pk",
         "team": "VGK",
@@ -13635,12 +13855,6 @@
         "team": "WPG",
         "severity": 1,
         "text": "1. erässä vastustajat luovat Winnipegin vastaan enemmän (xG-osuus 44 %)."
-      },
-      {
-        "id": "first_goal",
-        "team": "VGK",
-        "severity": 1,
-        "text": "Kun Vegas tekee avausmaalin, se voittaa 85 % otteluista (otos 13 ottelua)."
       }
     ],
     "players": {
@@ -14432,14 +14646,14 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.8097987015763715,
-        "away": 2.337944431581903,
+        "home": 2.80979870157637,
+        "away": 2.3379444315819016,
         "unit": "goals"
       },
       {
         "key": "home_ice",
         "label": "Kotietu",
-        "home": 1.055388825765855,
+        "home": 1.0553888257658548,
         "away": 1.0,
         "unit": "mult"
       },
@@ -14532,6 +14746,17 @@
         "since": "2026-10-25",
         "impact_attack": -0.002,
         "impact_defense": 0.006
+      },
+      {
+        "team": "PHI",
+        "player": "Nikita Grebenkin",
+        "player_id": null,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-10-10",
+        "impact_attack": 0.0,
+        "impact_defense": 0.0
       }
     ],
     "insights": [
@@ -15334,14 +15559,14 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.670505343664664,
-        "away": 2.9248236392967475,
+        "home": 2.6705053436646624,
+        "away": 2.924823639296747,
         "unit": "goals"
       },
       {
         "key": "home_ice",
         "label": "Kotietu",
-        "home": 1.055388825765855,
+        "home": 1.0553888257658548,
         "away": 1.0,
         "unit": "mult"
       },
@@ -15426,17 +15651,6 @@
       },
       {
         "team": "UTA",
-        "player": "Kailer Yamamoto",
-        "player_id": 8479977,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-12-04",
-        "impact_attack": -0.036,
-        "impact_defense": 0.009
-      },
-      {
-        "team": "UTA",
         "player": "A. Duda",
         "player_id": 8483436,
         "kind": "returning",
@@ -15467,6 +15681,17 @@
         "since": "2026-11-25",
         "impact_attack": -0.013,
         "impact_defense": 0.005
+      },
+      {
+        "team": "UTA",
+        "player": "Kailer Yamamoto",
+        "player_id": 8479977,
+        "kind": "doubtful",
+        "source": "espn",
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-04",
+        "impact_attack": -0.011,
+        "impact_defense": 0.003
       },
       {
         "team": "UTA",
@@ -16291,14 +16516,14 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.1330337208221395,
+        "home": 2.133033720822137,
         "away": 3.3073779339524663,
         "unit": "goals"
       },
       {
         "key": "home_ice",
         "label": "Kotietu",
-        "home": 1.055388825765855,
+        "home": 1.0553888257658548,
         "away": 1.0,
         "unit": "mult"
       },
@@ -16372,6 +16597,17 @@
       },
       {
         "team": "VAN",
+        "player": "Brendan Gallagher",
+        "player_id": 8475848,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-11-21",
+        "impact_attack": -0.022,
+        "impact_defense": 0.005
+      },
+      {
+        "team": "VAN",
         "player": "C. Reinhardt",
         "player_id": 8481133,
         "kind": "acquired",
@@ -16413,17 +16649,6 @@
         "since": "2026-11-13",
         "impact_attack": -0.004,
         "impact_defense": 0.005
-      },
-      {
-        "team": "VAN",
-        "player": "Elias Pettersson",
-        "player_id": null,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-12-03",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
       },
       {
         "team": "DAL",
@@ -16468,6 +16693,17 @@
         "since": "2026-11-14",
         "impact_attack": 0.0,
         "impact_defense": 0.003
+      },
+      {
+        "team": "DAL",
+        "player": "Matt Duchene",
+        "player_id": null,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-10-12",
+        "impact_attack": 0.0,
+        "impact_defense": 0.0
       }
     ],
     "insights": [
