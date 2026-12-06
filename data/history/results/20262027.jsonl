@@ -464,3 +464,5 @@
 {"game_id":2026020464,"date":"2026-12-05","home":"BOS","away":"DET","home_goals":6,"away_goals":3,"reg_home_goals":6,"reg_away_goals":3,"decided":"REG","home_won":true}
 {"game_id":2026020465,"date":"2026-12-05","home":"MTL","away":"FLA","home_goals":4,"away_goals":2,"reg_home_goals":4,"reg_away_goals":2,"decided":"REG","home_won":true}
 {"game_id":2026020466,"date":"2026-12-05","home":"NSH","away":"CBJ","home_goals":1,"away_goals":2,"reg_home_goals":1,"reg_away_goals":2,"decided":"REG","home_won":false}
+{"game_id":2026020467,"date":"2026-12-05","home":"PIT","away":"NJD","home_goals":4,"away_goals":7,"reg_home_goals":4,"reg_away_goals":7,"decided":"REG","home_won":false}
+{"game_id":2026020468,"date":"2026-12-05","home":"CGY","away":"WSH","home_goals":3,"away_goals":10,"reg_home_goals":3,"reg_away_goals":10,"decided":"REG","home_won":false}
