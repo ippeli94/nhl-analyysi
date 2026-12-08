@@ -189,8 +189,8 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.5196917893290744,
-        "away": 2.873671251570375,
+        "home": 2.519691789329075,
+        "away": 2.873671251570376,
         "unit": "goals"
       },
       {
@@ -827,7 +827,7 @@
         "kind": "doubtful",
         "source": "espn",
         "detail": "Päivittäin arvioitava",
-        "since": "2026-12-07",
+        "since": "2026-12-08",
         "impact_attack": 0.015,
         "impact_defense": -0.005
       },
@@ -849,7 +849,7 @@
         "kind": "doubtful",
         "source": "espn",
         "detail": "Päivittäin arvioitava",
-        "since": "2026-12-07",
+        "since": "2026-12-08",
         "impact_attack": -0.004,
         "impact_defense": 0.007
       },
@@ -874,17 +874,6 @@
         "since": "2026-12-06",
         "impact_attack": -0.021,
         "impact_defense": 0.005
-      },
-      {
-        "team": "VGK",
-        "player": "Nic Dowd",
-        "player_id": 8475343,
-        "kind": "doubtful",
-        "source": "espn",
-        "detail": "Päivittäin arvioitava",
-        "since": "2026-12-06",
-        "impact_attack": -0.007,
-        "impact_defense": 0.004
       }
     ],
     "insights": [
@@ -1687,8 +1676,8 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 3.298912562233377,
-        "away": 2.6791774350668436,
+        "home": 3.2989125622333777,
+        "away": 2.6791774350668445,
         "unit": "goals"
       },
       {
@@ -2163,6 +2152,17 @@
     "lineup_changes": [
       {
         "team": "OTT",
+        "player": "Artem Zub",
+        "player_id": 8482245,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Poissa",
+        "since": "2026-12-08",
+        "impact_attack": -0.015,
+        "impact_defense": 0.028
+      },
+      {
+        "team": "OTT",
         "player": "Warren Foegele",
         "player_id": 8477998,
         "kind": "out",
@@ -2269,7 +2269,7 @@
       "lineup": "projected",
       "home": {
         "team": "OTT",
-        "dressed": 18,
+        "dressed": 17,
         "goals_mean": 3.676,
         "exp_goals": 3.548,
         "exp_points": 9.553,
@@ -2282,17 +2282,17 @@
             "pos": "C",
             "toi_proj": 19.3,
             "p_points": [
-              0.6373,
-              0.2695,
-              0.0816
+              0.6535,
+              0.2864,
+              0.0903
             ],
             "p_goals": [
-              0.3159,
-              0.0558,
-              0.0066
+              0.32,
+              0.0573,
+              0.0069
             ],
-            "exp_goals": 0.379,
-            "exp_points": 1.011,
+            "exp_goals": 0.385,
+            "exp_points": 1.056,
             "odds": null
           },
           {
@@ -2302,17 +2302,17 @@
             "pos": "C",
             "toi_proj": 17.1,
             "p_points": [
-              0.5433,
-              0.185,
-              0.044
+              0.5592,
+              0.1977,
+              0.0491
             ],
             "p_goals": [
-              0.2852,
-              0.0449,
-              0.0047
+              0.289,
+              0.0462,
+              0.0049
             ],
-            "exp_goals": 0.335,
-            "exp_points": 0.781,
+            "exp_goals": 0.341,
+            "exp_points": 0.817,
             "odds": null
           },
           {
@@ -2322,17 +2322,17 @@
             "pos": "D",
             "toi_proj": 23.6,
             "p_points": [
-              0.5253,
-              0.1712,
-              0.0389
+              0.541,
+              0.1832,
+              0.0433
             ],
             "p_goals": [
-              0.1168,
-              0.007,
+              0.1186,
+              0.0072,
               0.0003
             ],
-            "exp_goals": 0.124,
-            "exp_points": 0.743,
+            "exp_goals": 0.126,
+            "exp_points": 0.776,
             "odds": null
           },
           {
@@ -2342,17 +2342,17 @@
             "pos": "C",
             "toi_proj": 18.9,
             "p_points": [
-              0.5244,
-              0.1705,
-              0.0386
+              0.5401,
+              0.1825,
+              0.0431
             ],
             "p_goals": [
-              0.3233,
-              0.0586,
-              0.0072
+              0.3275,
+              0.0603,
+              0.0075
             ],
-            "exp_goals": 0.39,
-            "exp_points": 0.741,
+            "exp_goals": 0.396,
+            "exp_points": 0.774,
             "odds": null
           },
           {
@@ -2362,17 +2362,17 @@
             "pos": "R",
             "toi_proj": 16.1,
             "p_points": [
-              0.5099,
-              0.1599,
-              0.0348
+              0.5254,
+              0.1713,
+              0.0389
             ],
             "p_goals": [
-              0.2893,
-              0.0462,
-              0.0049
+              0.2931,
+              0.0475,
+              0.0052
             ],
-            "exp_goals": 0.341,
-            "exp_points": 0.711,
+            "exp_goals": 0.346,
+            "exp_points": 0.743,
             "odds": null
           },
           {
@@ -2382,17 +2382,17 @@
             "pos": "R",
             "toi_proj": 19.0,
             "p_points": [
-              0.4949,
-              0.1494,
-              0.0312
+              0.5102,
+              0.1601,
+              0.0349
             ],
             "p_goals": [
-              0.2814,
-              0.0436,
-              0.0045
+              0.2852,
+              0.0449,
+              0.0047
             ],
-            "exp_goals": 0.33,
-            "exp_points": 0.681,
+            "exp_goals": 0.335,
+            "exp_points": 0.712,
             "odds": null
           },
           {
@@ -2402,17 +2402,17 @@
             "pos": "D",
             "toi_proj": 21.5,
             "p_points": [
-              0.4375,
-              0.1134,
-              0.0201
+              0.4519,
+              0.1218,
+              0.0225
             ],
             "p_goals": [
-              0.1022,
-              0.0053,
+              0.1037,
+              0.0055,
               0.0002
             ],
-            "exp_goals": 0.108,
-            "exp_points": 0.574,
+            "exp_goals": 0.109,
+            "exp_points": 0.6,
             "odds": null
           },
           {
@@ -2422,17 +2422,17 @@
             "pos": "R",
             "toi_proj": 15.9,
             "p_points": [
-              0.4237,
-              0.1056,
-              0.018
+              0.4378,
+              0.1135,
+              0.0202
             ],
             "p_goals": [
-              0.2035,
-              0.0221,
-              0.0016
+              0.2063,
+              0.0227,
+              0.0017
             ],
-            "exp_goals": 0.227,
-            "exp_points": 0.55,
+            "exp_goals": 0.231,
+            "exp_points": 0.574,
             "odds": null
           },
           {
@@ -2442,17 +2442,17 @@
             "pos": "C",
             "toi_proj": 18.7,
             "p_points": [
-              0.4197,
-              0.1034,
-              0.0174
+              0.4337,
+              0.1112,
+              0.0195
             ],
             "p_goals": [
-              0.2251,
-              0.0272,
-              0.0022
+              0.2282,
+              0.028,
+              0.0023
             ],
-            "exp_goals": 0.255,
-            "exp_points": 0.543,
+            "exp_goals": 0.259,
+            "exp_points": 0.567,
             "odds": null
           },
           {
@@ -2462,17 +2462,17 @@
             "pos": "C",
             "toi_proj": 12.7,
             "p_points": [
-              0.4087,
-              0.0975,
-              0.0159
+              0.4226,
+              0.1049,
+              0.0178
             ],
             "p_goals": [
-              0.2145,
-              0.0246,
-              0.0019
+              0.2175,
+              0.0254,
+              0.002
             ],
-            "exp_goals": 0.241,
-            "exp_points": 0.524,
+            "exp_goals": 0.245,
+            "exp_points": 0.548,
             "odds": null
           },
           {
@@ -2482,17 +2482,17 @@
             "pos": "L",
             "toi_proj": 12.5,
             "p_points": [
-              0.3971,
-              0.0915,
-              0.0144
+              0.4107,
+              0.0986,
+              0.0161
             ],
             "p_goals": [
-              0.1631,
-              0.0139,
+              0.1654,
+              0.0144,
               0.0008
             ],
-            "exp_goals": 0.178,
-            "exp_points": 0.505,
+            "exp_goals": 0.181,
+            "exp_points": 0.528,
             "odds": null
           },
           {
@@ -2502,17 +2502,17 @@
             "pos": "C",
             "toi_proj": 10.9,
             "p_points": [
-              0.3035,
-              0.0512,
-              0.0058
+              0.3148,
+              0.0554,
+              0.0065
             ],
             "p_goals": [
-              0.1567,
-              0.0128,
+              0.159,
+              0.0132,
               0.0007
             ],
-            "exp_goals": 0.17,
-            "exp_points": 0.361,
+            "exp_goals": 0.173,
+            "exp_points": 0.377,
             "odds": null
           }
         ]
@@ -3067,7 +3067,7 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.9017883337441863,
+        "home": 2.901788333744187,
         "away": 2.7614512880073003,
         "unit": "goals"
       },
@@ -4444,7 +4444,7 @@
         "key": "base",
         "label": "Joukkuevahvuus",
         "home": 3.660290908124844,
-        "away": 2.342752097997442,
+        "away": 2.3427520979974426,
         "unit": "goals"
       },
       {
@@ -4921,7 +4921,7 @@
         "player_id": 8480009,
         "kind": "out",
         "source": "espn",
-        "detail": "Poissa",
+        "detail": "Loukkaantumislista",
         "since": "2026-12-08",
         "impact_attack": -0.034,
         "impact_defense": 0.01
@@ -5843,8 +5843,8 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.7699418457665246,
-        "away": 2.717866619266492,
+        "home": 2.7699418457665255,
+        "away": 2.7178666192664926,
         "unit": "goals"
       },
       {
@@ -6361,17 +6361,6 @@
         "since": "2026-12-06",
         "impact_attack": 0.007,
         "impact_defense": -0.004
-      },
-      {
-        "team": "WPG",
-        "player": "Vladislav Namestnikov",
-        "player_id": 8476480,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-10-23",
-        "impact_attack": -0.003,
-        "impact_defense": 0.001
       },
       {
         "team": "WPG",
@@ -7291,8 +7280,8 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 3.1755037723378665,
-        "away": 2.3699132819209834,
+        "home": 3.175503772337868,
+        "away": 2.369913281920984,
         "unit": "goals"
       },
       {
@@ -7805,7 +7794,7 @@
         "kind": "doubtful",
         "source": "espn",
         "detail": "Päivittäin arvioitava",
-        "since": "2026-12-07",
+        "since": "2026-12-08",
         "impact_attack": -0.011,
         "impact_defense": 0.003
       },
@@ -7914,8 +7903,8 @@
         "player_id": 8483466,
         "kind": "out",
         "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-12-07",
+        "detail": "Loukkaantumislista",
+        "since": "2026-12-08",
         "impact_attack": -0.002,
         "impact_defense": 0.005
       }
@@ -8780,8 +8769,8 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.5538327863842976,
-        "away": 3.3237591359887766,
+        "home": 2.5538327863842984,
+        "away": 3.3237591359887775,
         "unit": "goals"
       },
       {
@@ -9325,17 +9314,6 @@
     "lineup_changes": [
       {
         "team": "STL",
-        "player": "Pavel Buchnevich",
-        "player_id": 8477402,
-        "kind": "doubtful",
-        "source": "espn",
-        "detail": "Päivittäin arvioitava",
-        "since": "2026-12-07",
-        "impact_attack": -0.02,
-        "impact_defense": 0.005
-      },
-      {
-        "team": "STL",
         "player": "O. Stenberg",
         "player_id": 8484230,
         "kind": "returning",
@@ -9391,17 +9369,6 @@
       },
       {
         "team": "COL",
-        "player": "Fedor Svechkov",
-        "player_id": 8482768,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-12-07",
-        "impact_attack": -0.019,
-        "impact_defense": 0.009
-      },
-      {
-        "team": "COL",
         "player": "M. Reilly",
         "player_id": 8476422,
         "kind": "acquired",
@@ -9410,6 +9377,17 @@
         "since": "2026-11-19",
         "impact_attack": 0.006,
         "impact_defense": -0.015
+      },
+      {
+        "team": "COL",
+        "player": "Fedor Svechkov",
+        "player_id": 8482768,
+        "kind": "doubtful",
+        "source": "espn",
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-08",
+        "impact_attack": -0.008,
+        "impact_defense": 0.004
       },
       {
         "team": "COL",
@@ -9448,12 +9426,6 @@
     "insights": [
       {
         "id": "key_absence",
-        "team": "STL",
-        "severity": 3,
-        "text": "St. Louisin Pavel Buchnevich epävarma: maaliodotus −2 %."
-      },
-      {
-        "id": "key_absence",
         "team": "COL",
         "severity": 3,
         "text": "Coloradon Nathan MacKinnon poissa: maaliodotus −5 %."
@@ -9481,6 +9453,12 @@
         "team": "STL",
         "severity": 1,
         "text": "St. Louis on tehnyt selvästi enemmän maaleja kuin paikat edellyttävät (+1,0 maalia ottelua kohden viime 10 ottelussa) — tulokset voivat tasaantua."
+      },
+      {
+        "id": "home_road_split",
+        "team": "STL",
+        "severity": 1,
+        "text": "St. Louis on vieraissa selvästi heikompi (kotona 68 %, vieraissa 46 %)."
       }
     ],
     "players": {
@@ -10272,7 +10250,7 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.2700419248489623,
+        "home": 2.2700419248489627,
         "away": 3.056273271214666,
         "unit": "goals"
       },
@@ -10884,17 +10862,6 @@
         "since": "2026-11-04",
         "impact_attack": -0.017,
         "impact_defense": 0.004
-      },
-      {
-        "team": "NSH",
-        "player": "Nino Niederreiter",
-        "player_id": null,
-        "kind": "doubtful",
-        "source": "espn",
-        "detail": "Päivittäin arvioitava",
-        "since": "2026-12-07",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
       }
     ],
     "insights": [
@@ -11705,8 +11672,8 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.751714092691033,
-        "away": 2.4237701680243755,
+        "home": 2.7517140926910337,
+        "away": 2.423770168024376,
         "unit": "goals"
       },
       {
@@ -12256,9 +12223,20 @@
         "kind": "out",
         "source": "espn",
         "detail": "Loukkaantumislista",
-        "since": "2026-12-03",
+        "since": "2026-12-08",
         "impact_attack": -0.043,
         "impact_defense": 0.011
+      },
+      {
+        "team": "MIN",
+        "player": "Yakov Trenin",
+        "player_id": 8478508,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-12-08",
+        "impact_attack": -0.02,
+        "impact_defense": 0.01
       },
       {
         "team": "MIN",
@@ -12281,17 +12259,6 @@
         "since": "2026-12-05",
         "impact_attack": 0.016,
         "impact_defense": -0.011
-      },
-      {
-        "team": "MIN",
-        "player": "Yakov Trenin",
-        "player_id": 8478508,
-        "kind": "doubtful",
-        "source": "espn",
-        "detail": "Päivittäin arvioitava",
-        "since": "2026-12-06",
-        "impact_attack": -0.009,
-        "impact_defense": 0.004
       },
       {
         "team": "MIN",
@@ -13198,8 +13165,8 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.837204244486629,
-        "away": 2.9286714826513878,
+        "home": 2.83720424448663,
+        "away": 2.928671482651388,
         "unit": "goals"
       },
       {
@@ -13220,7 +13187,7 @@
         "key": "goalie",
         "label": "Maalivahti",
         "home": 1.0046086259616076,
-        "away": 0.9977197321367622,
+        "away": 0.9977197321367621,
         "unit": "mult"
       }
     ],
@@ -13231,7 +13198,7 @@
         "status": "projected",
         "gsax_per60": -0.13,
         "p_start": 0.7,
-        "mult": 0.9977197321367622
+        "mult": 0.9977197321367621
       },
       "away": {
         "id": 8478916,
@@ -14640,7 +14607,7 @@
         "key": "base",
         "label": "Joukkuevahvuus",
         "home": 3.1831677449865623,
-        "away": 2.433937789380281,
+        "away": 2.4339377893802814,
         "unit": "goals"
       },
       {
@@ -14703,7 +14670,7 @@
         "kind": "out",
         "source": "espn",
         "detail": "Poissa",
-        "since": "2026-12-07",
+        "since": "2026-12-08",
         "impact_attack": -0.014,
         "impact_defense": 0.03
       },
@@ -14738,6 +14705,17 @@
         "detail": "Poissa",
         "since": "2026-12-05",
         "impact_attack": -0.018,
+        "impact_defense": 0.006
+      },
+      {
+        "team": "NJD",
+        "player": "Evan Rodrigues",
+        "player_id": 8478542,
+        "kind": "doubtful",
+        "source": "espn",
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-08",
+        "impact_attack": -0.015,
         "impact_defense": 0.006
       },
       {
@@ -15656,8 +15634,8 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 2.7859762403471677,
-        "away": 2.3976393689499904,
+        "home": 2.7859762403471686,
+        "away": 2.397639368949991,
         "unit": "goals"
       },
       {
@@ -15742,7 +15720,7 @@
         "kind": "out",
         "source": "espn",
         "detail": "Loukkaantumislista",
-        "since": "2026-11-14",
+        "since": "2026-12-08",
         "impact_attack": 0.0,
         "impact_defense": 0.003
       },
@@ -15761,12 +15739,23 @@
         "team": "TOR",
         "player": "Gavin McKenna",
         "player_id": 8486067,
+        "kind": "out",
+        "source": "espn",
+        "detail": "Loukkaantumislista",
+        "since": "2026-12-08",
+        "impact_attack": -0.048,
+        "impact_defense": 0.011
+      },
+      {
+        "team": "TOR",
+        "player": "Oliver Ekman-Larsson",
+        "player_id": 8475171,
         "kind": "doubtful",
         "source": "espn",
         "detail": "Päivittäin arvioitava",
-        "since": "2026-12-06",
-        "impact_attack": -0.023,
-        "impact_defense": 0.005
+        "since": "2026-12-08",
+        "impact_attack": -0.006,
+        "impact_defense": 0.015
       },
       {
         "team": "TOR",
@@ -15786,7 +15775,7 @@
         "kind": "out",
         "source": "espn",
         "detail": "Loukkaantumislista",
-        "since": "2026-11-21",
+        "since": "2026-12-08",
         "impact_attack": 0.0,
         "impact_defense": 0.002
       },
@@ -15833,17 +15822,6 @@
         "since": "2026-09-29",
         "impact_attack": 0.0,
         "impact_defense": 0.0
-      },
-      {
-        "team": "TOR",
-        "player": "Elvis Merzlikins",
-        "player_id": null,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Loukkaantumislista",
-        "since": "2026-09-29",
-        "impact_attack": 0.0,
-        "impact_defense": 0.0
       }
     ],
     "insights": [
@@ -15851,7 +15829,7 @@
         "id": "key_absence",
         "team": "TOR",
         "severity": 3,
-        "text": "Toronton Gavin McKenna epävarma: maaliodotus −2 %."
+        "text": "Toronton Gavin McKenna poissa: maaliodotus −5 %."
       },
       {
         "id": "period_strength",
@@ -16653,8 +16631,8 @@
       {
         "key": "base",
         "label": "Joukkuevahvuus",
-        "home": 3.140774686234547,
-        "away": 2.3947638731794227,
+        "home": 3.140774686234548,
+        "away": 2.394763873179423,
         "unit": "goals"
       },
       {
@@ -16674,7 +16652,7 @@
       {
         "key": "goalie",
         "label": "Maalivahti",
-        "home": 0.9977197321367622,
+        "home": 0.9977197321367621,
         "away": 1.00272875348838,
         "unit": "mult"
       }
@@ -16694,7 +16672,7 @@
         "status": "projected",
         "gsax_per60": -0.13,
         "p_start": 0.7,
-        "mult": 0.9977197321367622
+        "mult": 0.9977197321367621
       }
     },
     "odds": null,
