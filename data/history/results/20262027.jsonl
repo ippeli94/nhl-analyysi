@@ -483,3 +483,12 @@
 {"game_id":2026020483,"date":"2026-12-07","home":"TBL","away":"CBJ","home_goals":2,"away_goals":3,"reg_home_goals":2,"reg_away_goals":2,"decided":"SO","home_won":false}
 {"game_id":2026020484,"date":"2026-12-07","home":"NYR","away":"NJD","home_goals":2,"away_goals":9,"reg_home_goals":2,"reg_away_goals":9,"decided":"REG","home_won":false}
 {"game_id":2026020485,"date":"2026-12-07","home":"VAN","away":"WSH","home_goals":2,"away_goals":4,"reg_home_goals":2,"reg_away_goals":4,"decided":"REG","home_won":false}
+{"game_id":2026020486,"date":"2026-12-08","home":"MTL","away":"VGK","home_goals":3,"away_goals":5,"reg_home_goals":3,"reg_away_goals":5,"decided":"REG","home_won":false}
+{"game_id":2026020487,"date":"2026-12-08","home":"OTT","away":"ANA","home_goals":6,"away_goals":1,"reg_home_goals":6,"reg_away_goals":1,"decided":"REG","home_won":true}
+{"game_id":2026020488,"date":"2026-12-08","home":"FLA","away":"BOS","home_goals":7,"away_goals":3,"reg_home_goals":7,"reg_away_goals":3,"decided":"REG","home_won":true}
+{"game_id":2026020489,"date":"2026-12-08","home":"PIT","away":"CHI","home_goals":5,"away_goals":3,"reg_home_goals":5,"reg_away_goals":3,"decided":"REG","home_won":true}
+{"game_id":2026020490,"date":"2026-12-08","home":"CAR","away":"NYR","home_goals":6,"away_goals":0,"reg_home_goals":6,"reg_away_goals":0,"decided":"REG","home_won":true}
+{"game_id":2026020491,"date":"2026-12-08","home":"STL","away":"COL","home_goals":5,"away_goals":2,"reg_home_goals":5,"reg_away_goals":2,"decided":"REG","home_won":true}
+{"game_id":2026020492,"date":"2026-12-08","home":"WPG","away":"PHI","home_goals":4,"away_goals":3,"reg_home_goals":4,"reg_away_goals":3,"decided":"REG","home_won":true}
+{"game_id":2026020493,"date":"2026-12-08","home":"CGY","away":"NSH","home_goals":6,"away_goals":5,"reg_home_goals":6,"reg_away_goals":5,"decided":"REG","home_won":true}
+{"game_id":2026020494,"date":"2026-12-08","home":"MIN","away":"EDM","home_goals":1,"away_goals":5,"reg_home_goals":1,"reg_away_goals":5,"decided":"REG","home_won":false}
