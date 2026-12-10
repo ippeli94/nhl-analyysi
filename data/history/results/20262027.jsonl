@@ -495,3 +495,4 @@
 {"game_id":2026020495,"date":"2026-12-08","home":"SJS","away":"SEA","home_goals":5,"away_goals":4,"reg_home_goals":4,"reg_away_goals":4,"decided":"OT","home_won":true}
 {"game_id":2026020496,"date":"2026-12-09","home":"NJD","away":"DET","home_goals":7,"away_goals":1,"reg_home_goals":7,"reg_away_goals":1,"decided":"REG","home_won":true}
 {"game_id":2026020497,"date":"2026-12-09","home":"DAL","away":"TOR","home_goals":3,"away_goals":0,"reg_home_goals":3,"reg_away_goals":0,"decided":"REG","home_won":true}
+{"game_id":2026020498,"date":"2026-12-09","home":"LAK","away":"SJS","home_goals":6,"away_goals":3,"reg_home_goals":6,"reg_away_goals":3,"decided":"REG","home_won":true}
