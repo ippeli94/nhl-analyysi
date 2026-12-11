@@ -1,14 +1,14 @@
 {
   "nhl": {
     "status": "ok",
-    "fetched_at": "2026-12-11T11:06:54Z",
-    "last_ok_at": "2026-12-11T11:06:54Z",
+    "fetched_at": "2026-12-11T23:55:48Z",
+    "last_ok_at": "2026-12-11T23:55:48Z",
     "note": null
   },
   "injuries": {
     "status": "ok",
-    "fetched_at": "2026-12-11T11:06:54Z",
-    "last_ok_at": "2026-12-11T11:06:54Z",
+    "fetched_at": "2026-12-11T23:55:48Z",
+    "last_ok_at": "2026-12-11T23:55:48Z",
     "note": null
   },
   "odds": {
