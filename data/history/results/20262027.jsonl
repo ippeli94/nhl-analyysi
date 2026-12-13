@@ -523,3 +523,4 @@
 {"game_id":2026020523,"date":"2026-12-12","home":"DAL","away":"STL","home_goals":8,"away_goals":4,"reg_home_goals":8,"reg_away_goals":4,"decided":"REG","home_won":true}
 {"game_id":2026020524,"date":"2026-12-12","home":"COL","away":"WSH","home_goals":0,"away_goals":2,"reg_home_goals":0,"reg_away_goals":2,"decided":"REG","home_won":false}
 {"game_id":2026020525,"date":"2026-12-12","home":"LAK","away":"VAN","home_goals":2,"away_goals":3,"reg_home_goals":2,"reg_away_goals":3,"decided":"REG","home_won":false}
+{"game_id":2026020526,"date":"2026-12-12","home":"SEA","away":"NSH","home_goals":2,"away_goals":3,"reg_home_goals":2,"reg_away_goals":2,"decided":"OT","home_won":false}
