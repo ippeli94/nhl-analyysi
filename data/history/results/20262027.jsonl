@@ -513,3 +513,13 @@
 {"game_id":2026020513,"date":"2026-12-11","home":"SJS","away":"LAK","home_goals":5,"away_goals":2,"reg_home_goals":5,"reg_away_goals":2,"decided":"REG","home_won":true}
 {"game_id":2026020514,"date":"2026-12-12","home":"BOS","away":"NJD","home_goals":3,"away_goals":5,"reg_home_goals":3,"reg_away_goals":5,"decided":"REG","home_won":false}
 {"game_id":2026020515,"date":"2026-12-12","home":"CBJ","away":"MTL","home_goals":2,"away_goals":5,"reg_home_goals":2,"reg_away_goals":5,"decided":"REG","home_won":false}
+{"game_id":2026020516,"date":"2026-12-12","home":"TBL","away":"PIT","home_goals":1,"away_goals":2,"reg_home_goals":1,"reg_away_goals":1,"decided":"SO","home_won":false}
+{"game_id":2026020517,"date":"2026-12-12","home":"MIN","away":"WPG","home_goals":3,"away_goals":1,"reg_home_goals":3,"reg_away_goals":1,"decided":"REG","home_won":true}
+{"game_id":2026020518,"date":"2026-12-12","home":"BUF","away":"ANA","home_goals":3,"away_goals":2,"reg_home_goals":2,"reg_away_goals":2,"decided":"OT","home_won":true}
+{"game_id":2026020519,"date":"2026-12-12","home":"TOR","away":"VGK","home_goals":4,"away_goals":3,"reg_home_goals":3,"reg_away_goals":3,"decided":"OT","home_won":true}
+{"game_id":2026020520,"date":"2026-12-12","home":"OTT","away":"EDM","home_goals":0,"away_goals":1,"reg_home_goals":0,"reg_away_goals":0,"decided":"OT","home_won":false}
+{"game_id":2026020521,"date":"2026-12-12","home":"DET","away":"FLA","home_goals":4,"away_goals":5,"reg_home_goals":4,"reg_away_goals":4,"decided":"SO","home_won":false}
+{"game_id":2026020522,"date":"2026-12-12","home":"CHI","away":"UTA","home_goals":1,"away_goals":7,"reg_home_goals":1,"reg_away_goals":7,"decided":"REG","home_won":false}
+{"game_id":2026020523,"date":"2026-12-12","home":"DAL","away":"STL","home_goals":8,"away_goals":4,"reg_home_goals":8,"reg_away_goals":4,"decided":"REG","home_won":true}
+{"game_id":2026020524,"date":"2026-12-12","home":"COL","away":"WSH","home_goals":0,"away_goals":2,"reg_home_goals":0,"reg_away_goals":2,"decided":"REG","home_won":false}
+{"game_id":2026020525,"date":"2026-12-12","home":"LAK","away":"VAN","home_goals":2,"away_goals":3,"reg_home_goals":2,"reg_away_goals":3,"decided":"REG","home_won":false}
