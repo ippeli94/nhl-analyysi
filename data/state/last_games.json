@@ -204,7 +204,7 @@
         "key": "rest",
         "label": "Lepo / back-to-back",
         "home": 1.0577609482252421,
-        "away": 0.9281594006695232,
+        "away": 0.9281594006695231,
         "unit": "mult"
       },
       {
@@ -1679,7 +1679,7 @@
         "key": "rest",
         "label": "Lepo / back-to-back",
         "home": 1.0577609482252421,
-        "away": 0.9281594006695232,
+        "away": 0.9281594006695231,
         "unit": "mult"
       },
       {
@@ -6119,12 +6119,12 @@
         "team": "STL",
         "player": "Robert Thomas",
         "player_id": 8480023,
-        "kind": "out",
+        "kind": "doubtful",
         "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-12-15",
-        "impact_attack": -0.065,
-        "impact_defense": 0.015
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-16",
+        "impact_attack": -0.03,
+        "impact_defense": 0.007
       },
       {
         "team": "STL",
@@ -6160,7 +6160,7 @@
         "id": "key_absence",
         "team": "STL",
         "severity": 3,
-        "text": "St. Louisin Robert Thomas poissa: maaliodotus −6 %."
+        "text": "St. Louisin Robert Thomas epävarma: maaliodotus −3 %."
       },
       {
         "id": "form_vs_season",
@@ -7036,17 +7036,6 @@
       },
       {
         "team": "TBL",
-        "player": "Nikita Kucherov",
-        "player_id": 8476453,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-12-15",
-        "impact_attack": -0.059,
-        "impact_defense": 0.012
-      },
-      {
-        "team": "TBL",
         "player": "Pontus Holmberg",
         "player_id": 8480995,
         "kind": "out",
@@ -7066,6 +7055,17 @@
         "since": "2026-12-15",
         "impact_attack": 0.026,
         "impact_defense": -0.007
+      },
+      {
+        "team": "TBL",
+        "player": "Nikita Kucherov",
+        "player_id": 8476453,
+        "kind": "doubtful",
+        "source": "espn",
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-16",
+        "impact_attack": -0.017,
+        "impact_defense": 0.004
       },
       {
         "team": "TBL",
@@ -8067,7 +8067,7 @@
         "kind": "out",
         "source": "espn",
         "detail": "Loukkaantumislista",
-        "since": "2026-11-26",
+        "since": "2026-12-16",
         "impact_attack": -0.021,
         "impact_defense": 0.006
       },
@@ -9104,17 +9104,6 @@
       },
       {
         "team": "DET",
-        "player": "Michael Rasmussen",
-        "player_id": 8479992,
-        "kind": "out",
-        "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-12-07",
-        "impact_attack": -0.023,
-        "impact_defense": 0.009
-      },
-      {
-        "team": "DET",
         "player": "D. Larkin",
         "player_id": 8477946,
         "kind": "traded_away",
@@ -9159,6 +9148,17 @@
       },
       {
         "team": "DET",
+        "player": "Michael Rasmussen",
+        "player_id": 8479992,
+        "kind": "doubtful",
+        "source": "espn",
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-16",
+        "impact_attack": -0.008,
+        "impact_defense": 0.003
+      },
+      {
+        "team": "DET",
         "player": "Mason Appleton",
         "player_id": 8478891,
         "kind": "out",
@@ -9172,10 +9172,10 @@
         "team": "DET",
         "player": "John Gibson",
         "player_id": null,
-        "kind": "out",
+        "kind": "doubtful",
         "source": "espn",
-        "detail": "Poissa",
-        "since": "2026-12-15",
+        "detail": "Päivittäin arvioitava",
+        "since": "2026-12-16",
         "impact_attack": 0.0,
         "impact_defense": 0.0
       }
@@ -9191,7 +9191,7 @@
         "id": "key_absence",
         "team": "DET",
         "severity": 3,
-        "text": "Detroitin Michael Rasmussen poissa: maaliodotus −2 %."
+        "text": "Detroitin D. Larkin siirtynyt pois: maaliodotus −2 %."
       },
       {
         "id": "return_or_trade",
@@ -10001,7 +10001,7 @@
       {
         "key": "goalie",
         "label": "Maalivahti",
-        "home": 1.005671333024779,
+        "home": 1.0056713330247788,
         "away": 0.9985417921640082,
         "unit": "mult"
       }
@@ -10021,7 +10021,7 @@
         "status": "projected",
         "gsax_per60": -0.47,
         "p_start": 0.7,
-        "mult": 1.005671333024779
+        "mult": 1.0056713330247788
       }
     },
     "odds": null,
@@ -12851,7 +12851,7 @@
         "key": "base",
         "label": "Joukkuevahvuus",
         "home": 2.5128489868427146,
-        "away": 3.6201986488091897,
+        "away": 3.620198648809189,
         "unit": "goals"
       },
       {
