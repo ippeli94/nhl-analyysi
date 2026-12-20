@@ -1,22 +1,22 @@
 {
   "nhl": {
     "status": "ok",
-    "fetched_at": "2026-12-20T12:52:25Z",
-    "last_ok_at": "2026-12-20T12:52:25Z",
+    "fetched_at": "2026-12-20T19:18:59Z",
+    "last_ok_at": "2026-12-20T19:18:59Z",
     "note": null
   },
   "injuries": {
     "status": "ok",
-    "fetched_at": "2026-12-20T12:52:25Z",
-    "last_ok_at": "2026-12-20T12:52:25Z",
+    "fetched_at": "2026-12-20T19:18:59Z",
+    "last_ok_at": "2026-12-20T19:18:59Z",
     "note": null
   },
   "odds": {
     "status": "ok",
-    "fetched_at": "2026-12-19T23:59:03Z",
-    "last_ok_at": "2026-12-19T23:59:03Z",
-    "note": "Krediittejä jäljellä 383",
-    "remaining": 383,
-    "used": 117
+    "fetched_at": "2026-12-20T19:18:59Z",
+    "last_ok_at": "2026-12-20T19:18:59Z",
+    "note": "Krediittejä jäljellä 380",
+    "remaining": 380,
+    "used": 120
   }
 }
