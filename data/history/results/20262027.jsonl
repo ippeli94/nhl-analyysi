@@ -567,3 +567,9 @@
 {"game_id":2026020567,"date":"2026-12-19","home":"NJD","away":"BOS","home_goals":5,"away_goals":2,"reg_home_goals":5,"reg_away_goals":2,"decided":"REG","home_won":true}
 {"game_id":2026020568,"date":"2026-12-19","home":"FLA","away":"CGY","home_goals":4,"away_goals":1,"reg_home_goals":4,"reg_away_goals":1,"decided":"REG","home_won":true}
 {"game_id":2026020569,"date":"2026-12-19","home":"EDM","away":"UTA","home_goals":3,"away_goals":2,"reg_home_goals":2,"reg_away_goals":2,"decided":"OT","home_won":true}
+{"game_id":2026020570,"date":"2026-12-19","home":"TOR","away":"TBL","home_goals":1,"away_goals":5,"reg_home_goals":1,"reg_away_goals":5,"decided":"REG","home_won":false}
+{"game_id":2026020571,"date":"2026-12-19","home":"WSH","away":"STL","home_goals":2,"away_goals":5,"reg_home_goals":2,"reg_away_goals":5,"decided":"REG","home_won":false}
+{"game_id":2026020572,"date":"2026-12-19","home":"CBJ","away":"LAK","home_goals":6,"away_goals":5,"reg_home_goals":5,"reg_away_goals":5,"decided":"SO","home_won":true}
+{"game_id":2026020573,"date":"2026-12-19","home":"MIN","away":"MTL","home_goals":3,"away_goals":4,"reg_home_goals":3,"reg_away_goals":3,"decided":"OT","home_won":false}
+{"game_id":2026020574,"date":"2026-12-19","home":"WPG","away":"DAL","home_goals":4,"away_goals":2,"reg_home_goals":4,"reg_away_goals":2,"decided":"REG","home_won":true}
+{"game_id":2026020575,"date":"2026-12-19","home":"VAN","away":"SJS","home_goals":1,"away_goals":2,"reg_home_goals":1,"reg_away_goals":2,"decided":"REG","home_won":false}
