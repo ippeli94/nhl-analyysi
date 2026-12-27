@@ -1,2 +1,2 @@
-# Tarkistusraportti 2026-12-27T01:00Z — 0 virhettä, 4 varoitusta
-[VAROITUS] ROSTER SJS-VGK 2026020611 — SJS: kokoonpanossa 17 kenttäpelaajaa — vihje: arvio viimeisimmästä ottelusta (+3 muuta samanlaista)
+# Tarkistusraportti 2026-12-27T13:58Z — 0 virhettä, 1 varoitus
+[VAROITUS] ROSTER MTL-DAL 2026020615 — DAL: kokoonpanossa 17 kenttäpelaajaa — vihje: arvio viimeisimmästä ottelusta
