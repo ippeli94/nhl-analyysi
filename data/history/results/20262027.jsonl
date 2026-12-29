@@ -622,3 +622,4 @@
 {"game_id":2026020622,"date":"2026-12-28","home":"WSH","away":"EDM","home_goals":4,"away_goals":2,"reg_home_goals":4,"reg_away_goals":2,"decided":"REG","home_won":true}
 {"game_id":2026020623,"date":"2026-12-28","home":"CAR","away":"TBL","home_goals":6,"away_goals":2,"reg_home_goals":6,"reg_away_goals":2,"decided":"REG","home_won":true}
 {"game_id":2026020624,"date":"2026-12-28","home":"WPG","away":"SJS","home_goals":0,"away_goals":5,"reg_home_goals":0,"reg_away_goals":5,"decided":"REG","home_won":false}
+{"game_id":2026020625,"date":"2026-12-28","home":"VAN","away":"LAK","home_goals":2,"away_goals":3,"reg_home_goals":2,"reg_away_goals":3,"decided":"REG","home_won":false}
